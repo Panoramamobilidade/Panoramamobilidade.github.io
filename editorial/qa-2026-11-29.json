@@ -33,5 +33,5 @@
   "google_news_final_urls": 0,
   "local_qa": "passed",
   "pdf": "not generated: established WeasyPrint converter missing libpangoft2-1.0-0",
-  "public_qa": "not deployed"
+  "public_qa": "passed: served GitHub Pages dated PT/ES and /hoje/ PT/ES pages returned HTTP 200 with 7 cards, 13 country sections, functional local anchors, correct 29/11/2026 date, approved logo asset and no Google News URLs; landing points to the edition; archive contains exactly one entry each for 2026-11-29, 2026-11-28, 2026-11-27 and 2026-11-26. Final source check: six of seven original URLs returned HTTP 200; Zapopan timed out in the final network verifier but its original institutional page was opened and validated during the 07h15 intake."
 }
