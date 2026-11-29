@@ -1,0 +1,477 @@
+{
+  "date": "2026-11-29",
+  "cards": [
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "monitor",
+      "source": "Red Uno",
+      "source_publication_date": "2026-11-28",
+      "source_url": "https://www.reduno.com.bo/noticias/oficializan-millonaria-inversion-para-construir-el-viaducto-del-plan-3000-2026112811513",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Infraestrutura urbana / conectividade",
+      "theme_es": "Infraestructura urbana / conectividad",
+      "title_pt": "Convênio formaliza investimento para viaduto do Plan 3000, em Santa Cruz",
+      "title_es": "Un convenio formaliza inversión para el viaducto del Plan 3000, en Santa Cruz",
+      "summary_pt": "O Ministério de Obras Públicas e a Prefeitura de Santa Cruz de la Sierra formalizaram um convênio para o viaduto do Plan 3000. A reportagem informa investimento estimado em Bs 60 milhões e início das obras civis previsto para os primeiros meses de 2027.",
+      "summary_es": "El Ministerio de Obras Públicas y la Alcaldía de Santa Cruz de la Sierra formalizaron un convenio para el viaducto del Plan 3000. El reportaje informa una inversión estimada de Bs 60 millones y el inicio de las obras civiles para los primeros meses de 2027.",
+      "impact_pt": "É um sinal de conectividade urbana com cronograma ainda futuro. A reportagem não caracteriza o projeto como expansão de transporte público nem confirma efeitos sobre linhas, demanda ou integração modal.",
+      "impact_es": "Es una señal de conectividad urbana con un cronograma aún futuro. El reportaje no caracteriza el proyecto como expansión del transporte público ni confirma efectos sobre rutas, demanda o integración modal."
+    },
+    {
+      "id": "CHI-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "DUPLOS.CL",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://duplos.cl/motor/yutong-chile-centro-servicio-san-bernardo-buses-electricos/287423/2026/11/27/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ônibus elétricos / manutenção e pós-venda",
+      "theme_es": "Autobuses eléctricos / mantenimiento y posventa",
+      "title_pt": "Yutong inaugura em San Bernardo centro de serviço direto para ônibus elétricos",
+      "title_es": "Yutong inaugura en San Bernardo un centro de servicio directo para autobuses eléctricos",
+      "summary_pt": "A Yutong inaugurou em San Bernardo um centro de cerca de 5.000 m² para manutenção, diagnóstico, reparação, peças e capacitação de veículos elétricos e a diesel. A publicação reporta investimento superior a US$ 5 milhões.",
+      "summary_es": "Yutong inauguró en San Bernardo un centro de cerca de 5.000 m² para mantenimiento, diagnóstico, reparación, repuestos y capacitación de vehículos eléctricos y diésel. La publicación reporta una inversión superior a US$ 5 millones.",
+      "impact_pt": "A estrutura reforça a capacidade local de suporte à eletromobilidade. Ganhos em disponibilidade, prazo de reparo e regularidade deverão ser observados na operação, não presumidos a partir da inauguração.",
+      "impact_es": "La estructura refuerza la capacidad local de soporte a la electromovilidad. Las mejoras en disponibilidad, plazos de reparación y regularidad deberán observarse en la operación, no presumirse a partir de la inauguración."
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Valora Analitik",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://www.valoraanalitik.com/bogota-y-cundinamarca-proyectan-inversiones-por-457-billones-para-transformar-la-movilidad-regional/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Planejamento regional / carteira de projetos",
+      "theme_es": "Planificación regional / cartera de proyectos",
+      "title_pt": "Bogotá e Cundinamarca apresentam carteira de COP 45,7 trilhões para mobilidade regional",
+      "title_es": "Bogotá y Cundinamarca presentan una cartera de COP 45,7 billones para movilidad regional",
+      "summary_pt": "A Agência Regional de Movilidad apresentou carteira que reúne a Linha 3 do Metro Bogotá-Región, a Fase IV do TransMilenio em Soacha, o corredor da Calle 80 e o Sistema Integrado de Transporte Regional. A reportagem atribui à agência a previsão de avanços de execução ou contratação a partir de 2027.",
+      "summary_es": "La Agencia Regional de Movilidad presentó una cartera que reúne la Línea 3 del Metro Bogotá-Región, la Fase IV de TransMilenio en Soacha, el corredor de la Calle 80 y el Sistema Integrado de Transporte Regional. El reportaje atribuye a la agencia la previsión de avances de ejecución o contratación desde 2027.",
+      "impact_pt": "A carteira coloca projetos intermunicipais numa mesma agenda, mas reúne estágios distintos. Valores e cronogramas devem ser lidos como projeções da agência, não como recursos integralmente contratados.",
+      "impact_es": "La cartera sitúa proyectos intermunicipales en una misma agenda, pero reúne etapas distintas. Los valores y cronogramas deben leerse como proyecciones de la agencia, no como recursos íntegramente contratados."
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "monitor",
+      "source": "Gobierno Municipal de Zapopan",
+      "source_publication_date": "2026-11-28",
+      "source_url": "https://www.zapopan.gob.mx/v3/noticias/zapopan-abre-centro-operativo-de-la-direccion-de-movilidad",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Gestão viária / segurança e fiscalização",
+      "theme_es": "Gestión vial / seguridad y fiscalización",
+      "title_pt": "Zapopan abre centro operativo da Direção de Mobilidade e Transporte",
+      "title_es": "Zapopan abre un centro operativo de la Dirección de Movilidad y Transporte",
+      "summary_pt": "Zapopan abriu a primeira etapa, de 700 m², do centro para as equipes de Guardianes Viales. A prefeitura informa investimento municipal de MXN 22,345 milhões e prevê uma segunda fase ainda em licitação.",
+      "summary_es": "Zapopan abrió la primera etapa, de 700 m², del centro para los equipos de Guardianes Viales. El municipio informa una inversión de MXN 22,345 millones y prevé una segunda fase aún en licitación.",
+      "impact_pt": "O equipamento amplia capacidade municipal de gestão e segurança viária. Não representa, por si só, uma mudança direta na oferta ou integração do transporte público.",
+      "impact_es": "El equipamiento amplía la capacidad municipal de gestión y seguridad vial. No representa, por sí solo, un cambio directo en la oferta o integración del transporte público."
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "monitor",
+      "source": "Energiminas",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://energiminas.com/2026/11/27/atu-lima-y-callao-proyectan-alcanzar-17-millones-de-viajes-en-transporte-publico-al-2034/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Demanda / integração e redesenho do sistema",
+      "theme_es": "Demanda / integración y rediseño del sistema",
+      "title_pt": "ATU projeta recuperar demanda para 17 milhões de viagens diárias até 2034",
+      "title_es": "La ATU proyecta recuperar la demanda hasta 17 millones de viajes diarios en 2034",
+      "summary_pt": "Em conferência de transporte sustentável, o presidente da ATU vinculou a meta de 17 milhões de viagens diárias à renovação de ônibus, corredores exclusivos e fortalecimento da integração. A reportagem registra queda aproximada de 13 para 10 milhões de viagens no sistema.",
+      "summary_es": "En una conferencia de transporte sostenible, el presidente de la ATU vinculó la meta de 17 millones de viajes diarios a la renovación de autobuses, corredores exclusivos y fortalecimiento de la integración. El reportaje registra una caída aproximada de 13 a 10 millones de viajes en el sistema.",
+      "impact_pt": "É uma meta e um diagnóstico apresentados pela ATU, não um programa de investimento ou cronograma aprovado. O indicador ajuda a balizar a escala do desafio de recuperação de usuários em Lima e Callao.",
+      "impact_es": "Es una meta y un diagnóstico presentados por la ATU, no un programa de inversión ni un cronograma aprobado. El indicador ayuda a dimensionar el desafío de recuperar usuarios en Lima y Callao.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    },
+    {
+      "id": "PER-02",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "Gestión",
+      "source_publication_date": "2026-11-26",
+      "source_url": "https://gestion.pe/economia/linea-2-del-metro-de-lima-mtc-y-concesionario-finalmente-alcanzarian-nuevo-cronograma-que-traera-adenda-noticia/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Metrô / adenda e cronograma",
+      "theme_es": "Metro / adenda y cronograma",
+      "title_pt": "MTC e concessionária negociam adenda e novo cronograma para a Linha 2 de Lima",
+      "title_es": "El MTC y la concesionaria negocian una adenda y un nuevo cronograma para la Línea 2 de Lima",
+      "summary_pt": "O ministro dos Transportes declarou que uma adenda busca incorporar três estações no lado de Ate e que cerca de oito quilômetros poderiam operar no segundo semestre de 2027. A matéria também registra meta governamental de operação integral em 2030.",
+      "summary_es": "El ministro de Transportes declaró que una adenda busca incorporar tres estaciones del lado de Ate y que cerca de ocho kilómetros podrían operar en el segundo semestre de 2027. El artículo también registra una meta gubernamental de operación integral en 2030.",
+      "impact_pt": "O fato é a negociação em curso, não a assinatura de uma adenda ou a aprovação definitiva de um cronograma. Os próximos marcos são a formalização contratual e a confirmação das datas pela autoridade e concessionária.",
+      "impact_es": "El hecho es la negociación en curso, no la firma de una adenda ni la aprobación definitiva de un cronograma. Los próximos hitos son la formalización contractual y la confirmación de fechas por la autoridad y la concesionaria."
+    },
+    {
+      "id": "URU-01",
+      "country": "Uruguay",
+      "signal": "watch",
+      "source": "El País Uruguay",
+      "source_publication_date": "2026-11-26",
+      "source_url": "https://www.elpais.com.uy/informacion/servicios/el-boleto-suburbano-aumentara-a-partir-del-proximo-martes-1-de-diciembre-estos-son-los-nuevos-precios",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Tarifas / transporte suburbano e metropolitano",
+      "theme_es": "Tarifas / transporte suburbano y metropolitano",
+      "title_pt": "Tarifas suburbanas e metropolitanas do Uruguai sobem em 1º de dezembro",
+      "title_es": "Las tarifas suburbanas y metropolitanas de Uruguay suben el 1 de diciembre",
+      "summary_pt": "A reportagem informa reajuste médio de UYU 3,8 para serviços suburbanos e metropolitanos, com vigência à meia-noite de 1º de dezembro, e atribui a confirmação ao Ministério de Transporte e Obras Públicas.",
+      "summary_es": "El reportaje informa un ajuste medio de UYU 3,8 para los servicios suburbanos y metropolitanos, vigente desde la medianoche del 1 de diciembre, y atribuye la confirmación al Ministerio de Transporte y Obras Públicas.",
+      "impact_pt": "O reajuste alcança deslocamentos metropolitanos e deve ser acompanhado por sua resolução ou tabela tarifária primária. A edição não infere metodologia regulatória nem reproduz faixas detalhadas sem esse documento.",
+      "impact_es": "El ajuste alcanza desplazamientos metropolitanos y deberá seguirse con su resolución o tabla tarifaria primaria. La edición no infiere una metodología regulatoria ni reproduce rangos detallados sin ese documento."
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Brasil",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Panama",
+    "Paraguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 1,
+    "Brasil": 2,
+    "Chile": 1,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 0,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-11-29-0830-fontes-proprias.md",
+    "2026-11-29-0930-imprensa-instituicoes.md",
+    "2026-11-29-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-22",
+    "2026-11-29"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
