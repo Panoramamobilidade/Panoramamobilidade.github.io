@@ -173,9 +173,16 @@ with csv_path.open('w', newline='') as f:
 archive = ROOT / 'arquivos/clippings/index.html'
 archive_text = archive.read_text()
 archive_text = re.sub(r'Total arquivado: \d+ edições · Atualizado em .*?\.', f'Total arquivado: {len(rows)} edições · Atualizado em 29 de novembro de 2026.', archive_text)
-archive_text = re.sub(r'<article class="card"><h2>2026-11-28</h2>.*?</article>', '', archive_text, flags=re.S)
-archive_entry = f'<article class="card"><h2>{DATE}</h2><p>PANORAMA Mobilidade LATAM — {len(CARDS)} notícias estratégicas em {len(counts)} países.</p><div class="links"><a href="/edicoes/{DATE}/">HTML PT</a><a href="/edicoes/{DATE}/es/">HTML ES</a></div></article>'
-archive_text = archive_text.replace('<article class="card"><h2>2026-11-28</h2>', archive_entry + '<article class="card"><h2>2026-11-28</h2>', 1)
+for archived_date in ('2026-11-29', '2026-11-28', '2026-11-27'):
+    archive_text = re.sub(rf'<article class="card"><h2>{archived_date}</h2>.*?</article>', '', archive_text, flags=re.S)
+archive_entries = (
+    f'<article class="card"><h2>{DATE}</h2><p>PANORAMA Mobilidade LATAM — {len(CARDS)} notícias estratégicas em {len(counts)} países.</p><div class="links"><a href="/edicoes/{DATE}/">HTML PT</a><a href="/edicoes/{DATE}/es/">HTML ES</a></div></article>'
+    '<article class="card"><h2>2026-11-28</h2><p>PANORAMA Mobilidade LATAM — 12 notícias estratégicas em 8 países.</p><div class="links"><a href="/edicoes/2026-11-28/">HTML PT</a><a href="/edicoes/2026-11-28/es/">HTML ES</a></div></article>'
+    '<article class="card"><h2>2026-11-27</h2><p>PANORAMA Mobilidade LATAM — 12 notícias estratégicas em 10 países.</p><div class="links"><a href="/edicoes/2026-11-27/">HTML PT</a><a href="/edicoes/2026-11-27/es/">HTML ES</a></div></article>'
+)
+archive_anchor = '<article class="card"><h2>2026-11-26</h2>'
+assert archive_anchor in archive_text, 'Archive insertion anchor missing'
+archive_text = archive_text.replace(archive_anchor, archive_entries + archive_anchor, 1)
 archive.write_text(archive_text)
 
 qa = {'date': DATE, 'cards': len(CARDS), 'countries': len(counts), 'country_counts': dict(counts), 'signal_counts': dict(signals), 'country_shortfalls': selection['country_shortfalls'], 'google_news_final_urls': 0, 'local_qa': 'passed', 'pdf': 'not generated: established WeasyPrint converter missing libpangoft2-1.0-0', 'public_qa': 'not deployed'}
