@@ -1,0 +1,503 @@
+{
+  "date": "2026-11-30",
+  "cards": [
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "risk",
+      "source": "Unitel Digital",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://unitel.bo/noticias/economia/transporte-urbano-de-santa-cruz-no-se-suma-al-paro-en-la-paz-y-cochabamba-acatan-la-medida-contra-el-alza-del-diesel-BB25174216",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Operação urbana / crise de combustíveis",
+      "theme_es": "Operación urbana / crisis de combustibles",
+      "title_pt": "Paralisação do transporte urbano afeta La Paz e Cochabamba; Santa Cruz mantém circulação",
+      "title_es": "El paro del transporte urbano afecta a La Paz y Cochabamba; Santa Cruz mantiene la circulación",
+      "summary_pt": "A Unitel informou que a suspensão dos serviços começou em La Paz e Cochabamba em 30 de novembro, com anúncios de bloqueios e controles. Em Santa Cruz, a representação do transporte urbano disse que as linhas seguiriam operando e convocou marcha sem interromper o serviço.",
+      "summary_es": "Unitel informó que la suspensión de servicios comenzó en La Paz y Cochabamba el 30 de noviembre, con anuncios de bloqueos y controles. En Santa Cruz, la representación del transporte urbano dijo que las líneas seguirían operando y convocó una marcha sin interrumpir el servicio.",
+      "impact_pt": "É um risco operacional localizado, ligado ao conflito sobre o diesel, e não uma paralisação nacional homogênea. A duração, a adesão por cidade e a normalização exigem acompanhamento antes de qualquer leitura estrutural.",
+      "impact_es": "Es un riesgo operativo localizado, ligado al conflicto por el diésel, y no un paro nacional homogéneo. La duración, la adhesión por ciudad y la normalización requieren seguimiento antes de cualquier lectura estructural."
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-11-28",
+      "source_url": "https://diariodotransporte.com.br/2026/11/28/ajustes-em-equipamentos-de-via-afetam-operacao-da-linha-17-ouro-de-monotrilho-neste-sabado-28/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Monotrilho / confiabilidade operacional",
+      "theme_es": "Monorriel / confiabilidad operativa",
+      "title_pt": "Falha elétrica paralisa integralmente a Linha 17-Ouro; operação é normalizada ao longo do dia",
+      "title_es": "Una falla eléctrica paraliza por completo la Línea 17-Oro; la operación se normaliza durante el día",
+      "summary_pt": "A queda de energia na subestação Campo Belo interrompeu toda a Linha 17-Ouro desde 6h15 em 28 de novembro. O PAESE ofereceu ônibus gratuitos e a linha entrou em normalização no mesmo dia, mantendo ajuste operacional na região de Morumbi.",
+      "summary_es": "La caída de energía en la subestación Campo Belo interrumpió toda la Línea 17-Oro desde las 6:15 del 28 de noviembre. El PAESE ofreció autobuses gratuitos y la línea entró en normalización el mismo día, manteniendo un ajuste operativo en la zona de Morumbi.",
+      "impact_pt": "A ocorrência exige acompanhamento da confiabilidade de uma linha em operação assistida, mas não deve ser apresentada como interrupção persistente após a normalização. O efeito imediato foi a contingência para os passageiros.",
+      "impact_es": "El hecho exige seguimiento de la confiabilidad de una línea en operación asistida, pero no debe presentarse como una interrupción persistente tras la normalización. El efecto inmediato fue la contingencia para los pasajeros.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "watch",
+      "source": "Bogotá.gov.co / TransMilenio",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/transmilenio-bogota-presentaron-al-sector-privado-la-estacion-central",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Integração intermodal / estruturação de projeto",
+      "theme_es": "Integración intermodal / estructuración de proyecto",
+      "title_pt": "TransMilenio apresenta termos preliminares da Estación Central, conexão com metrô e Regiotram",
+      "title_es": "TransMilenio presenta términos preliminares de la Estación Central, conexión con metro y Regiotram",
+      "summary_pt": "TransMilenio apresentou ao setor privado uma folha de termos para a Estación Central, proposta que articula sua estação, a estação 13 da Linha 1 do Metrô e o terminal do Regiotram de Occidente. A página cita investimento estimado em COP 0,5 trilhão.",
+      "summary_es": "TransMilenio presentó al sector privado una hoja de términos para la Estación Central, propuesta que articula su estación, la estación 13 de la Línea 1 del Metro y la terminal del Regiotram de Occidente. La página cita una inversión estimada de COP 0,5 billones.",
+      "impact_pt": "É um avanço de estruturação de um nó intermodal. Ainda não é licitação, contrato adjudicado ou obra iniciada; as condições de um eventual processo competitivo seguem por definir.",
+      "impact_es": "Es un avance de estructuración de un nodo intermodal. Aún no es una licitación, un contrato adjudicado ni una obra iniciada; las condiciones de un eventual proceso competitivo siguen por definir.",
+      "members_cited": [
+        "TransMilenio"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "monitor",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://www.pasajero7.com/ciudad-mexico-plantea-una-nueva-conexion-cablebus-mejorar-la-movilidad-en-xochimilco/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Cablebús / consulta e reestruturação de corredores",
+      "theme_es": "Cablebús / consulta y reestructuración de corredores",
+      "title_pt": "CDMX submete conexão por Cablebús em Xochimilco a consulta e propõe reestruturação do RTP",
+      "title_es": "CDMX somete a consulta una conexión por Cablebús en Xochimilco y propone reestructurar el RTP",
+      "summary_pt": "A proposta conecta Santiago Tulyehualco a San Luis Tlaxialtemalco e será submetida à consulta local. A mesma apresentação prevê reestruturar o corredor RTP até Tláhuac, com 33 paradas e frequências projetadas de 10 a 15 minutos.",
+      "summary_es": "La propuesta conecta Santiago Tulyehualco con San Luis Tlaxialtemalco y será sometida a consulta local. La misma presentación prevé reestructurar el corredor RTP hasta Tláhuac, con 33 paradas y frecuencias proyectadas de 10 a 15 minutos.",
+      "impact_pt": "O anúncio combina estudo/consulta e uma reorganização proposta. Sem extensão, estações, demanda, orçamento, fonte de financiamento ou cronograma divulgados, não equivale a aprovação de obra.",
+      "impact_es": "El anuncio combina estudio/consulta y una reorganización propuesta. Sin extensión, estaciones, demanda, presupuesto, fuente de financiación ni cronograma divulgados, no equivale a una obra aprobada."
+    },
+    {
+      "id": "MEX-02",
+      "country": "Mexico",
+      "signal": "monitor",
+      "source": "Almomento.mx",
+      "source_publication_date": "2026-11-29",
+      "source_url": "https://almomento.mx/clara-brugada-anuncia-nuevo-sector-policial-y-20-autobuses-rtp-para-santiago-tulyehualco/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Oferta de ônibus / integração de última milha",
+      "theme_es": "Oferta de autobuses / integración de última milla",
+      "title_pt": "CDMX anuncia 20 ônibus RTP, ciclovias e reordenamento de rotas em Santiago Tulyehualco",
+      "title_es": "CDMX anuncia 20 autobuses RTP, ciclovías y reordenamiento de rutas en Santiago Tulyehualco",
+      "summary_pt": "A chefe de governo anunciou prazo de até 15 dias para incorporar 20 ônibus RTP, projeto de 13,7 km de infraestrutura cicloviária conectada à Linha 12 e reordenamento de sete rotas concessionadas em Santiago Tulyehualco.",
+      "summary_es": "La jefa de Gobierno anunció un plazo de hasta 15 días para incorporar 20 autobuses RTP, un proyecto de 13,7 km de infraestructura ciclista conectada con la Línea 12 y el reordenamiento de siete rutas concesionadas en Santiago Tulyehualco.",
+      "impact_pt": "É um compromisso público de oferta, última milha e ordenamento operacional. A fonte não comprova entrega dos ônibus, execução cicloviária, orçamento ou ato administrativo, por isso o marco permanece em monitoramento.",
+      "impact_es": "Es un compromiso público de oferta, última milla y ordenamiento operativo. La fuente no prueba la entrega de los autobuses, la ejecución ciclista, el presupuesto ni un acto administrativo, por lo que el hito sigue en monitoreo."
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "op",
+      "source": "Nexo Panamá",
+      "source_publication_date": "2026-11-29",
+      "source_url": "https://nexo.la/metro-licitacion-recaudo-190-millones/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Bilhetagem / arrecadação integrada",
+      "theme_es": "Billetaje / recaudo integrado",
+      "title_pt": "Metro do Panamá abre licitação de arrecadação integrada para Metro, MiBus, Linha 3 e teleférico",
+      "title_es": "Metro de Panamá abre una licitación de recaudo integrado para Metro, MiBus, Línea 3 y teleférico",
+      "summary_pt": "A reportagem informa abertura da licitação 2026-2-80-01-08-LV-000003, com referência de US$ 190 milhões e prazo de dez anos. O escopo prevê migração de saldos e meios de pagamento por cartão bancário, celular e QR, além do cartão do sistema.",
+      "summary_es": "El reportaje informa la apertura de la licitación 2026-2-80-01-08-LV-000003, con referencia de US$ 190 millones y un plazo de diez años. El alcance prevé migración de saldos y pagos con tarjeta bancaria, celular y QR, además de la tarjeta del sistema.",
+      "impact_pt": "É uma contratação estruturante de bilhetagem e arrecadação, com potencial de integrar Metro, MiBus e expansões previstas. A publicação registra a entrega de propostas para 29 de janeiro de 2027; a contratação ainda não foi adjudicada.",
+      "impact_es": "Es una contratación estructurante de billetaje y recaudo, con potencial de integrar Metro, MiBus y expansiones previstas. La publicación registra la entrega de propuestas para el 29 de enero de 2027; la contratación aún no ha sido adjudicada.",
+      "members_cited": [
+        "MiBus Panamá"
+      ]
+    },
+    {
+      "id": "PAN-02",
+      "country": "Panama",
+      "signal": "watch",
+      "source": "Nexo Panamá",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://nexo.la/licitaciones-diciembre-minsa-tocumen-metro/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Metrô / manutenção de ativos",
+      "theme_es": "Metro / mantenimiento de activos",
+      "title_pt": "Licitação prevê adequação e equipamento de taller de manutenção pesada do Metro do Panamá",
+      "title_es": "Una licitación prevé adecuar y equipar un taller de mantenimiento pesado del Metro de Panamá",
+      "summary_pt": "Levantamento de licitações registra que o ato LP-000046 prevê adequação e equipamento do taller de manutenção pesada de trens, com referência de US$ 9,7 milhões e prazo de 44 meses. A reportagem informa reprogramação do recebimento de propostas para 15 de dezembro.",
+      "summary_es": "Un relevamiento de licitaciones registra que el acto LP-000046 prevé adecuar y equipar el taller de mantenimiento pesado de trenes, con referencia de US$ 9,7 millones y un plazo de 44 meses. El reportaje informa la reprogramación de la recepción de propuestas para el 15 de diciembre.",
+      "impact_pt": "O investimento mira capacidade de manutenção ferroviária. Como cronogramas de compra podem receber novas adendas, o marco é acompanhado como processo licitatório, não como obra contratada.",
+      "impact_es": "La inversión apunta a la capacidad de mantenimiento ferroviario. Como los cronogramas de compra pueden recibir nuevas adendas, el hito se sigue como proceso licitatorio, no como obra contratada."
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "RPP",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://cdn.rpp.pe/lima/actualidad/buses-actuales-del-metropolitano-no-tendran-aire-acondicionado-atu-anuncia-que-colocara-mas-ductos-de-ventilacion-en-sus-techos-noticia-1720451?itlk=ikmasleido",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "BRT / frota e conforto térmico",
+      "theme_es": "BRT / flota y confort térmico",
+      "title_pt": "ATU informa redação final de adenda do Metropolitano e amplia ventilação da frota atual",
+      "title_es": "La ATU informa la redacción final de una adenda del Metropolitano y amplía la ventilación de la flota actual",
+      "summary_pt": "A ATU declarou que a adenda para incorporar nova frota está em redação final, com expectativa de assinatura até o fim de 2026. Para os ônibus atuais, informou ampliação de dutos de ventilação a partir de 15 de dezembro; a frota existente não receberá ar-condicionado.",
+      "summary_es": "La ATU declaró que la adenda para incorporar nueva flota está en redacción final, con expectativa de firma hasta fines de 2026. Para los autobuses actuales, informó la ampliación de ductos de ventilación desde el 15 de diciembre; la flota existente no recibirá aire acondicionado.",
+      "impact_pt": "A notícia atualiza a negociação da adenda com uma medida operacional de curto prazo. A assinatura, a nova frota e o início da fase operacional em 2027 seguem como expectativas declaradas, não como atos concluídos.",
+      "impact_es": "La noticia actualiza la negociación de la adenda con una medida operativa de corto plazo. La firma, la nueva flota y el inicio de la fase operacional en 2027 siguen siendo expectativas declaradas, no actos concluidos.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Chile",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 1,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 0,
+    "Panama": 0,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-11-30-0830-fontes-proprias.md",
+    "2026-11-30-0930-imprensa-instituicoes.md",
+    "2026-11-30-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-23",
+    "2026-11-30"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
