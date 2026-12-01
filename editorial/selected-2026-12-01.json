@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-01",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Buenos Aires Ciudad",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://buenosaires.gob.ar/noticias/subte-los-coches-para-las-lineas-y-c-ya-estan-en-el-puerto-de-china-rumbo-buenos-aires",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Metrô / renovação de frota",
+      "theme_es": "Metro / renovación de flota",
+      "title_pt": "Primeiros carros dos novos trens das linhas A e C seguem da China para Buenos Aires",
+      "title_es": "Los primeros coches de los nuevos trenes de las líneas A y C parten de China rumbo a Buenos Aires",
+      "summary_pt": "A Cidade de Buenos Aires informou que os primeiros 10 carros do lote de 50 para as linhas A e C já estavam no porto da China. A previsão é de chegada em janeiro e entrada em circulação em abril; a página também cita a compra de 174 carros para renovação integral da Linha B.",
+      "summary_es": "La Ciudad de Buenos Aires informó que los primeros 10 coches del lote de 50 para las líneas A y C ya estaban en el puerto de China. Se prevé su llegada en enero y su puesta en servicio en abril; la página también cita la compra de 174 coches para la renovación integral de la Línea B.",
+      "impact_pt": "O marco materializa a renovação de frota em três linhas da rede. Prazos de chegada e início de operação continuam como previsão divulgada, não como entrega já concluída.",
+      "impact_es": "El hito materializa la renovación de flota en tres líneas de la red. Los plazos de llegada e inicio de operación siguen siendo una previsión divulgada, no una entrega ya concluida.",
+      "members_cited": [
+        "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+      ]
+    },
+    {
+      "id": "ARG-02",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Revista Mercado",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://mercado.com.ar/movilidad/metropol-apunta-a-600-colectivos-a-gnc-y-cinco-estaciones-propias-en-2027",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ônibus / renovação de frota a GNC",
+      "theme_es": "Autobuses / renovación de flota a GNC",
+      "title_pt": "Metropol projeta 600 ônibus a GNC e cinco estações próprias em 2027",
+      "title_es": "Metropol proyecta 600 autobuses a GNC y cinco estaciones propias en 2027",
+      "summary_pt": "No encontro pelos 30 anos da operadora, a Metropol declarou meta de alcançar 600 unidades a GNC e cinco postos próprios em 2027. A reportagem registra 150 ônibus King Long a GNC adquiridos em 2025 e incorporados em 2026, além de outras 100 unidades 0 km no ano.",
+      "summary_es": "En el encuentro por los 30 años de la operadora, Metropol declaró la meta de alcanzar 600 unidades a GNC y cinco estaciones propias en 2027. El reportaje registra 150 autobuses King Long a GNC adquiridos en 2025 e incorporados en 2026, además de otras 100 unidades 0 km en el año.",
+      "impact_pt": "É um plano corporativo de transição de frota por associado UITP, apoiado por incorporações recentes. A meta de 2027 não deve ser apresentada como frota ou infraestrutura já disponível.",
+      "impact_es": "Es un plan corporativo de transición de flota de un asociado UITP, respaldado por incorporaciones recientes. La meta de 2027 no debe presentarse como flota o infraestructura ya disponible.",
+      "members_cited": [
+        "Metropol"
+      ]
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "ANTT",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://www.gov.br/antt/pt-br/assuntos/passageiros/janela-extraordinaria/comunicado-supas-no-48-de-30-de-novembro-de-2026.pdf/%40%40download/file#page=1",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Regulação / transporte rodoviário interestadual",
+      "theme_es": "Regulación / transporte carretero interestatal",
+      "title_pt": "ANTT suspende etapas da Janela Extraordinária após cautelar do TCU",
+      "title_es": "La ANTT suspende etapas de la Ventana Extraordinaria tras medida cautelar del TCU",
+      "summary_pt": "O Comunicado SUPAS nº 48 registra a suspensão, por cautelar do TCU de 27 de novembro, do encerramento de lances, homologação, convocações, emissão ou alteração de TAR, esquemas operacionais e cadastramento de viagens da Janela Extraordinária nº 01/2024.",
+      "summary_es": "El Comunicado SUPAS nº 48 registra la suspensión, por una medida cautelar del TCU del 27 de noviembre, del cierre de ofertas, homologación, convocatorias, emisión o modificación de TAR, esquemas operativos y registro de viajes de la Ventana Extraordinaria nº 01/2024.",
+      "impact_pt": "A medida interrompe etapas de expansão e regularização de serviços interestaduais de passageiros. Seus efeitos sobre autorizações já iniciadas e a revisão da base de mercados exigem acompanhamento regulatório.",
+      "impact_es": "La medida interrumpe etapas de expansión y regularización de servicios interestatales de pasajeros. Sus efectos sobre autorizaciones ya iniciadas y la revisión de la base de mercados requieren seguimiento regulatorio."
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "ABC Economía",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://abceconomia.co/2026/11/27/metro-de-bogota-fdn-y-kfw-firman-carta-de-intencion-para-los-estudios-de-factibilidad-de-la-linea-4/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Metrô / estruturação e pré-investimento",
+      "theme_es": "Metro / estructuración y preinversión",
+      "title_pt": "EMB, FDN e KfW firmam carta para estudos de viabilidade da Linha 4 do Metrô de Bogotá",
+      "title_es": "EMB, FDN y KfW firman carta para estudios de factibilidad de la Línea 4 del Metro de Bogotá",
+      "summary_pt": "A reportagem registra carta de intenção para estudos do corredor da Autopista Norte, entre as ruas 100 e 245, com até € 800 mil não reembolsáveis da cooperação alemã. A primeira fase é estimada em até COP 8,453 bilhões, com estudos previstos entre dezembro de 2026 e setembro de 2027.",
+      "summary_es": "El reportaje registra una carta de intención para estudios del corredor de la Autopista Norte, entre las calles 100 y 245, con hasta € 800 mil no reembolsables de cooperación alemana. La primera fase se estima en hasta COP 8.453 millones, con estudios previstos entre diciembre de 2026 y septiembre de 2027.",
+      "impact_pt": "É um passo de pré-investimento para corredor de alta capacidade. Não equivale a cofinanciamento final, contratação ou início de obra.",
+      "impact_es": "Es un paso de preinversión para un corredor de alta capacidad. No equivale a cofinanciación final, contratación ni inicio de obra.",
+      "members_cited": [
+        "Metro de Bogotá"
+      ]
+    },
+    {
+      "id": "COL-02",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co / Empresa Metro de Bogotá",
+      "source_publication_date": "2026-11-25",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/llego-colombia-el-tren-numero-24-de-la-linea-1-del-metro-de-bogota",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Metrô / implantação e material rodante",
+      "theme_es": "Metro / implantación y material rodante",
+      "title_pt": "24º dos 30 trens previstos para a Linha 1 do Metrô de Bogotá chega à Colômbia",
+      "title_es": "Llega a Colombia el tren número 24 de los 30 previstos para la Línea 1 del Metro de Bogotá",
+      "summary_pt": "A Empresa Metro de Bogotá informou que 24 dos 30 trens já estavam no país e que os seis restantes deveriam sair da China antes do fim de 2026. A fonte situa a execução da Linha 1 em 84,68% e registra o fechamento do viaduto na NQS com Calle 8 Sur.",
+      "summary_es": "La Empresa Metro de Bogotá informó que 24 de los 30 trenes ya estaban en el país y que los seis restantes debían salir de China antes de fin de 2026. La fuente sitúa la ejecución de la Línea 1 en 84,68% y registra el cierre del viaducto en la NQS con Calle 8 Sur.",
+      "impact_pt": "O avanço físico e logístico reduz uma etapa crítica de implantação da primeira linha. A entrega integral da frota e o cronograma de entrada em serviço seguem pendentes.",
+      "impact_es": "El avance físico y logístico reduce una etapa crítica de implantación de la primera línea. La entrega integral de la flota y el cronograma de entrada en servicio siguen pendientes.",
+      "members_cited": [
+        "Metro de Bogotá"
+      ]
+    },
+    {
+      "id": "GUA-01",
+      "country": "Guatemala",
+      "signal": "risk",
+      "source": "Prensa Libre",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://www.prensalibre.com/guatemala/sucesos/balean-bus-de-la-ruta-entre-antigua-y-la-capital-dos-dias-despues-de-restablecerse-el-servicio-suspendido-por-extorsiones-breaking/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Segurança operacional / extorsão",
+      "theme_es": "Seguridad operativa / extorsión",
+      "title_pt": "Ônibus entre Antigua e a capital é atacado dois dias após retomada da rota suspensa por extorsões",
+      "title_es": "Un autobús entre Antigua y la capital es atacado dos días después de reanudar la ruta suspendida por extorsiones",
+      "summary_pt": "A Prensa Libre identificou um ônibus da Transportes Orellana atingido após a retomada da rota Antigua–capital, que havia sido suspensa por ameaças de extorsão. A reportagem não permite atribuir autoria nem ampliar o alcance do caso além do fato relatado.",
+      "summary_es": "Prensa Libre identificó un autobús de Transportes Orellana atacado tras la reanudación de la ruta Antigua–capital, que había sido suspendida por amenazas de extorsión. El reportaje no permite atribuir autoría ni ampliar el alcance del caso más allá del hecho informado.",
+      "impact_pt": "É um risco de continuidade e segurança do serviço interurbano. A persistência das ameaças pode afetar oferta e confiabilidade para usuários e operadores.",
+      "impact_es": "Es un riesgo para la continuidad y seguridad del servicio interurbano. La persistencia de las amenazas puede afectar la oferta y confiabilidad para usuarios y operadores."
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Máspormás",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://www.maspormas.com/ciudad/la-diaria/linea-3-del-metro-sera-40-mas-rapida-con-renovacion-promete-gobierno-de-cdmx-esto-le-haran/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Metrô / orçamento e modernização",
+      "theme_es": "Metro / presupuesto y modernización",
+      "title_pt": "CDMX projeta renovação integral da Linha 3 do Metro, 45 trens e MXN 3,6 bilhões em 2027",
+      "title_es": "CDMX proyecta la renovación integral de la Línea 3 del Metro, 45 trenes y MXN 3.600 millones en 2027",
+      "summary_pt": "Com base na apresentação do Paquete Económico 2027 ao Congresso local, a reportagem informa MXN 27,5 bilhões para o Metro, MXN 3 bilhões para manutenção anual e MXN 3,6 bilhões para a Linha 3. O escopo mencionado inclui 45 trens, modernização de 21 estações e início de obra em 2027.",
+      "summary_es": "Con base en la presentación del Paquete Económico 2027 al Congreso local, el reportaje informa MXN 27.500 millones para el Metro, MXN 3.000 millones para mantenimiento anual y MXN 3.600 millones para la Línea 3. El alcance mencionado incluye 45 trenes, modernización de 21 estaciones e inicio de obras en 2027.",
+      "impact_pt": "O anúncio organiza orçamento e escopo para uma intervenção sistêmica em linha estrutural. Aprovação legislativa, contratação e cronograma executivo ainda requerem confirmação.",
+      "impact_es": "El anuncio organiza presupuesto y alcance para una intervención sistémica en una línea estructural. La aprobación legislativa, contratación y cronograma ejecutivo aún requieren confirmación.",
+      "members_cited": [
+        "Metro CDMX"
+      ]
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "op",
+      "source": "TVN Panamá",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://www.tvn-2.com/contenido-exclusivo/contenido-exclusivo-avanza-teleferico_1_2273406.html",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Teleférico / implantação e integração",
+      "theme_es": "Teleférico / implantación e integración",
+      "title_pt": "Teleférico de San Miguelito inicia estudos de solo após ordem de proceder",
+      "title_es": "El teleférico de San Miguelito inicia estudios de suelo tras la orden de proceder",
+      "summary_pt": "A TVN Panamá informa que, após o primeiro mês da ordem de proceder, começaram os estudos de solo para pilares e estações do teleférico. O projeto é descrito com US$ 255 milhões, seis estações, 6,6 km, cerca de 210 cabines e integração prevista com MiBus e a Linha 2 do Metro.",
+      "summary_es": "TVN Panamá informa que, tras el primer mes de la orden de proceder, comenzaron los estudios de suelo para pilares y estaciones del teleférico. El proyecto se describe con US$ 255 millones, seis estaciones, 6,6 km, cerca de 210 cabinas e integración prevista con MiBus y la Línea 2 del Metro.",
+      "impact_pt": "A etapa de solo é avanço concreto de implantação, distinto das licitações já publicadas para arrecadação e oficina do Metro. A execução seguirá dependente dos próximos marcos de obra.",
+      "impact_es": "La etapa de suelo es un avance concreto de implantación, distinto de las licitaciones ya publicadas para recaudo y taller del Metro. La ejecución seguirá dependiendo de los próximos hitos de obra.",
+      "members_cited": [
+        "MiBus Panamá"
+      ]
+    },
+    {
+      "id": "PAN-02",
+      "country": "Panama",
+      "signal": "op",
+      "source": "TVN Panamá",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://www.tvn-2.com/nacionales/pasajeros-metro-mibus-pagar-tarjeta-celular_1_2273071.html",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Bilhetagem / pagamento aberto",
+      "theme_es": "Billetaje / pago abierto",
+      "title_pt": "Metro e MiBus já aceitam pagamento sem contato por cartão, celular e relógio",
+      "title_es": "Metro y MiBus ya aceptan pago sin contacto con tarjeta, celular y reloj",
+      "summary_pt": "A reportagem informa que as linhas 1 e 2 do Metro e toda a frota da MiBus aceitam cartões Visa e Mastercard sem contato, Apple Pay e Google Pay, mantendo a tarifa oficial. A modernização parcial é apresentada como base para integração futura com a Linha 3 e outros operadores.",
+      "summary_es": "El reportaje informa que las líneas 1 y 2 del Metro y toda la flota de MiBus aceptan tarjetas Visa y Mastercard sin contacto, Apple Pay y Google Pay, manteniendo la tarifa oficial. La modernización parcial se presenta como base para una integración futura con la Línea 3 y otros operadores.",
+      "impact_pt": "É um marco operacional de pagamento aberto na rede existente, diferente da licitação de arrecadação integrada publicada em 30 de novembro. A integração plena futura ainda não está implantada.",
+      "impact_es": "Es un hito operativo de pago abierto en la red existente, distinto de la licitación de recaudo integrado publicada el 30 de noviembre. La integración plena futura aún no está implantada.",
+      "members_cited": [
+        "MiBus Panamá"
+      ]
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "Infobae Perú",
+      "source_publication_date": "2026-11-28",
+      "source_url": "https://www.infobae.com/peru/2026/11/28/atu-cambia-las-reglas-estas-son-las-nuevas-multas-para-taxis-y-otros-servicios-de-transporte-en-lima-y-callao/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Regulação / fiscalização de transporte",
+      "theme_es": "Regulación / fiscalización del transporte",
+      "title_pt": "ATU atualiza infrações e sanções para táxis e transporte especial em Lima e Callao",
+      "title_es": "La ATU actualiza infracciones y sanciones para taxis y transporte especial en Lima y Callao",
+      "summary_pt": "A reportagem sobre o DS 017-2026-MTC aponta nova infração T.1-B para táxi em modalidade não autorizada, multa de S/ 2.750 — duplicada para S/ 5.500 em caso de acidente — e internamento. Nove infrações em táxi, transporte turístico, escolar e de trabalhadores passam de muito graves a graves.",
+      "summary_es": "El reportaje sobre el DS 017-2026-MTC señala una nueva infracción T.1-B para taxi en modalidad no autorizada, multa de S/ 2.750 — duplicada a S/ 5.500 en caso de accidente — e internamiento. Nueve infracciones en taxi, transporte turístico, escolar y de trabajadores pasan de muy graves a graves.",
+      "impact_pt": "A atualização altera a fiscalização e a exposição regulatória de modalidades urbanas e especiais. A edição a trata como mudança regulatória atribuída à fonte jornalística; o quadro oficial permanece como referência a acompanhar.",
+      "impact_es": "La actualización modifica la fiscalización y la exposición regulatoria de modalidades urbanas y especiales. La edición la trata como cambio regulatorio atribuido a la fuente periodística; el cuadro oficial sigue como referencia a monitorear.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Chile",
+    "Costa Rica",
+    "Equador",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 0,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 0,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 1,
+    "Mexico": 1,
+    "Panama": 0,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-01-0830-fontes-proprias.md",
+    "2026-12-01-0930-imprensa-instituicoes.md",
+    "2026-12-01-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-24",
+    "2026-12-01"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
