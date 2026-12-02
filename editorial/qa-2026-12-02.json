@@ -30,5 +30,5 @@
   "google_news_final_urls": 0,
   "local_qa": "passed",
   "pdf": "not generated: established WeasyPrint converter missing libpangoft2-1.0-0",
-  "public_qa": "not deployed"
+  "public_qa": "passed: served GitHub Pages dated PT/ES and /hoje/ PT/ES pages returned HTTP 200 with 4 cards, 13 country sections, 14 functional local anchors, correct 02/12/2026 date, approved logo asset and no Google News URLs; landing and archive point to the edition. Final source check: all four original source URLs returned HTTP 200 after redirect resolution."
 }
