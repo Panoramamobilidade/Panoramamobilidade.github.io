@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-02",
+  "cards": [
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/movilidad-bogota-avanza-en-la-estructuracion-de-la-linea-4-del-metro",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Metrô / estruturação e pré-investimento",
+      "theme_es": "Metro / estructuración y preinversión",
+      "title_pt": "Bogotá formaliza cooperação alemã para estruturar a Linha 4 do Metrô",
+      "title_es": "Bogotá formaliza cooperación alemana para estructurar la Línea 4 del Metro",
+      "summary_pt": "A Prefeitura de Bogotá informou a assinatura de memorando de entendimento para estruturar a Linha 4 do Metrô e a possibilidade de até € 800 mil de cooperação técnica não reembolsável da Alemanha. O apoio é destinado aos estudos do projeto.",
+      "summary_es": "La Alcaldía de Bogotá informó la firma de un memorando de entendimiento para estructurar la Línea 4 del Metro y la posibilidad de hasta € 800 mil de cooperación técnica no reembolsable de Alemania. El apoyo se destina a los estudios del proyecto.",
+      "impact_pt": "O acordo cria capacidade de pré-investimento para um novo corredor de alta capacidade. Não equivale a financiamento integral, licitação, contrato de obra ou início de construção.",
+      "impact_es": "El acuerdo crea capacidad de preinversión para un nuevo corredor de alta capacidad. No equivale a financiamiento integral, licitación, contrato de obra ni inicio de construcción.",
+      "members_cited": [
+        "Metro de Bogotá"
+      ]
+    },
+    {
+      "id": "CRI-01",
+      "country": "Costa Rica",
+      "signal": "watch",
+      "source": "Teletica",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://www.teletica.com/calle-7/dos-de-cada-10-pasajeros-no-pagan-el-pasaje-del-tren_422198",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Trem / evasão tarifária e sustentabilidade financeira",
+      "theme_es": "Tren / evasión tarifaria y sostenibilidad financiera",
+      "title_pt": "Incofer estima evasão em cerca de dois a cada dez passageiros do trem",
+      "title_es": "Incofer estima evasión en cerca de dos de cada diez pasajeros del tren",
+      "summary_pt": "A Teletica atribui ao Incofer a estimativa de que cerca de dois em cada dez passageiros do trem não pagam a passagem, com perdas mensais de até CRC 28 milhões. A matéria apresenta o dado como diagnóstico do operador.",
+      "summary_es": "Teletica atribuye al Incofer la estimación de que cerca de dos de cada diez pasajeros del tren no pagan el pasaje, con pérdidas mensuales de hasta CRC 28 millones. La nota presenta el dato como diagnóstico del operador.",
+      "impact_pt": "A evasão combina pressão de receita e risco operacional para um serviço que busca recuperar capacidade e confiabilidade. A fonte não informa, porém, nova medida de fiscalização ou contratação já aprovada.",
+      "impact_es": "La evasión combina presión sobre los ingresos y riesgo operativo para un servicio que busca recuperar capacidad y confiabilidad. Sin embargo, la fuente no informa una nueva medida de fiscalización ni contratación ya aprobada.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Expansión Política",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://politica.expansion.mx/cdmx/2026/12/01/ecobici-cdmx-2027",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Bicicleta compartilhada / orçamento e expansão de rede",
+      "theme_es": "Bicicleta compartida / presupuesto y expansión de red",
+      "title_pt": "Projeto orçamentário da CDMX prevê expansão do Ecobici para três novas alcaldías",
+      "title_es": "El proyecto presupuestario de CDMX prevé expandir Ecobici a tres nuevas alcaldías",
+      "summary_pt": "A Expansión Política informa que o projeto de orçamento de 2027 prevê MXN 135,7 milhões para ampliar o Ecobici a Iztapalapa, Iztacalco e Tlalpan. A proposta menciona crescimento de 9.300 para 15 mil bicicletas e de 687 para 1.111 estações, com meta de 165 mil viagens diárias.",
+      "summary_es": "Expansión Política informa que el proyecto de presupuesto de 2027 prevé MXN 135,7 millones para ampliar Ecobici a Iztapalapa, Iztacalco y Tlalpan. La propuesta menciona el crecimiento de 9.300 a 15 mil bicicletas y de 687 a 1.111 estaciones, con meta de 165 mil viajes diarios.",
+      "impact_pt": "A expansão levaria a micromobilidade compartilhada a territórios periféricos e amplia a escala potencial do sistema. Trata-se de previsão de projeto orçamentário, não de dotação aprovada nem de implantação concluída.",
+      "impact_es": "La expansión llevaría la micromovilidad compartida a territorios periféricos y amplía la escala potencial del sistema. Se trata de una previsión del proyecto presupuestario, no de una asignación aprobada ni de una implementación concluida.",
+      "members_cited": []
+    },
+    {
+      "id": "URY-01",
+      "country": "Uruguay",
+      "signal": "watch",
+      "source": "El Observador",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://www.elobservador.com.uy/nacional/cambios-el-boleto-suburbano-cuanto-costara-viajar-y-cuando-se-penalizara-el-pago-efectivo-n6065391",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Tarifas / pagamento eletrônico",
+      "theme_es": "Tarifas / pago electrónico",
+      "title_pt": "Reajuste do transporte suburbano no Uruguai passa a valer; dinheiro terá adicional em 2027",
+      "title_es": "Entra en vigor el ajuste del transporte suburbano en Uruguay; el efectivo tendrá recargo en 2027",
+      "summary_pt": "El Observador informa que a tarifa suburbana teve reajuste de 3,09% a partir de 1º de dezembro. A reportagem atribui à resolução da Dirección Nacional de Transporte/MTOP a previsão de adicional de 5% para pagamento em dinheiro a partir de 1º de março de 2027.",
+      "summary_es": "El Observador informa que la tarifa suburbana tuvo un ajuste de 3,09% desde el 1 de diciembre. La nota atribuye a una resolución de la Dirección Nacional de Transporte/MTOP la previsión de un recargo de 5% para el pago en efectivo a partir del 1 de marzo de 2027.",
+      "impact_pt": "A medida combina alteração tarifária imediata com sinal econômico para migração ao pagamento eletrônico no transporte suburbano. A aplicação do adicional ainda é futura e deve ser acompanhada na regulamentação e na operação.",
+      "impact_es": "La medida combina un cambio tarifario inmediato con una señal económica para migrar al pago electrónico en el transporte suburbano. La aplicación del recargo sigue siendo futura y debe monitorearse en la regulación y operación.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Equador",
+    "Guatemala",
+    "Panama",
+    "Paraguay",
+    "Peru"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 2,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 1,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-02-0830-fontes-proprias.md",
+    "2026-12-02-0930-imprensa-instituicoes.md",
+    "2026-12-02-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-25",
+    "2026-12-02"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}

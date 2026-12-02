@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "cards": 4,
+  "countries": 4,
+  "country_counts": {
+    "Colombia": 1,
+    "Costa Rica": 1,
+    "Mexico": 1,
+    "Uruguay": 1
+  },
+  "signal_counts": {
+    "op": 2,
+    "watch": 2
+  },
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 2,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 1,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 1
+  },
+  "google_news_final_urls": 0,
+  "local_qa": "passed",
+  "pdf": "not generated: established WeasyPrint converter missing libpangoft2-1.0-0",
+  "public_qa": "not deployed"
+}
