@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-03",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Agência Câmara",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.camara.leg.br/noticias/1324949-comissao-aprova-uso-de-aplicativos-para-informar-usuarios-do-transporte-publico",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Informação ao passageiro / regulação digital",
+      "theme_es": "Información al pasajero / regulación digital",
+      "title_pt": "Comissão da Câmara aprova proposta sobre informação digital ao passageiro",
+      "title_es": "Comisión de la Cámara aprueba propuesta sobre información digital al pasajero",
+      "summary_pt": "A Comissão de Desenvolvimento Urbano aprovou substitutivo ao PL 2492/22 para explicitar aplicativos móveis e páginas na internet no direito à informação gratuita e acessível sobre linhas, itinerários, horários, tarifas e integração no transporte público.",
+      "summary_es": "La Comisión de Desarrollo Urbano aprobó un texto sustitutivo al PL 2492/22 para explicitar las aplicaciones móviles y páginas de internet dentro del derecho a información gratuita y accesible sobre líneas, itinerarios, horarios, tarifas e integración en el transporte público.",
+      "impact_pt": "O texto reforça a agenda de informação ao usuário para autoridades, operadores e fornecedores de tecnologia. Ainda seguirá para outras comissões: não é lei vigente nem cria obrigação imediata.",
+      "impact_es": "El texto refuerza la agenda de información al usuario para autoridades, operadores y proveedores de tecnología. Aún pasará por otras comisiones: no es ley vigente ni crea una obligación inmediata.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "Ministerio de Transportes y Telecomunicaciones",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://mtt.gob.cl/chile-alcanza-los-5-000-buses-electricos-biministro-de-grange-destaca-hito-tras-llegada-de-91-nuevas-unidades/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Ônibus / eletrificação de frota",
+      "theme_es": "Autobuses / electrificación de flota",
+      "title_pt": "Chile alcança marco de 5 mil ônibus elétricos após chegada de 91 unidades",
+      "title_es": "Chile alcanza el hito de 5 mil autobuses eléctricos tras la llegada de 91 unidades",
+      "summary_pt": "O Ministério de Transportes e Telecomunicações informou que o país alcançou 5 mil ônibus elétricos, marco associado à chegada de 91 novas unidades para o sistema de transporte público.",
+      "summary_es": "El Ministerio de Transportes y Telecomunicaciones informó que el país alcanzó 5 mil autobuses eléctricos, hito asociado a la llegada de 91 nuevas unidades para el sistema de transporte público.",
+      "impact_pt": "O anúncio indica escala crescente da eletrificação e demanda atenção à infraestrutura, à operação e aos contratos da frota. Não autoriza concluir que toda a rede ou todas as cidades chilenas já estejam eletrificadas.",
+      "impact_es": "El anuncio indica una escala creciente de electrificación y exige atención a infraestructura, operación y contratos de flota. No permite concluir que toda la red o todas las ciudades chilenas ya estén electrificadas.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-02",
+      "country": "Chile",
+      "signal": "watch",
+      "source": "Publimetro Chile",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://www.publimetro.cl/noticias/2026/12/01/intervenciones-en-17-estaciones-del-metro-de-santiago-siguen-sin-acuerdos-de-ejecucion/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Metrô / segurança e execução de intervenções",
+      "theme_es": "Metro / seguridad y ejecución de intervenciones",
+      "title_pt": "Intervenções de segurança em 17 estações do Metro de Santiago seguem sem acordo de execução",
+      "title_es": "Intervenciones de seguridad en 17 estaciones del Metro de Santiago siguen sin acuerdo de ejecución",
+      "summary_pt": "A Publimetro Chile reporta que intervenções de segurança previstas em 17 estações do Metro de Santiago permanecem sem acordo de execução entre os atores envolvidos, apesar de compromissos e anúncios anteriores.",
+      "summary_es": "Publimetro Chile informa que las intervenciones de seguridad previstas en 17 estaciones del Metro de Santiago siguen sin acuerdo de ejecución entre los actores involucrados, pese a compromisos y anuncios previos.",
+      "impact_pt": "O caso sinaliza risco de implementação para uma agenda de segurança em estações. A reportagem não deve ser lida como obra iniciada, contratação concluída ou solução já entregue.",
+      "impact_es": "El caso señala un riesgo de implementación para la agenda de seguridad en estaciones. La nota no debe leerse como obra iniciada, contratación cerrada o solución ya entregada.",
+      "members_cited": [
+        "Metro de Santiago"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "watch",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.pasajero7.com/impulsan-diagnostico-nacional-las-acciones-combatir-la-violencia-contra-mujeres-en-transporte-publico/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Segurança / prevenção da violência contra mulheres",
+      "theme_es": "Seguridad / prevención de la violencia contra las mujeres",
+      "title_pt": "Comissão impulsiona diagnóstico nacional sobre prevenção da violência contra mulheres no transporte",
+      "title_es": "Comisión impulsa diagnóstico nacional sobre prevención de la violencia contra las mujeres en el transporte",
+      "summary_pt": "A Pasajero7 informa que uma comissão aprovou ponto de acordo para solicitar às autoridades federais um diagnóstico sobre políticas e ações de prevenção e enfrentamento à violência contra mulheres no transporte público.",
+      "summary_es": "Pasajero7 informa que una comisión aprobó un punto de acuerdo para solicitar a las autoridades federales un diagnóstico sobre políticas y acciones de prevención y respuesta frente a la violencia contra las mujeres en el transporte público.",
+      "impact_pt": "A iniciativa pode organizar evidências para políticas de segurança e mobilidade com recorte de gênero. É um encaminhamento de diagnóstico, não uma medida operacional já implantada.",
+      "impact_es": "La iniciativa puede organizar evidencia para políticas de seguridad y movilidad con enfoque de género. Es un trámite de diagnóstico, no una medida operativa ya implementada.",
+      "members_cited": []
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "op",
+      "source": "Panamá América",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.panamaamerica.com.pa/sociedad/panama-y-san-miguelito-tendran-58-nuevos-buses-para-mejorar-la-cobertura-del-transporte-publico-1282897",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ônibus / ampliação de cobertura",
+      "theme_es": "Autobuses / ampliación de cobertura",
+      "title_pt": "Panamá e San Miguelito devem receber 58 ônibus para ampliar cobertura da MiBus",
+      "title_es": "Panamá y San Miguelito recibirían 58 autobuses para ampliar la cobertura de MiBus",
+      "summary_pt": "A Panamá América reporta a incorporação programada de 58 ônibus médios para reforçar a cobertura do transporte público em Panamá e San Miguelito.",
+      "summary_es": "Panamá América informa la incorporación programada de 58 autobuses medianos para reforzar la cobertura del transporte público en Panamá y San Miguelito.",
+      "impact_pt": "O reforço pode ampliar a oferta em uma área metropolitana de alta demanda. A matéria não confirma que a frota já esteja integralmente em operação, nem detalha rotas ou cronograma final.",
+      "impact_es": "El refuerzo puede ampliar la oferta en un área metropolitana de alta demanda. La nota no confirma que toda la flota ya esté en operación ni detalla rutas o cronograma final.",
+      "members_cited": [
+        "MiBus Panamá"
+      ]
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "risk",
+      "source": "La Lupa",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://lalupa.pe/peru/pnp-detuvo-a-77-extorsionadores-de-transporte-publico-en-noviembre-126882",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Segurança / extorsão contra transporte público",
+      "theme_es": "Seguridad / extorsión contra el transporte público",
+      "title_pt": "PNP informa 77 detenções ligadas à extorsão contra o transporte público em novembro",
+      "title_es": "PNP informa 77 detenciones vinculadas a la extorsión contra el transporte público en noviembre",
+      "summary_pt": "A La Lupa atribui à Polícia Nacional do Peru o balanço de 77 pessoas detidas em novembro em ações relacionadas à extorsão contra o transporte público.",
+      "summary_es": "La Lupa atribuye a la Policía Nacional del Perú el balance de 77 personas detenidas en noviembre en acciones relacionadas con la extorsión contra el transporte público.",
+      "impact_pt": "O dado mantém o risco de segurança e continuidade operacional no centro da agenda. Detenções correspondem a ações e alegações policiais, não a condenações nem a evidência de que o risco sistêmico esteja resolvido.",
+      "impact_es": "El dato mantiene el riesgo de seguridad y continuidad operativa en el centro de la agenda. Las detenciones corresponden a acciones y alegaciones policiales, no a condenas ni a evidencia de que el riesgo sistémico esté resuelto.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 0,
+    "Colombia": 2,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 1,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-03-0830-fontes-proprias.md",
+    "2026-12-03-0930-imprensa-instituicoes.md",
+    "2026-12-03-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-26",
+    "2026-12-03"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
