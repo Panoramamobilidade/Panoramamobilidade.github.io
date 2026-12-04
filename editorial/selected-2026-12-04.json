@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-04",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://diariodotransporte.com.br/2026/12/03/em-primeira-mao-antt-assina-revogacao-de-21-decisoes-de-linhas-de-onibus-da-lider-sampaio-trans-acreana-fabbitur-e-sao-jose-e-medida-amplia-incertezas-sobre-abertura-do-mercado-rodoviario/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Rodoviário interestadual / regulação",
+      "theme_es": "Transporte interurbano / regulación",
+      "title_pt": "ANTT revoga 21 decisões sobre linhas interestaduais e amplia incerteza regulatória",
+      "title_es": "ANTT revoca 21 decisiones sobre rutas interestatales y amplía la incertidumbre regulatoria",
+      "summary_pt": "O Diário do Transporte reporta que a ANTT revogou 21 decisões ligadas a 17 novas linhas e quatro ampliações de serviços rodoviários interestaduais, envolvendo cinco empresas, no contexto da suspensão da Janela Extraordinária.",
+      "summary_es": "Diário do Transporte informa que la ANTT revocó 21 decisiones vinculadas a 17 nuevas rutas y cuatro ampliaciones de servicios interurbanos interestatales, que involucran a cinco empresas, en el contexto de la suspensión de la Ventana Extraordinaria.",
+      "impact_pt": "A medida não representa abertura nem entrada em operação de serviços. Ela prolonga a necessidade de acompanhar regras, autorizações e previsibilidade para operadores e usuários do mercado interestadual.",
+      "impact_es": "La medida no representa una apertura ni el inicio de operación de servicios. Prolonga la necesidad de monitorear reglas, autorizaciones y previsibilidad para operadores y usuarios del mercado interestatal.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "watch",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-11-27",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/transmilenio-bogota-presentaron-al-sector-privado-la-estacion-central",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Integração intermodal / estruturação de projeto",
+      "theme_es": "Integración intermodal / estructuración de proyecto",
+      "title_pt": "TransMilenio apresenta termo preliminar da Estação Central ao setor privado",
+      "title_es": "TransMilenio presenta al sector privado un documento preliminar para la Estación Central",
+      "summary_pt": "Bogotá apresentou ao mercado uma folha de termos preliminar para a Estação Central, concebida para articular uma estação do TransMilenio, a estação 13 da Linha 1 do Metrô e o terminal do Regiotram de Occidente.",
+      "summary_es": "Bogotá presentó al mercado una hoja de términos preliminar para la Estación Central, concebida para articular una estación de TransMilenio, la estación 13 de la Línea 1 del Metro y la terminal del Regiotram de Occidente.",
+      "impact_pt": "É um passo de estruturação e busca de participação privada para integração de redes. Não corresponde a contrato adjudicado, financiamento fechado ou obra iniciada.",
+      "impact_es": "Es un paso de estructuración y búsqueda de participación privada para integrar redes. No equivale a un contrato adjudicado, financiamiento cerrado ni obra iniciada.",
+      "members_cited": [
+        "TransMilenio"
+      ]
+    },
+    {
+      "id": "CRI-01",
+      "country": "Costa Rica",
+      "signal": "watch",
+      "source": "Teletica",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://www.teletica.com/nacional/tren-llegara-al-centro-de-paraiso-en-2027-tras-anos-de-espera_422292",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Trem de passageiros / obras e cronograma",
+      "theme_es": "Tren de pasajeros / obras y cronograma",
+      "title_pt": "INCOFER projeta levar o trem ao centro de Paraíso no início de 2027",
+      "title_es": "INCOFER proyecta llevar el tren al centro de Paraíso a inicios de 2027",
+      "summary_pt": "A Teletica informa que o trecho pendente de cerca de 2,5 km entre Plaza Paraíso e o centro do cantão tem conclusão prevista para os primeiros meses de 2027, com obras de via, drenagem, pontes e contenção em andamento.",
+      "summary_es": "Teletica informa que el tramo pendiente de unos 2,5 km entre Plaza Paraíso y el centro del cantón tiene conclusión prevista para los primeros meses de 2027, con obras de vía, drenaje, puentes y contención en marcha.",
+      "impact_pt": "A atualização delimita a etapa restante para completar o acesso ferroviário ao centro. É projeção de cronograma, não entrega operacional atual; o serviço já chegava a Paraíso desde 2023.",
+      "impact_es": "La actualización delimita la etapa pendiente para completar el acceso ferroviario al centro. Es una proyección de cronograma, no una entrega operativa actual; el servicio ya llegaba a Paraíso desde 2023.",
+      "members_cited": []
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "watch",
+      "source": "El Universo",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.eluniverso.com/comunidad/ecuador/camaras-gps-y-dispositivos-de-alerta-del-transporte-publico-se-conectaran-al-ecu911-nota/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Segurança / dados e resposta a emergências",
+      "theme_es": "Seguridad / datos y respuesta a emergencias",
+      "title_pt": "Resolução prepara integração de câmeras, GPS e alertas do transporte ao ECU911",
+      "title_es": "Resolución prepara la integración de cámaras, GPS y alertas del transporte con el ECU911",
+      "summary_pt": "El Universo reporta a apresentação de uma resolução para regular a interconexão de videovigilância, geolocalização e botões de alerta de unidades de transporte público com a plataforma do ECU911.",
+      "summary_es": "El Universo informa la presentación de una resolución para regular la interconexión de videovigilancia, geolocalización y botones de alerta de unidades de transporte público con la plataforma ECU911.",
+      "impact_pt": "A iniciativa pode padronizar dados e coordenação de resposta a emergências. O anúncio não permite afirmar que toda a frota já esteja conectada ou que a solução esteja plenamente implantada.",
+      "impact_es": "La iniciativa puede estandarizar datos y coordinación de respuesta a emergencias. El anuncio no permite afirmar que toda la flota ya esté conectada o que la solución esté plenamente implementada.",
+      "members_cited": []
+    },
+    {
+      "id": "GTM-01",
+      "country": "Guatemala",
+      "signal": "risk",
+      "source": "TV Azteca Guatemala",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://tvaztecaguate.com/departamentales/2026/12/01/por-segunda-ocasion-en-menos-de-una-semana-suspenden-el-transporte-publico-en-antigua-guatemala/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Segurança / continuidade operacional",
+      "theme_es": "Seguridad / continuidad operativa",
+      "title_pt": "Transporte público de Antigua é suspenso novamente após ataque contra motorista",
+      "title_es": "El transporte público de Antigua se suspende de nuevo tras un ataque contra un conductor",
+      "summary_pt": "A TV Azteca Guatemala relata a segunda suspensão do transporte público de Antigua em menos de uma semana, após ataque contra um motorista; a cobertura associa o contexto a ameaças e extorsão contra transportadores.",
+      "summary_es": "TV Azteca Guatemala reporta la segunda suspensión del transporte público de Antigua en menos de una semana, tras un ataque contra un conductor; la cobertura vincula el contexto a amenazas y extorsión contra transportistas.",
+      "impact_pt": "A interrupção repetida expõe um risco de continuidade do serviço e de segurança de trabalhadores e passageiros. As alegações atribuídas a agressores não devem ser tratadas como fato judicialmente comprovado.",
+      "impact_es": "La interrupción repetida expone un riesgo para la continuidad del servicio y la seguridad de trabajadores y pasajeros. Las alegaciones atribuidas a agresores no deben tratarse como hechos judicialmente comprobados.",
+      "members_cited": []
+    },
+    {
+      "id": "GTM-02",
+      "country": "Guatemala",
+      "signal": "monitor",
+      "source": "La Red 106.1 FM",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://www.lared1061.com/posts/buses-extraurbanos-podrian-dejar-de-ingresar-hasta-el-trebol-con-nueva-central-de-transferencia",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Integração / terminal de transferência",
+      "theme_es": "Integración / terminal de transferencia",
+      "title_pt": "Município estuda central de transferência para ônibus extraurbanos no El Trébol",
+      "title_es": "El municipio estudia una central de transferencia para autobuses extraurbanos en El Trébol",
+      "summary_pt": "A La Red informa que a Emetra avalia uma central em El Molino de las Flores para receber ônibus de Antigua Guatemala, Chimaltenango e Sacatepéquez, com transbordo para Aerómetro e Transmetro em vez do acesso ao El Trébol.",
+      "summary_es": "La Red informa que Emetra evalúa una central en El Molino de las Flores para recibir autobuses de Antigua Guatemala, Chimaltenango y Sacatepéquez, con transbordo hacia Aerómetro y Transmetro en lugar del acceso a El Trébol.",
+      "impact_pt": "A proposta aponta uma possível reorganização de acessos e integração metropolitana. Está em formulação: não é licitação, central construída nem mudança já aplicada ao serviço.",
+      "impact_es": "La propuesta apunta a una posible reorganización de accesos e integración metropolitana. Está en formulación: no es una licitación, una central construida ni un cambio ya aplicado al servicio.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Chilango",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.chilango.com/noticias/transporte/ecobici-llegara-a-gam-xochimilco-tlahuac-y-estrena-1500-bicis-asi-son/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Micromobilidade pública / expansão territorial",
+      "theme_es": "Micromovilidad pública / expansión territorial",
+      "title_pt": "CDMX anuncia expansão territorial do Ecobici e 1.500 bicicletas renovadas",
+      "title_es": "CDMX anuncia expansión territorial de Ecobici y 1.500 bicicletas renovadas",
+      "summary_pt": "A Chilango informa que a Cidade do México incorporou 1.500 bicicletas com localização satelital e anunciou a expansão do Ecobici para novas alcaldías, além do escopo previsto na licitação do sistema.",
+      "summary_es": "Chilango informa que la Ciudad de México incorporó 1.500 bicicletas con localización satelital y anunció la expansión de Ecobici hacia nuevas alcaldías, además del alcance previsto en la licitación del sistema.",
+      "impact_pt": "O anúncio amplia a agenda de micromobilidade pública e de capilaridade territorial. O card registra expansão anunciada; não a apresenta como contrato concluído nem como operação plena nas novas áreas.",
+      "impact_es": "El anuncio amplía la agenda de micromovilidad pública y capilaridad territorial. La tarjeta registra una expansión anunciada; no la presenta como contrato concluido ni como operación plena en las nuevas zonas.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-02",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Excélsior",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://www.excelsior.com.mx/nacional/garantiza-sict-cumplimiento-normativo-obras-complementarias-tren-mexico-queretaro",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ferrovia / obras complementares e integração urbana",
+      "theme_es": "Ferrocarril / obras complementarias e integración urbana",
+      "title_pt": "SICT detalha 56 obras complementares ligadas ao Trem México–Querétaro",
+      "title_es": "SICT detalla 56 obras complementarias vinculadas al Tren México–Querétaro",
+      "summary_pt": "O Excélsior, com atribuição à SICT, informa um pacote de 56 intervenções complementares em cinco municípios de Querétaro: passos veiculares e pedonais, obras viárias, hidráulicas, de espaço público e estacionamento.",
+      "summary_es": "Excélsior, con atribución a la SICT, informa un paquete de 56 intervenciones complementarias en cinco municipios de Querétaro: pasos vehiculares y peatonales, obras viales, hidráulicas, de espacio público y estacionamiento.",
+      "impact_pt": "O conjunto evidencia que a implantação ferroviária exige adaptações urbanas além da via principal. A notícia descreve intervenções autorizadas e compromissos de conformidade, não a conclusão dessas obras.",
+      "impact_es": "El conjunto evidencia que la implantación ferroviaria exige adaptaciones urbanas más allá de la vía principal. La noticia describe intervenciones autorizadas y compromisos de cumplimiento, no la finalización de esas obras.",
+      "members_cited": []
+    },
+    {
+      "id": "PRY-01",
+      "country": "Paraguay",
+      "signal": "monitor",
+      "source": "PNUD",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-11/documento_tecnico_electromovilidad_en_paraguay_0.pdf",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Estudos e publicações / eletromobilidade",
+      "theme_es": "Estudios y publicaciones / electromovilidad",
+      "title_pt": "Documento do PNUD contextualiza a eletromobilidade e a reforma do transporte no Paraguai",
+      "title_es": "Documento del PNUD contextualiza la electromovilidad y la reforma del transporte en Paraguay",
+      "summary_pt": "O documento técnico do PNUD reúne o marco da mobilidade elétrica no Paraguai e referencia a Lei 7.617/2026, de reforma do transporte, como parte do contexto institucional para transição e modernização do setor.",
+      "summary_es": "El documento técnico del PNUD reúne el marco de la movilidad eléctrica en Paraguay y referencia la Ley 7.617/2026, de reforma del transporte, como parte del contexto institucional para la transición y modernización del sector.",
+      "impact_pt": "É uma publicação de contexto e monitoramento para políticas, frota e infraestrutura, não um anúncio de nova aprovação, obra ou implantação. A leitura útil é sobre prioridades e condições de execução.",
+      "impact_es": "Es una publicación de contexto y monitoreo para políticas, flota e infraestructura, no un anuncio de nueva aprobación, obra o implementación. Su valor está en las prioridades y condiciones de ejecución.",
+      "members_cited": [],
+      "source_date_label_pt": "novembro de 2026",
+      "source_date_label_es": "noviembre de 2026"
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "Gestión",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://gestion.pe/peru/politica/congreso-aprueban-dictamen-que-castiga-con-cadena-perpetua-extorsion-al-transporte-publico-noticia/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Segurança / resposta legislativa à extorsão",
+      "theme_es": "Seguridad / respuesta legislativa a la extorsión",
+      "title_pt": "Comissão do Congresso aprova parecer sobre endurecimento penal da extorsão no transporte",
+      "title_es": "Comisión del Congreso aprueba dictamen para endurecer las penas por extorsión en el transporte",
+      "summary_pt": "A Gestión reporta a aprovação, em comissão do Congresso, de um parecer que prevê endurecimento penal para extorsão contra o transporte público, em resposta à agenda de violência que afeta operadores e trabalhadores.",
+      "summary_es": "Gestión informa la aprobación, en una comisión del Congreso, de un dictamen que prevé endurecer las penas por extorsión contra el transporte público, en respuesta a la agenda de violencia que afecta a operadores y trabajadores.",
+      "impact_pt": "O parecer ainda não é lei vigente nem prova de redução do risco operacional. Acompanhamento deve observar votação plenária, texto final, promulgação e efeitos efetivos sobre o serviço.",
+      "impact_es": "El dictamen aún no es ley vigente ni prueba una reducción del riesgo operativo. El seguimiento debe observar la votación plenaria, el texto final, la promulgación y los efectos reales sobre el servicio.",
+      "members_cited": []
+    },
+    {
+      "id": "URY-01",
+      "country": "Uruguay",
+      "signal": "op",
+      "source": "El Observador",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://www.elobservador.com.uy/nacional/boletos-gratuitos-estudiantes-como-recargar-la-tarjeta-stm-arriba-del-omnibus-y-que-lineas-se-puede-hacer-n6066022",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Bilhetagem / acesso estudantil",
+      "theme_es": "Billetaje / acceso estudiantil",
+      "title_pt": "Benefício estudantil do STM passa a ter recarga a bordo em operadores selecionados",
+      "title_es": "El beneficio estudiantil STM incorpora recarga a bordo en operadores seleccionados",
+      "summary_pt": "El Observador informa que estudantes beneficiários podem recarregar o benefício gratuito a bordo em empresas com tecnologia STM 3.0, incluindo Casanova, COETC, COME, Copsa, Cutcsa e UCOT.",
+      "summary_es": "El Observador informa que estudiantes beneficiarios pueden recargar el beneficio gratuito a bordo en empresas con tecnología STM 3.0, incluidas Casanova, COETC, COME, Copsa, Cutcsa y UCOT.",
+      "impact_pt": "A funcionalidade reduz uma etapa de acesso para parte dos usuários e coloca a interoperabilidade tecnológica no centro da expansão. Não cobre integralmente a rede: operadoras em STM 2.0 seguem temporariamente fora, e o benefício pausa em janeiro.",
+      "impact_es": "La funcionalidad reduce una etapa de acceso para parte de los usuarios y sitúa la interoperabilidad tecnológica en el centro de la expansión. No cubre toda la red: las operadoras en STM 2.0 siguen temporalmente fuera y el beneficio se pausa en enero.",
+      "members_cited": [
+        "CUTCSA"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Chile",
+    "Panama"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 1,
+    "Equador": 1,
+    "Guatemala": 0,
+    "Mexico": 0,
+    "Panama": 2,
+    "Paraguay": 1,
+    "Peru": 1,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-04-0830-fontes-proprias.md",
+    "2026-12-04-0930-imprensa-instituicoes.md",
+    "2026-12-04-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-27",
+    "2026-12-04"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
