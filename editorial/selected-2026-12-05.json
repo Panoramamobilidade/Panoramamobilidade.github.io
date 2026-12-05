@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-05",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "watch",
+      "source": "El Cronista",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.cronista.com/economia-politica/aumenta-el-transporte-publico-en-caba-cuanto-cuesta-viajar-en-colectivo-y-subte-ahora/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Tarifas / transporte urbano em Buenos Aires",
+      "theme_es": "Tarifas / transporte urbano en Buenos Aires",
+      "title_pt": "Buenos Aires aplica reajuste mensal de 4,2% em ônibus locais e no Subte",
+      "title_es": "Buenos Aires aplica un ajuste mensual de 4,2% en autobuses locales y el Subte",
+      "summary_pt": "El Cronista informa que entrou em vigor um reajuste de 4,2% nas linhas de ônibus cujos trajetos ocorrem integralmente na Cidade de Buenos Aires e na rede de Subte. A tarifa geral do Subte passa a ARS 1.966, segundo a reportagem.",
+      "summary_es": "El Cronista informa que entró en vigor un ajuste de 4,2% en las líneas de autobús cuyos recorridos se realizan íntegramente en la Ciudad de Buenos Aires y en la red de Subte. La tarifa general del Subte pasa a ARS 1.966, según el reporte.",
+      "impact_pt": "É um ajuste tarifário urbano dentro do mecanismo mensal da cidade. Não deve ser lido como nova tarifa para todo o AMBA, pois não se aplica automaticamente às linhas nacionais que cruzam para a província.",
+      "impact_es": "Es un ajuste tarifario urbano dentro del mecanismo mensual de la ciudad. No debe leerse como una nueva tarifa para todo el AMBA, pues no se aplica automáticamente a las líneas nacionales que cruzan hacia la provincia.",
+      "members_cited": [
+        "METROVIAS S.A. (EMOVA)",
+        "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+      ]
+    },
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "op",
+      "source": "La Razón",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://larazon.bo/ciudades/2026/12/04/la-paz-uso-obligatorio-de-gps-en-el-transporte-publico/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Dados / gestão operacional e informação ao passageiro",
+      "theme_es": "Datos / gestión operativa e información al pasajero",
+      "title_pt": "La Paz prevê GPS obrigatório no transporte urbano a partir de janeiro de 2027",
+      "title_es": "La Paz prevé GPS obligatorio en el transporte urbano a partir de enero de 2027",
+      "summary_pt": "La Razón informa que os pilotos das aplicações SUBEN e SALE devem terminar em dezembro e que o uso de GPS passará a ser obrigatório no transporte público urbano de La Paz em janeiro de 2027.",
+      "summary_es": "La Razón informa que los pilotos de las aplicaciones SUBEN y SALE deberían concluir en diciembre y que el uso de GPS será obligatorio en el transporte público urbano de La Paz en enero de 2027.",
+      "impact_pt": "A medida busca apoiar o combate ao trameaje e ampliar visibilidade sobre a operação. É um marco anunciado para 2027, não uma implantação integral já concluída.",
+      "impact_es": "La medida busca apoyar el combate al trameaje y ampliar la visibilidad sobre la operación. Es un hito anunciado para 2027, no una implementación integral ya concluida.",
+      "members_cited": []
+    },
+    {
+      "id": "BOL-02",
+      "country": "Bolivia",
+      "signal": "risk",
+      "source": "La Razón",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://larazon.bo/economia-y-empresa/2026/12/04/transporte-publico-vuelve-a-la-normalidad-en-la-paz-y-el-alto-aun-no-hay-viajes/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Risco operacional / continuidade do serviço",
+      "theme_es": "Riesgo operativo / continuidad del servicio",
+      "title_pt": "Transporte urbano retoma gradualmente em La Paz e El Alto; viagens interdepartamentais seguem afetadas",
+      "title_es": "El transporte urbano se recupera gradualmente en La Paz y El Alto; los viajes interdepartamentales siguen afectados",
+      "summary_pt": "A paralisação nacional de transportadores afetou o transporte urbano e as viagens interdepartamentais. Em 4 de dezembro, a reportagem registrava retomada gradual em La Paz e El Alto, mas manutenção da suspensão das viagens interdepartamentais.",
+      "summary_es": "El paro nacional de transportistas afectó al transporte urbano y a los viajes interdepartamentales. El 4 de diciembre, el reporte registraba una recuperación gradual en La Paz y El Alto, pero la continuidad de la suspensión de los viajes interdepartamentales.",
+      "impact_pt": "A retomada parcial não encerra o risco: a continuidade do serviço dependia da negociação e da normalização interdepartamental. O caso exige acompanhamento de abastecimento e condições operacionais.",
+      "impact_es": "La recuperación parcial no cierra el riesgo: la continuidad del servicio dependía de la negociación y de la normalización interdepartamental. El caso requiere seguimiento del abastecimiento y de las condiciones operativas.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://technibus.com.br/2026/12/01/monitor-mostra-quanto-custa-a-passagem-de-onibus-em-619-municipios",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Tarifas / evidência setorial",
+      "theme_es": "Tarifas / evidencia sectorial",
+      "title_pt": "Monitor da Tarifaoteca reúne tarifas de ônibus em 619 municípios",
+      "title_es": "El Monitor de Tarifaoteca reúne tarifas de autobús en 619 municipios",
+      "summary_pt": "A Technibus informa que o Monitor da Tarifaoteca consolidou valores de tarifas de ônibus em 619 municípios e aponta dezembro e janeiro como período recorrente de reajustes tarifários.",
+      "summary_es": "Technibus informa que el Monitor de Tarifaoteca consolidó valores de tarifas de autobús en 619 municipios y señala diciembre y enero como un período recurrente de ajustes tarifarios.",
+      "impact_pt": "O material é uma base de acompanhamento comparável para o debate tarifário. Não corresponde a um anúncio regulatório nem autoriza inferir reajuste iminente em cada município monitorado.",
+      "impact_es": "El material es una base de seguimiento comparable para el debate tarifario. No equivale a un anuncio regulatorio ni permite inferir un ajuste inminente en cada municipio monitoreado.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "Ministerio de Transportes y Telecomunicaciones",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://mtt.gob.cl/chile-alcanza-los-5-000-buses-electricos-biministro-de-grange-destaca-hito-tras-llegada-de-91-nuevas-unidades/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Eletromobilidade / renovação de frota",
+      "theme_es": "Electromovilidad / renovación de flota",
+      "title_pt": "Chile alcança 5 mil ônibus elétricos; 91 novas unidades reforçarão o norte de Santiago",
+      "title_es": "Chile alcanza 5.000 autobuses eléctricos; 91 nuevas unidades reforzarán el norte de Santiago",
+      "summary_pt": "O MTT informa que o país alcançou 5 mil ônibus elétricos em circulação: 4,5 mil na Região Metropolitana e 500 em outras regiões. As 91 unidades recém-chegadas devem reforçar dez serviços em Quilicura, Conchalí, Independencia e Recoleta.",
+      "summary_es": "El MTT informa que el país alcanzó 5.000 autobuses eléctricos en circulación: 4.500 en la Región Metropolitana y 500 en otras regiones. Las 91 unidades recién llegadas reforzarán diez servicios en Quilicura, Conchalí, Independencia y Recoleta.",
+      "impact_pt": "O marco combina escala nacional de eletrificação com reforço direcionado de oferta em bairros do norte de Santiago. A notícia descreve chegada e destinação prevista, não a entrada simultânea de todos os veículos em operação.",
+      "impact_es": "El hito combina escala nacional de electrificación con un refuerzo focalizado de la oferta en barrios del norte de Santiago. La noticia describe la llegada y el destino previsto, no la entrada simultánea de todos los vehículos en operación.",
+      "members_cited": [
+        "DTPM/Red Movilidad"
+      ]
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "watch",
+      "source": "Valora Analitik",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://www.valoraanalitik.com/transmilenio-confirma-nuevos-avances-en-la-avenida-68-y-revela-cuando-funcionaria-la-conexion-con-la-septima/?noamp=mobile",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "BRT / obras e cronograma operacional",
+      "theme_es": "BRT / obras y cronograma operativo",
+      "title_pt": "TransMilenio atualiza cronograma da Avenida 68 e projeta conexão com a Séptima em 2027",
+      "title_es": "TransMilenio actualiza el cronograma de la Avenida 68 y proyecta conexión con la Séptima en 2027",
+      "summary_pt": "A Valora Analitik reporta operação progressiva dos grupos 3 e 4 da troncal Avenida 68 em dezembro de 2026, com expectativa de conexão operacional entre Autopista Sur e Avenida 26 ainda neste mês. A ligação à Carrera Séptima é projetada para 2027.",
+      "summary_es": "Valora Analitik reporta la operación progresiva de los grupos 3 y 4 de la troncal Avenida 68 en diciembre de 2026, con expectativa de conexión operativa entre Autopista Sur y Avenida 26 este mes. La conexión con la Carrera Séptima se proyecta para 2027.",
+      "impact_pt": "O cronograma aponta etapas concretas de integração do corredor, mas não equivale à conclusão integral da troncal. Permanecem pendências em frentes de obra, inclusive no grupo 8, e marcos futuros sem data exata.",
+      "impact_es": "El cronograma apunta a etapas concretas de integración del corredor, pero no equivale a la finalización integral de la troncal. Persisten pendientes en frentes de obra, incluido el grupo 8, y hitos futuros sin fecha exacta.",
+      "members_cited": [
+        "TransMilenio"
+      ]
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "monitor",
+      "source": "Metro de Quito",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://metrodequito.gob.ec/tercer-aniversario/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Metrô / desempenho operacional",
+      "theme_es": "Metro / desempeño operativo",
+      "title_pt": "Metro de Quito completa três anos com mais de 180 milhões de viagens acumuladas",
+      "title_es": "Metro de Quito cumple tres años con más de 180 millones de viajes acumulados",
+      "summary_pt": "O Metro de Quito registra mais de 180 milhões de viagens acumuladas em três anos de operação, média de cerca de 230 mil viagens por dia e conexão entre Quitumbe e Labrador por 15 estações.",
+      "summary_es": "Metro de Quito registra más de 180 millones de viajes acumulados en tres años de operación, un promedio de cerca de 230.000 viajes diarios y conexión entre Quitumbe y Labrador a través de 15 estaciones.",
+      "impact_pt": "O marco oferece evidência de escala e maturação operacional do sistema. Não é inauguração, expansão de rede nem anúncio de novo investimento.",
+      "impact_es": "El hito aporta evidencia de escala y maduración operativa del sistema. No es una inauguración, expansión de red ni anuncio de nueva inversión.",
+      "members_cited": [
+        "Metro de Quito"
+      ]
+    },
+    {
+      "id": "PRY-01",
+      "country": "Paraguay",
+      "signal": "op",
+      "source": "MOPC / Viceministerio de Transporte",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://mopc.gov.py/transbordos-generaron-un-ahorro-de-mas-de-g-8-000-millones/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Integração tarifária / transbordos",
+      "theme_es": "Integración tarifaria / transbordos",
+      "title_pt": "Integração tarifária por transbordos supera G. 8 bilhões de economia na Grande Assunção",
+      "title_es": "La integración tarifaria por transbordos supera G. 8.000 millones de ahorro en el área metropolitana de Asunción",
+      "summary_pt": "O Viceministério de Transporte informa que a integração por transbordos acumulou mais de 2,7 milhões de transbordos e economia superior a G. 8 bilhões para 508.804 usuários até novembro de 2026.",
+      "summary_es": "El Viceministerio de Transporte informa que la integración por transbordos acumuló más de 2,7 millones de transbordos y un ahorro superior a G. 8.000 millones para 508.804 usuarios hasta noviembre de 2026.",
+      "impact_pt": "A regra de até três ônibus em 120 minutos, com gratuidade ou desconto parcial conforme o caso, indica uso efetivo de uma política de integração. O próximo sinal é a manutenção de cobertura e de confiabilidade do benefício na rede.",
+      "impact_es": "La regla de hasta tres autobuses en 120 minutos, con gratuidad o descuento parcial según el caso, indica uso efectivo de una política de integración. La próxima señal es la continuidad de la cobertura y confiabilidad del beneficio en la red.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "El Peruano",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://elperuano.pe/noticia/310346-atu-intervino-a-mas-de-2000-conductores-sin-licencia-en-operativos-de-fiscalizacion-durante-2026",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Segurança viária / fiscalização",
+      "theme_es": "Seguridad vial / fiscalización",
+      "title_pt": "ATU registra mais de 2 mil condutores sem licença em fiscalizações de 2026",
+      "title_es": "ATU registra más de 2.000 conductores sin licencia en fiscalizaciones de 2026",
+      "summary_pt": "El Peruano informa, com base na ATU, que fiscalizações realizadas em 2026 identificaram mais de 2 mil condutores com licença retida, vencida ou inexistente; 82 casos foram registrados em novembro.",
+      "summary_es": "El Peruano informa, con base en la ATU, que las fiscalizaciones realizadas en 2026 identificaron a más de 2.000 conductores con licencia retenida, vencida o inexistente; se registraron 82 casos en noviembre.",
+      "impact_pt": "O dado acumulado dimensiona uma frente de risco e fiscalização no transporte de Lima e Callao. Não comprova redução do risco nem representa nova exigência regulatória em vigor.",
+      "impact_es": "El dato acumulado dimensiona un frente de riesgo y fiscalización en el transporte de Lima y Callao. No prueba una reducción del riesgo ni representa una nueva exigencia regulatoria vigente.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Costa Rica",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 0,
+    "Brasil": 1,
+    "Chile": 1,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 1,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 1,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-05-0830-fontes-proprias.md",
+    "2026-12-05-0930-imprensa-instituicoes.md",
+    "2026-12-05-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-28",
+    "2026-12-05"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
