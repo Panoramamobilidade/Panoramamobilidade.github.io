@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-06",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "monitor",
+      "source": "Mercado",
+      "source_publication_date": "2026-11-30",
+      "source_url": "https://mercado.com.ar/movilidad/metropol-apunta-a-600-colectivos-a-gnc-y-cinco-estaciones-propias-en-2027",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Transição energética / frota e abastecimento",
+      "theme_es": "Transición energética / flota y abastecimiento",
+      "title_pt": "Metropol projeta 600 coletivos a GNC e cinco estações próprias em 2027",
+      "title_es": "Metropol proyecta 600 colectivos a GNC y cinco estaciones propias en 2027",
+      "summary_pt": "A Metropol informou a projeção de incorporar 600 coletivos movidos a GNC e instalar cinco estações próprias de abastecimento em 2027.",
+      "summary_es": "Metropol informó la proyección de incorporar 600 colectivos a GNC e instalar cinco estaciones propias de abastecimiento en 2027.",
+      "impact_pt": "O plano integra renovação de frota e infraestrutura de abastecimento sob gestão da operadora. É uma projeção empresarial para 2027, não frota já entregue nem política pública aprovada.",
+      "impact_es": "El plan integra renovación de flota e infraestructura de abastecimiento bajo gestión de la operadora. Es una proyección empresarial para 2027, no una flota ya entregada ni una política pública aprobada.",
+      "members_cited": [
+        "Metropol"
+      ]
+    },
+    {
+      "id": "ARG-02",
+      "country": "Argentina",
+      "signal": "watch",
+      "source": "Argentinisches Tageblatt",
+      "source_publication_date": "2026-12-02",
+      "source_url": "https://tageblatt.com.ar/subte-linea-f-buenos-aires-financiamiento-europeo/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Financiamento / infraestrutura metroferroviária",
+      "theme_es": "Financiación / infraestructura metroferroviaria",
+      "title_pt": "União Europeia manifesta interesse em financiar, fornecer tecnologia e equipamento para a futura Linha F",
+      "title_es": "La Unión Europea manifiesta interés en financiar, aportar tecnología y equipamiento para la futura Línea F",
+      "summary_pt": "A União Europeia manifestou interesse em participar da futura Linha F do Subte de Buenos Aires por meio de instrumentos de financiamento, tecnologia e equipamento ferroviário.",
+      "summary_es": "La Unión Europea manifestó interés en participar de la futura Línea F del Subte de Buenos Aires mediante instrumentos de financiación, tecnología y equipamiento ferroviario.",
+      "impact_pt": "A sinalização amplia as alternativas de estruturação do projeto, mas ainda está em etapa prévia: não equivale a contrato assinado, financiamento contratado ou início de obras.",
+      "impact_es": "La señal amplía las alternativas de estructuración del proyecto, pero aún está en una etapa previa: no equivale a contrato firmado, financiación contratada ni inicio de obras.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://technibus.com.br/2026/12/04/eletrificacao-dos-onibus-exige-qualificacao-de-toda-a-cadeia-do-transporte-diz-ieda-de-oliveira-da-eletra",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Eletromobilidade / capacitação operacional",
+      "theme_es": "Electromovilidad / capacitación operativa",
+      "title_pt": "Convênio MTE–UFABC–Eletra destina R$ 3,2 milhões à capacitação para eletromobilidade",
+      "title_es": "Convenio MTE–UFABC–Eletra destina R$ 3,2 millones a capacitación para electromovilidad",
+      "summary_pt": "Convênio formalizado em 2 de dezembro entre Ministério do Trabalho e Emprego, UFABC e Eletra, no Programa Manoel Quirino, prevê R$ 3,2 milhões para formação e requalificação em recarga, manutenção, operação e gestão de energia.",
+      "summary_es": "El convenio formalizado el 2 de diciembre entre el Ministerio de Trabajo y Empleo, UFABC y Eletra, en el Programa Manoel Quirino, prevé R$ 3,2 millones para formación y recalificación en recarga, mantenimiento, operación y gestión de energía.",
+      "impact_pt": "A iniciativa trata da capacidade humana e técnica necessária para escalar frotas elétricas. Não é compra de veículos nem implantação de nova frota.",
+      "impact_es": "La iniciativa aborda la capacidad humana y técnica necesaria para escalar flotas eléctricas. No es una compra de vehículos ni la implementación de una nueva flota.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://www.pasajero7.com/leon-incorpora-diez-autobuses-electricos-al-optibus-una-inversion-superior-a-315-millones-pesos/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Eletromobilidade / entrada em operação",
+      "theme_es": "Electromovilidad / entrada en operación",
+      "title_pt": "León coloca dez ônibus articulados elétricos em operação no Optibús",
+      "title_es": "León incorpora diez autobuses articulados eléctricos a la operación de Optibús",
+      "summary_pt": "León colocou em operação dez ônibus articulados elétricos no Optibús. A reportagem informa investimento superior a MXN 315 milhões, com participação municipal, estadual e de empresários transportistas.",
+      "summary_es": "León puso en operación diez autobuses articulados eléctricos en Optibús. El reporte informa una inversión superior a MXN 315 millones, con participación municipal, estatal y de empresarios transportistas.",
+      "impact_pt": "É uma etapa operacional concreta da eletrificação em um sistema BRT mexicano. A matéria descreve dez veículos em operação; não deve ser confundida com a proposta anterior de 19 articulados.",
+      "impact_es": "Es una etapa operativa concreta de electrificación en un sistema BRT mexicano. La nota describe diez vehículos en operación; no debe confundirse con la propuesta anterior de 19 articulados.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-02",
+      "country": "Mexico",
+      "signal": "watch",
+      "source": "Jefatura de Gobierno de la CDMX",
+      "source_publication_date": "2026-12-01",
+      "source_url": "https://jefaturadegobierno.cdmx.gob.mx/comunicacion/nota/transcripcion-de-las-palabras-del-secretario-de-administracion-y-finanzas-juan-pablo-de-botton-falcon-en-la-entrega-del-presupuesto-al-congreso-de-la-ciudad",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Orçamento / metrô e teleférico urbano",
+      "theme_es": "Presupuesto / metro y teleférico urbano",
+      "title_pt": "Pacote econômico de 2027 propõe recursos para reabilitação do Metro e linhas do Cablebús na CDMX",
+      "title_es": "El paquete económico de 2027 propone recursos para rehabilitación del Metro y líneas de Cablebús en CDMX",
+      "summary_pt": "A transcrição oficial da entrega do orçamento ao Congresso informa uma proposta de MXN 44.930,8 milhões para mobilidade na CDMX, incluindo MXN 27.500 milhões para o Metro e MXN 4.904,1 milhões para as Linhas 4, 5 e 6 do Cablebús.",
+      "summary_es": "La transcripción oficial de la entrega del presupuesto al Congreso informa una propuesta de MXN 44.930,8 millones para movilidad en CDMX, incluidos MXN 27.500 millones para el Metro y MXN 4.904,1 millones para las Líneas 4, 5 y 6 de Cablebús.",
+      "impact_pt": "Os valores orientam a prioridade de investimento proposta para 2027, mas ainda dependem do trâmite orçamentário. Não representam autorização final, empenho ou obra concluída.",
+      "impact_es": "Los valores orientan la prioridad de inversión propuesta para 2027, pero aún dependen del trámite presupuestario. No representan autorización final, compromiso presupuestario ni obra terminada.",
+      "members_cited": [
+        "Metro CDMX"
+      ]
+    },
+    {
+      "id": "URY-01",
+      "country": "Uruguay",
+      "signal": "monitor",
+      "source": "El País Uruguay",
+      "source_publication_date": "2026-12-06",
+      "source_url": "https://www.elpais.com.uy/informacion/politica/el-plan-de-movilidad-a-20-anos-que-implemento-francia-y-que-algunos-proponen-replicar-en-uruguay",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Governança / planejamento de infraestrutura",
+      "theme_es": "Gobernanza / planificación de infraestructura",
+      "title_pt": "Setor da construção propõe agência de infraestrutura e planejamento de mobilidade de 20 anos no Uruguai",
+      "title_es": "El sector de la construcción propone una agencia de infraestructura y un plan de movilidad a 20 años en Uruguay",
+      "summary_pt": "A Câmara da Construção defendeu a criação de uma agência estatal de infraestrutura e de um conselho privado para planejar obras com horizonte de 20 anos; a experiência francesa de governança e mobilidade aparece como referência.",
+      "summary_es": "La Cámara de la Construcción defendió la creación de una agencia estatal de infraestructura y de un consejo privado para planificar obras con horizonte de 20 años; la experiencia francesa de gobernanza y movilidad aparece como referencia.",
+      "impact_pt": "O debate recoloca instrumentos de coordenação e previsibilidade de longo prazo na agenda, mas é uma proposta setorial: não há criação formal da agência nem plano público adotado.",
+      "impact_es": "El debate vuelve a poner instrumentos de coordinación y previsibilidad de largo plazo en la agenda, pero es una propuesta sectorial: no hay creación formal de la agencia ni un plan público adoptado.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Panama",
+    "Paraguay",
+    "Peru"
+  ],
+  "country_shortfalls": {
+    "Argentina": 0,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 2,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 0,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-06-0830-fontes-proprias.md",
+    "2026-12-06-0930-imprensa-instituicoes.md",
+    "2026-12-06-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-29",
+    "2026-12-06"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
