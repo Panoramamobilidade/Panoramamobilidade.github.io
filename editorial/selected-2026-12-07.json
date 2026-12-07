@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-07",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-06",
+      "source_url": "https://diariodotransporte.com.br/2026/12/06/fim-da-escala-6x1-portaria-deixa-lacunas-nos-transportes-gera-duvidas-sobre-remuneracao-e-seguranca-juridica-e-joga-desafio-dos-custos-para-prefeitos-e-governadores/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Regulação trabalhista / custos operacionais",
+      "theme_es": "Regulación laboral / costos operativos",
+      "title_pt": "Portaria sobre escala 6×1 deixa lacunas para o transporte urbano, aponta reportagem",
+      "title_es": "Una ordenanza sobre la jornada 6×1 deja vacíos para el transporte urbano, según un reportaje",
+      "summary_pt": "Reportagem do Diário do Transporte analisa a Portaria MTE nº 2.141, publicada em 3 de dezembro, e aponta que a regra voltada aos rodoviários de longa distância não resolve a aplicação para operações urbanas, metropolitanas e de fretamento.",
+      "summary_es": "Un reportaje de Diário do Transporte analiza la Ordenanza MTE nº 2.141, publicada el 3 de diciembre, y señala que la norma dirigida a conductores de larga distancia no resuelve su aplicación para operaciones urbanas, metropolitanas y de fletamento.",
+      "impact_pt": "A interpretação e os custos dependerão de regulamentação, negociação e decisões locais. As estimativas citadas pela reportagem são cenários atribuídos a fontes setoriais, não reajuste tarifário nem impacto universal já decidido.",
+      "impact_es": "La interpretación y los costos dependerán de regulación, negociación y decisiones locales. Las estimaciones citadas por el reportaje son escenarios atribuidos a fuentes sectoriales, no un ajuste tarifario ni un impacto universal ya decidido.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "risk",
+      "source": "El Colombiano",
+      "source_publication_date": "2026-12-03",
+      "source_url": "https://www.elcolombiano.com/medellin/transporte-publico-medellin-perdio-millones-de-pasajeros-2026-DK44393303",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Demanda / sustentabilidade financeira do serviço",
+      "theme_es": "Demanda / sostenibilidad financiera del servicio",
+      "title_pt": "Transporte coletivo de Medellín perde demanda e amplia pressão financeira, relata El Colombiano",
+      "title_es": "El transporte colectivo de Medellín pierde demanda y aumenta la presión financiera, informa El Colombiano",
+      "summary_pt": "A reportagem atribui à Corporación de Transportadores Urbanos e à Encuesta Origen-Destino 2025 do Valle de Aburrá uma queda de 25,1 milhões para até 16 milhões de passageiros mensais, além da saída de cerca de 800 ônibus em seis anos.",
+      "summary_es": "El reportaje atribuye a la Corporación de Transportadores Urbanos y a la Encuesta Origen-Destino 2025 del Valle de Aburrá una caída de 25,1 millones a hasta 16 millones de pasajeros mensuales, además de la salida de cerca de 800 autobuses en seis años.",
+      "impact_pt": "O caso expõe o vínculo entre demanda, oferta e equilíbrio econômico do transporte coletivo. Faixas preferenciais, arrecadação interoperável e financiamento alternativo aparecem como propostas do setor, não como medidas já adotadas.",
+      "impact_es": "El caso expone el vínculo entre demanda, oferta y equilibrio económico del transporte colectivo. Carriles preferenciales, recaudo interoperable y financiación alternativa aparecen como propuestas del sector, no como medidas ya adoptadas.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Capital 21 / Gobierno de la Ciudad de México",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://noticiasc21.cdmx.gob.mx/noticia/firman-semujeres-y-ort-acuerdo-por-una-movilidad-segura-y-libre-de-violencias-en-la-cdmx",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Segurança / prevenção de violências no transporte",
+      "theme_es": "Seguridad / prevención de violencias en el transporte",
+      "title_pt": "SEMUJERES e ORT firmam acordo para prevenção e atendimento a violências no transporte da CDMX",
+      "title_es": "SEMUJERES y ORT firman acuerdo para prevenir y atender violencias en el transporte de CDMX",
+      "summary_pt": "O governo da Cidade do México informa acordo entre SEMUJERES e ORT para reforçar prevenção, atendimento e encaminhamento de mulheres em situação de violência, com referência aos módulos Espacios SEGURA em estações do Metro e CETRAM.",
+      "summary_es": "El Gobierno de la Ciudad de México informa un acuerdo entre SEMUJERES y ORT para reforzar la prevención, atención y canalización de mujeres en situación de violencia, con referencia a módulos Espacios SEGURA en estaciones del Metro y CETRAM.",
+      "impact_pt": "O acordo conecta protocolos de atendimento e formação de equipes à experiência de viagem. Os resultados e quantitativos de capacitação são informações institucionais; o anúncio não comprova, por si só, redução de violência.",
+      "impact_es": "El acuerdo conecta protocolos de atención y capacitación de equipos con la experiencia de viaje. Los resultados y cifras de capacitación son información institucional; el anuncio no prueba por sí solo una reducción de la violencia.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Chile",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-07-0830-fontes-proprias.md",
+    "2026-12-07-0930-imprensa-instituicoes.md",
+    "2026-12-07-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-11-30",
+    "2026-12-07"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
