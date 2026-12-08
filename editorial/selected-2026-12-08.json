@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-08",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://diariodotransporte.com.br/2026/12/08/rio-de-janeiro-passa-a-auditar-bilhetagem-dos-transportes-antes-de-pagar-subsidios-as-empresas-25-milhoes-de-transacoes-sao-verificadas-por-semana/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Bilhetagem / subsídios / integridade de dados",
+      "theme_es": "Recaudo / subsidios / integridad de datos",
+      "title_pt": "Rio passa a auditar a bilhetagem antes de pagar subsídios às empresas, informa Diário do Transporte",
+      "title_es": "Río comienza a auditar el recaudo antes de pagar subsidios a las empresas, informa Diário do Transporte",
+      "summary_pt": "Segundo a reportagem, o estado estruturou conferência de registros individuais antes do pagamento de subsídios e verifica cerca de 25 milhões de transações por semana. O texto também menciona cronograma para encerrar a intermediação financeira da Riocard em janeiro de 2027.",
+      "summary_es": "Según el reportaje, el estado estructuró la verificación de registros individuales antes del pago de subsidios y revisa cerca de 25 millones de transacciones por semana. El texto también menciona un cronograma para terminar la intermediación financiera de Riocard en enero de 2027.",
+      "impact_pt": "A medida coloca qualidade de dados, rastreabilidade e governança no centro do subsídio ao transporte. O cronograma citado é atribuído à reportagem e não equivale, por si só, a uma mudança tarifária ou operacional já concluída.",
+      "impact_es": "La medida sitúa la calidad de datos, la trazabilidad y la gobernanza en el centro del subsidio al transporte. El cronograma citado se atribuye al reportaje y no equivale, por sí solo, a un cambio tarifario u operativo ya concluido.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://technibus.com.br/2026/12/07/mobibrasil-assume-totalidade-do-brt-sorocaba-e-lanca-nova-identidade-visual-do-sistema",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Concessão / operação de BRT",
+      "theme_es": "Concesión / operación de BRT",
+      "title_pt": "MobiBrasil assume integralmente a concessão do BRT Sorocaba",
+      "title_es": "MobiBrasil asume íntegramente la concesión del BRT Sorocaba",
+      "summary_pt": "A Technibus informa que a MobiBrasil passou a deter integralmente a concessão do BRT Sorocaba e começou a aplicar nova identidade visual à frota de 120 ônibus em dezembro. A fonte não anuncia alteração de linhas ou da equipe operacional.",
+      "summary_es": "Technibus informa que MobiBrasil pasó a tener íntegramente la concesión del BRT Sorocaba y comenzó a aplicar una nueva identidad visual a la flota de 120 autobuses en diciembre. La fuente no anuncia cambios de líneas ni del equipo operativo.",
+      "impact_pt": "A consolidação societária é um sinal de reorganização do operador em uma concessão de BRT. O acompanhamento deve separar a mudança de controle de eventuais decisões futuras sobre serviço, investimentos ou desempenho.",
+      "impact_es": "La consolidación societaria es una señal de reorganización del operador en una concesión de BRT. El seguimiento debe separar el cambio de control de eventuales decisiones futuras sobre servicio, inversiones o desempeño.",
+      "members_cited": [
+        "BRT Sorocaba"
+      ]
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "Diario El Centro",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.diarioelcentro.cl/2026/12/07/gobierno-oficializa-congelamiento-de-tarifas-del-transporte-publico-en-santiago-medida-excluye-a-regiones/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Tarifas / política pública",
+      "theme_es": "Tarifas / política pública",
+      "title_pt": "Governo oficializa congelamento tarifário no transporte público de Santiago",
+      "title_es": "El Gobierno oficializa el congelamiento tarifario del transporte público de Santiago",
+      "summary_pt": "A reportagem informa a publicação do Decreto nº 157 do Ministério de Transportes e Telecomunicações, que mantém as tarifas de Red Movilidad, Metro de Santiago e Tren Nos–Estación Central. O alcance indicado é a província de Santiago, Puente Alto e San Bernardo.",
+      "summary_es": "El reportaje informa la publicación del Decreto nº 157 del Ministerio de Transportes y Telecomunicaciones, que mantiene las tarifas de Red Movilidad, Metro de Santiago y Tren Nos–Estación Central. El alcance indicado es la provincia de Santiago, Puente Alto y San Bernardo.",
+      "impact_pt": "O ato dá previsibilidade de curto prazo ao custo da viagem no principal sistema urbano do país, mas não se estende automaticamente às regiões. O efeito fiscal e a duração da medida exigem acompanhamento próprio.",
+      "impact_es": "El acto da previsibilidad de corto plazo al costo del viaje en el principal sistema urbano del país, pero no se extiende automáticamente a las regiones. El efecto fiscal y la duración de la medida requieren seguimiento propio.",
+      "members_cited": [
+        "Metro de Santiago",
+        "DTPM/Red Movilidad",
+        "EFE Trenes"
+      ]
+    },
+    {
+      "id": "GTM-01",
+      "country": "Guatemala",
+      "signal": "monitor",
+      "source": "Prensa Libre",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.prensalibre.com/guatemala/comunitario/fotos-asi-sera-la-central-intermedia-de-transferencia-roosevelt-del-aerometro/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Integração intermodal / projeto de infraestrutura",
+      "theme_es": "Integración intermodal / proyecto de infraestructura",
+      "title_pt": "Projeto da central Roosevelt prevê integração do AeroMetro com ônibus extraurbanos",
+      "title_es": "El proyecto de la central Roosevelt prevé integrar AeroMetro con autobuses extraurbanos",
+      "summary_pt": "A Prensa Libre descreve a configuração projetada da Central Intermedia de Transferencia Roosevelt, com ligação à estação 12 do AeroMetro e plataformas para ônibus extraurbanos. A matéria cita fluxo projetado de 21 mil passageiros por hora.",
+      "summary_es": "Prensa Libre describe la configuración proyectada de la Central Intermedia de Transferencia Roosevelt, con conexión a la estación 12 del AeroMetro y plataformas para autobuses extraurbanos. El reportaje cita un flujo proyectado de 21 mil pasajeros por hora.",
+      "impact_pt": "O desenho coloca a integração física e a capacidade de transferência como elementos-chave do projeto. São características previstas, não confirmação de início de obras, autorização nova ou operação inaugurada.",
+      "impact_es": "El diseño sitúa la integración física y la capacidad de transferencia como elementos clave del proyecto. Son características previstas, no confirmación de inicio de obras, nueva autorización u operación inaugurada.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "La Crónica de Hoy",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.cronica.com.mx/metropoli/2026/12/07/cdmx-coloca-bono-rosa-por-3-mil-400-mdp-para-financiar-dos-lineas-del-cablebus/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Financiamento / teleférico urbano",
+      "theme_es": "Financiamiento / teleférico urbano",
+      "title_pt": "CDMX emite MXN 3,4 bilhões para financiar as linhas 5 e 6 do Cablebús",
+      "title_es": "CDMX emite MXN 3.400 millones para financiar las líneas 5 y 6 del Cablebús",
+      "summary_pt": "A La Crónica de Hoy informa a colocação de um título de dívida de MXN 3,4 bilhões, com prazo de dez anos, para financiar as linhas 5 e 6 do Cablebús. A matéria atribui os detalhes da operação ao governo e à Secretaria de Administração e Finanças da CDMX.",
+      "summary_es": "La Crónica de Hoy informa la colocación de un título de deuda de MXN 3.400 millones, con plazo de diez años, para financiar las líneas 5 y 6 del Cablebús. El artículo atribuye los detalles de la operación al Gobierno y a la Secretaría de Administración y Finanzas de CDMX.",
+      "impact_pt": "A emissão cria uma fonte financeira identificada para os projetos, distinta da proposta orçamentária já noticiada. Não deve ser lida como obra contratada, cronograma definitivo ou linhas em operação.",
+      "impact_es": "La emisión crea una fuente financiera identificada para los proyectos, distinta de la propuesta presupuestaria ya reportada. No debe leerse como obra contratada, cronograma definitivo ni líneas en operación.",
+      "members_cited": []
+    },
+    {
+      "id": "URY-01",
+      "country": "Uruguay",
+      "signal": "op",
+      "source": "Presidencia Uruguay",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.gub.uy/presidencia/comunicacion/noticias/ute-duplicara-capacidad-carga-vehiculos-electricos-departamentos-costeros",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Eletrificação / infraestrutura de recarga",
+      "theme_es": "Electrificación / infraestructura de recarga",
+      "title_pt": "UTE prevê ampliar recarga em departamentos costeiros do Uruguai",
+      "title_es": "UTE prevé ampliar la recarga en departamentos costeros de Uruguay",
+      "summary_pt": "A Presidência informa que a UTE instalará mais carregadores e duplicará a capacidade em parte da rede de recarga em Canelones, Maldonado e Rocha, no âmbito das linhas de trabalho 2027 da Comissão Interinstitucional de Movilidad Sostenible.",
+      "summary_es": "La Presidencia informa que UTE instalará más cargadores y duplicará la capacidad en parte de la red de recarga en Canelones, Maldonado y Rocha, en el marco de las líneas de trabajo 2027 de la Comisión Interinstitucional de Movilidad Sostenible.",
+      "impact_pt": "O reforço de infraestrutura pública reduz uma barreira à eletrificação e amplia a coordenação regional. A nota trata de diretrizes e previsão de expansão, não de uma entrega integral já concluída.",
+      "impact_es": "El refuerzo de infraestructura pública reduce una barrera para la electrificación y amplía la coordinación regional. La nota trata de directrices y previsión de expansión, no de una entrega integral ya concluida.",
+      "members_cited": []
+    },
+    {
+      "id": "URY-02",
+      "country": "Uruguay",
+      "signal": "watch",
+      "source": "Presidencia Uruguay",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.gub.uy/presidencia/comunicacion/publicaciones/miem-interior-firmaron-convenio-cooperacion-para-movilidad-electrica",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Segurança / capacitação para mobilidade elétrica",
+      "theme_es": "Seguridad / capacitación para movilidad eléctrica",
+      "title_pt": "MIEM e Interior firmam cooperação para segurança na mobilidade elétrica",
+      "title_es": "MIEM e Interior firman cooperación para la seguridad en la movilidad eléctrica",
+      "summary_pt": "A Presidência registra convênio entre a Direção Nacional de Energia do MIEM e o Ministério do Interior para formação e cooperação em segurança aplicada à mobilidade elétrica, com participação de Bombeiros.",
+      "summary_es": "La Presidencia registra un convenio entre la Dirección Nacional de Energía del MIEM y el Ministerio del Interior para formación y cooperación en seguridad aplicada a la movilidad eléctrica, con participación de Bomberos.",
+      "impact_pt": "A transição tecnológica depende também de protocolos, capacitação e resposta a riscos. O acordo fortalece capacidade institucional; não representa, por si, entrega de frota elétrica.",
+      "impact_es": "La transición tecnológica también depende de protocolos, capacitación y respuesta a riesgos. El acuerdo fortalece la capacidad institucional; no representa, por sí solo, la entrega de una flota eléctrica.",
+      "members_cited": []
+    },
+    {
+      "id": "URY-03",
+      "country": "Uruguay",
+      "signal": "watch",
+      "source": "la diaria",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://ladiaria.com.uy/futuro/articulo/2026/12/gobierno-busca-fortalecer-el-transporte-publico-y-analiza-incentivos-fiscales-para-acelerar-su-electrificacion/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Política pública / eletrificação de ônibus",
+      "theme_es": "Política pública / electrificación de autobuses",
+      "title_pt": "Governo uruguaio avalia incentivos para eletrificação e reforço do transporte coletivo",
+      "title_es": "El Gobierno uruguayo analiza incentivos para la electrificación y el fortalecimiento del transporte colectivo",
+      "summary_pt": "A la diaria reporta que o Executivo trabalha em linhas para 2027 voltadas a facilitar a incorporação de ônibus elétricos e fortalecer o transporte coletivo; a matéria registra meta de 50% de frota elétrica em 2030.",
+      "summary_es": "la diaria informa que el Ejecutivo trabaja en líneas para 2027 destinadas a facilitar la incorporación de autobuses eléctricos y fortalecer el transporte colectivo; el artículo registra una meta de 50% de flota eléctrica en 2030.",
+      "impact_pt": "A sinalização conecta instrumentos fiscais e metas de transição ao financiamento da frota. São linhas de trabalho em análise, não incentivo aprovado nem renovação de ônibus contratada.",
+      "impact_es": "La señal conecta instrumentos fiscales y metas de transición con el financiamiento de la flota. Son líneas de trabajo en análisis, no un incentivo aprobado ni una renovación de autobuses contratada.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Panama",
+    "Paraguay",
+    "Peru"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 1,
+    "Colombia": 2,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 1,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 0
+  },
+  "intake_records": [
+    "2026-12-08-0830-fontes-proprias.md",
+    "2026-12-08-0930-imprensa-instituicoes.md",
+    "2026-12-08-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-01",
+    "2026-12-08"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
