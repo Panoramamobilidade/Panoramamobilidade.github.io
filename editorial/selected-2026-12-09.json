@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-09",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://diariodotransporte.com.br/2026/12/09/governo-federal-seleciona-sete-viacoes-para-financiamentos-de-r-10287-milhoes-em-onibus-novos-veja-empresas-valores-e-como-funciona-o-refrota/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Financiamento / renovação de frota",
+      "theme_es": "Financiamiento / renovación de flota",
+      "title_pt": "Refrota seleciona R$ 102,87 milhões para renovação de ônibus urbanos e metropolitanos",
+      "title_es": "Refrota selecciona BRL 102,87 millones para renovar autobuses urbanos y metropolitanos",
+      "summary_pt": "O Diário do Transporte informa que sete operadoras do Paraná, Rio Grande do Sul e Goiás tiveram propostas selecionadas, no Novo PAC/FGTS, para financiar a compra de ônibus novos. A seleção soma R$ 102,87 milhões.",
+      "summary_es": "Diário do Transporte informa que siete operadoras de Paraná, Rio Grande do Sul y Goiás tuvieron propuestas seleccionadas, en el Novo PAC/FGTS, para financiar la compra de autobuses nuevos. La selección suma BRL 102,87 millones.",
+      "impact_pt": "A seleção sinaliza uma etapa concreta de acesso a financiamento para renovação de frota. Não equivale à entrega dos veículos, ao desembolso integral dos recursos ou à conclusão dos contratos.",
+      "impact_es": "La selección señala una etapa concreta de acceso a financiamiento para renovar flota. No equivale a la entrega de vehículos, al desembolso total de recursos ni a la conclusión de los contratos.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://viatrolebus.com.br/2026/12/governo-assina-acordo-para-trem-bala-entre-rio-e-sp/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Ferrovia / estruturação de projeto",
+      "theme_es": "Ferrocarril / estructuración de proyecto",
+      "title_pt": "Acordo de cooperação abre etapa de viabilização do trem Rio–São Paulo",
+      "title_es": "Acuerdo de cooperación abre una etapa de viabilización del tren Río–São Paulo",
+      "summary_pt": "Segundo a Via Trolebus, o Ministério dos Transportes formalizou em 8 de dezembro um acordo de cooperação para o Trem de Alta Velocidade entre Rio de Janeiro e São Paulo, com participação da TAV Brasil, órgãos públicos, instituições financeiras e empresas ferroviárias europeias.",
+      "summary_es": "Según Via Trolebus, el Ministerio de Transportes formalizó el 8 de diciembre un acuerdo de cooperación para el Tren de Alta Velocidad entre Río de Janeiro y São Paulo, con participación de TAV Brasil, organismos públicos, instituciones financieras y empresas ferroviarias europeas.",
+      "impact_pt": "A iniciativa organiza a cooperação para viabilização do projeto. Ainda não representa concessão concluída, obras iniciadas ou capital definitivamente contratado.",
+      "impact_es": "La iniciativa organiza la cooperación para viabilizar el proyecto. Aún no representa una concesión concluida, obras iniciadas ni capital contratado de forma definitiva.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-03",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://technibus.com.br/2026/12/08/transporte-publico-e-acesso-a-oportunidades-aponta-relatorio-da-fgv",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Estudo / financiamento do transporte",
+      "theme_es": "Estudio / financiamiento del transporte",
+      "title_pt": "Estudo da FGV relaciona acesso ao transporte, financiamento e desigualdade urbana",
+      "title_es": "Estudio de FGV vincula acceso al transporte, financiamiento y desigualdad urbana",
+      "summary_pt": "A Technibus reporta achados de estudo do GV Cidades/FGV sobre transporte e acesso a oportunidades. O texto cita queda média de 45% nos passageiros pagantes de ônibus entre 2014 e 2025 nas nove capitais acompanhadas pela NTU.",
+      "summary_es": "Technibus reporta hallazgos de un estudio de GV Cidades/FGV sobre transporte y acceso a oportunidades. El texto cita una caída promedio de 45% en pasajeros pagantes de autobús entre 2014 y 2025 en las nueve capitales acompañadas por NTU.",
+      "impact_pt": "O estudo recoloca o financiamento, a dependência tarifária e a fragmentação institucional no debate sobre acesso urbano. Os dados são achados da pesquisa, não uma decisão pública nova.",
+      "impact_es": "El estudio vuelve a situar el financiamiento, la dependencia tarifaria y la fragmentación institucional en el debate sobre acceso urbano. Los datos son hallazgos de la investigación, no una nueva decisión pública.",
+      "members_cited": [
+        "NTU"
+      ]
+    },
+    {
+      "id": "BRA-04",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://viatrolebus.com.br/2026/12/cdhu-cede-terreno-para-novo-patio-do-metro/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Metro / expansão de infraestrutura",
+      "theme_es": "Metro / expansión de infraestructura",
+      "title_pt": "CDHU autoriza área para o Pátio Paulo Freire da expansão da Linha 2-Verde",
+      "title_es": "CDHU autoriza un área para el Patio Paulo Freire de la expansión de la Línea 2-Verde",
+      "summary_pt": "A Via Trolebus informa que a CDHU autorizou o uso de 27.027,04 m² pelo Metrô de São Paulo para as obras do Pátio Paulo Freire, vinculado à expansão da Linha 2-Verde até Guarulhos. O extrato foi publicado no Diário Oficial em 9 de dezembro.",
+      "summary_es": "Via Trolebus informa que CDHU autorizó el uso de 27.027,04 m² por el Metro de São Paulo para las obras del Patio Paulo Freire, vinculado a la expansión de la Línea 2-Verde hasta Guarulhos. El extracto fue publicado en el Diario Oficial el 9 de diciembre.",
+      "impact_pt": "A autorização de uso remove uma etapa fundiária para a infraestrutura de apoio da expansão. Não confirma pátio entregue, desapropriação concluída ou extensão inaugurada.",
+      "impact_es": "La autorización de uso resuelve una etapa de suelo para la infraestructura de apoyo a la expansión. No confirma un patio entregado, una expropiación concluida ni una extensión inaugurada.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "BRA-05",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://viatrolebus.com.br/2026/12/tatuzao-da-linha-2-chega-a-guilherme-giorgi/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Metro / obras",
+      "theme_es": "Metro / obras",
+      "title_pt": "Tuneladora alcança a futura estação Guilherme Giorgi na expansão da Linha 2-Verde",
+      "title_es": "Tuneladora alcanza la futura estación Guilherme Giorgi en la expansión de la Línea 2-Verde",
+      "summary_pt": "A fonte atribui ao Governo de São Paulo a chegada da tuneladora Cora Coralina à sétima de oito estações do primeiro trecho Vila Prudente–Penha. A reportagem informa quase 85% da nova via subterrânea concluída.",
+      "summary_es": "La fuente atribuye al Gobierno de São Paulo la llegada de la tuneladora Cora Coralina a la séptima de ocho estaciones del primer tramo Vila Prudente–Penha. El reportaje informa casi 85% de la nueva vía subterránea concluida.",
+      "impact_pt": "O avanço físico é um marco de obra verificável para o primeiro trecho. A previsão de entrega citada pela fonte não deve ser tratada como inauguração já confirmada.",
+      "impact_es": "El avance físico es un hito de obra verificable para el primer tramo. La previsión de entrega citada por la fuente no debe tratarse como una inauguración ya confirmada.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "BRA-06",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://diariodotransporte.com.br/2026/12/09/prefeitura-do-rio-de-janeiro-retira-r-11281-milhoes-do-orcamento-dos-subsidios-aos-onibus-para-destinar-a-previdencia-municipal-sistema-rio-concentra-maior-valor/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Orçamento / subsídios ao ônibus",
+      "theme_es": "Presupuesto / subsidios al autobús",
+      "title_pt": "Decreto do Rio remaneja R$ 112,81 milhões antes previstos para subsídios de ônibus",
+      "title_es": "Decreto de Río reasigna BRL 112,81 millones previstos para subsidios de autobuses",
+      "summary_pt": "O Diário do Transporte, com base no Decreto Rio nº 59.066, informa o cancelamento de dotações antes contingenciadas para subsídios ao Sistema Rio, BRT e SPPO e seu direcionamento à capitalização do Funprevi. R$ 96,91 milhões correspondem ao Sistema Rio.",
+      "summary_es": "Diário do Transporte, con base en el Decreto Río nº 59.066, informa la cancelación de partidas antes contingenciadas para subsidios al Sistema Río, BRT y SPPO y su destino a la capitalización de Funprevi. BRL 96,91 millones corresponden al Sistema Río.",
+      "impact_pt": "O remanejamento é um sinal relevante de pressão orçamentária sobre o financiamento do sistema. A reportagem ressalva que ele não significa automaticamente cancelamento de pagamentos, redução imediata de frota ou reajuste tarifário.",
+      "impact_es": "La reasignación es una señal relevante de presión presupuestaria sobre el financiamiento del sistema. El reportaje aclara que no significa automáticamente cancelación de pagos, reducción inmediata de flota ni ajuste tarifario.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-07",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://diariodotransporte.com.br/2026/12/08/comissao-do-senado-aprova-emprestimo-de-200-milhoes-de-euros-para-mobilidade-urbana-no-brasil-medida-pode-ampliar-oportunidades-para-industria-nacional-de-onibus-eletricos/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Financiamento / mobilidade sustentável",
+      "theme_es": "Financiamiento / movilidad sostenible",
+      "title_pt": "CAE aprova autorização para operação de até EUR 200 milhões com o KfW",
+      "title_es": "La CAE aprueba autorización para una operación de hasta EUR 200 millones con KfW",
+      "summary_pt": "A reportagem informa que a Comissão de Assuntos Econômicos do Senado aprovou a autorização para operação de até EUR 200 milhões com o KfW, no Programa de Mobilidade Urbana Sustentável. A proposta segue para o plenário.",
+      "summary_es": "El reportaje informa que la Comisión de Asuntos Económicos del Senado aprobó la autorización para una operación de hasta EUR 200 millones con KfW, en el Programa de Movilidad Urbana Sostenible. La propuesta sigue al pleno.",
+      "impact_pt": "A aprovação em comissão abre uma etapa legislativa para uma possível fonte de financiamento em descarbonização, planejamento e capacidade institucional. Não é crédito contratado, recurso liberado ou compra definida de ônibus elétricos.",
+      "impact_es": "La aprobación en comisión abre una etapa legislativa para una posible fuente de financiamiento en descarbonización, planificación y capacidad institucional. No es crédito contratado, recurso liberado ni compra definida de autobuses eléctricos.",
+      "members_cited": []
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "op",
+      "source": "Quito Informa",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://quitoinforma.quito.gob.ec/2026/12/08/mas-de-93-millones-de-viajes-con-el-sir-un-sistema-de-pago-agil-y-accesible-en-quito/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Bilhetagem / integração tarifária",
+      "theme_es": "Recaudo / integración tarifaria",
+      "title_pt": "Sistema Integrado de Recaudo de Quito supera 93,6 milhões de viagens em oito meses",
+      "title_es": "El Sistema Integrado de Recaudo de Quito supera 93,6 millones de viajes en ocho meses",
+      "summary_pt": "Quito Informa registra 93,6 milhões de viagens desde a implantação do SIR, em 1º de abril, integrado ao Metro, Trolebús e Ecovía. Com corte em 30 de novembro, a nota informa mais de um milhão de Cuentas Ciudad, 206.476 cartões registrados e mais de 7.200 pontos de recarga.",
+      "summary_es": "Quito Informa registra 93,6 millones de viajes desde la implementación del SIR, el 1 de abril, integrado al Metro, Trolebús y Ecovía. Con corte al 30 de noviembre, la nota informa más de un millón de Cuentas Ciudad, 206.476 tarjetas registradas y más de 7.200 puntos de recarga.",
+      "impact_pt": "Os indicadores municipais apontam escala de uso para uma integração de pagamento entre modais. Os números devem ser lidos como balanço institucional, com corte temporal explícito, e não como auditoria independente de desempenho.",
+      "impact_es": "Los indicadores municipales apuntan a una escala de uso para una integración de pago entre modos. Las cifras deben leerse como balance institucional, con corte temporal explícito, y no como auditoría independiente de desempeño.",
+      "members_cited": [
+        "Transporte de Pasajeros Quito",
+        "Metro de Quito"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "watch",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://www.pasajero7.com/transporte-publico-en-edomex-operan-irregularmente-concesiones-vencidas/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Regulação / reorganização de rede",
+      "theme_es": "Regulación / reorganización de red",
+      "title_pt": "Edomex projeta regularização de unidades irregulares e concessões vencidas",
+      "title_es": "Edomex proyecta regularizar unidades irregulares y concesiones vencidas",
+      "summary_pt": "A Pasajero7 atribui à Secretaria de Mobilidade do Estado de México o desafio de regularizar 150 mil unidades em situação irregular e outras 170 mil com concessões vencidas. A reportagem relaciona a reorganização de rotas a corredores ligados ao Mexibús e ao Mexicable.",
+      "summary_es": "Pasajero7 atribuye a la Secretaría de Movilidad del Estado de México el desafío de regularizar 150 mil unidades en situación irregular y otras 170 mil con concesiones vencidas. El artículo vincula la reorganización de rutas con corredores asociados a Mexibús y Mexicable.",
+      "impact_pt": "O tema combina regularização, concessões e desenho de rede para um horizonte de execução informado para 2027. Não é regularização concluída, entrega de novas linhas ou decisão tarifária.",
+      "impact_es": "El tema combina regularización, concesiones y diseño de red para un horizonte de ejecución informado para 2027. No es una regularización concluida, entrega de nuevas líneas ni decisión tarifaria.",
+      "members_cited": [
+        "SEMOV Edomex"
+      ]
+    },
+    {
+      "id": "MEX-02",
+      "country": "Mexico",
+      "signal": "monitor",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.pasajero7.com/la-renovacion-electrificacion-10-mil-autobuses-en-cdmx-requiere-infraestructura-financiamiento-cisa/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Eletrificação / planejamento de longo prazo",
+      "theme_es": "Electrificación / planificación de largo plazo",
+      "title_pt": "Debate em CDMX aponta condicionantes para renovar e eletrificar ônibus concessionados",
+      "title_es": "Debate en CDMX plantea condiciones para renovar y electrificar autobuses concesionados",
+      "summary_pt": "A Pasajero7 registra a posição do Grupo CISA no parlamento aberto do Plano Geral de Desenvolvimento 2027–2047. A empresa aponta necessidades de recarga, pátios, manutenção e financiamento para renovar e eletrificar mais de 10 mil ônibus do transporte concessionado.",
+      "summary_es": "Pasajero7 recoge la posición de Grupo CISA en el parlamento abierto del Plan General de Desarrollo 2027–2047. La empresa señala necesidades de recarga, patios, mantenimiento y financiamiento para renovar y electrificar más de 10 mil autobuses del transporte concesionado.",
+      "impact_pt": "O debate explicita gargalos de infraestrutura e capital para uma transição de frota em escala. Estimativas e capacidade são atribuídas à empresa; não configuram programa aprovado, orçamento garantido ou compra contratada.",
+      "impact_es": "El debate explicita cuellos de botella de infraestructura y capital para una transición de flota a escala. Las estimaciones y capacidades se atribuyen a la empresa; no configuran un programa aprobado, presupuesto garantizado ni compra contratada.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Guatemala",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 2,
+    "Colombia": 2,
+    "Costa Rica": 2,
+    "Equador": 1,
+    "Guatemala": 2,
+    "Mexico": 0,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-09-0830-fontes-proprias.md",
+    "2026-12-09-0930-imprensa-instituicoes.md",
+    "2026-12-09-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-02",
+    "2026-12-09"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
