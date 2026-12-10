@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-10",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://viatrolebus.com.br/2026/12/metro-cptm-e-artesp-assinam-acordo-de-bilhetagem/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Bilhetagem / governança",
+      "theme_es": "Recaudo / gobernanza",
+      "title_pt": "Acordo operacional formaliza governança do Sistema Paulista de Bilhetagem",
+      "title_es": "Acuerdo operativo formaliza la gobernanza del Sistema Paulista de Bilhetagem",
+      "summary_pt": "A Via Trolebus informa que o extrato publicado no Diário Oficial formaliza o acordo operacional do Sistema Paulista de Bilhetagem, com participação de SPI, STM, ARTESP, Metrô e CPTM. A vigência prevista é de 25 anos.",
+      "summary_es": "Via Trolebus informa que el extracto publicado en el Diario Oficial formaliza el acuerdo operativo del Sistema Paulista de Bilhetagem, con participación de SPI, STM, ARTESP, Metro y CPTM. La vigencia prevista es de 25 años.",
+      "impact_pt": "O acordo organiza a governança operacional do sistema. Não equivale a integração tarifária plenamente entregue, migração concluída de cartões ou novo benefício já disponível ao passageiro.",
+      "impact_es": "El acuerdo organiza la gobernanza operativa del sistema. No equivale a una integración tarifaria plenamente implementada, migración terminada de tarjetas ni nuevo beneficio disponible para el pasajero.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://viatrolebus.com.br/2026/12/futura-estacao-orfanato-ja-recebe-trilhos-da-linha-2/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Metrô / obras",
+      "theme_es": "Metro / obras",
+      "title_pt": "Futura estação Orfanato recebe os primeiros trilhos da expansão da Linha 2-Verde",
+      "title_es": "La futura estación Orfanato recibe los primeros rieles de la expansión de la Línea 2-Verde",
+      "summary_pt": "A Via Trolebus registra o início do assentamento de trilhos na futura estação Orfanato, da expansão da Linha 2-Verde. A fonte informa 68,96% de conclusão para a estação.",
+      "summary_es": "Via Trolebus registra el inicio de la instalación de rieles en la futura estación Orfanato, de la expansión de la Línea 2-Verde. La fuente informa 68,96% de avance de la estación.",
+      "impact_pt": "O fato é um novo marco físico de obra na expansão. Não significa estação entregue, trecho inaugurado ou cronograma definitivamente confirmado.",
+      "impact_es": "El hecho es un nuevo hito físico de obra en la expansión. No significa estación entregada, tramo inaugurado ni cronograma confirmado de manera definitiva.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "BRA-03",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://diariodotransporte.com.br/2026/12/10/artesp-determina-providencias-imediatas-a-trivia-trens-sobre-trens-das-series-7000-e-7500-e-aplica-multa-de-r-200-mil-a-viamobilidade-das-linhas-8-e-9/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Regulação / risco operacional ferroviário",
+      "theme_es": "Regulación / riesgo operativo ferroviario",
+      "title_pt": "ARTESP determina medidas técnicas à Trivia Trens e aplica multa à ViaMobilidade",
+      "title_es": "ARTESP ordena medidas técnicas a Trivia Trens y aplica multa a ViaMobilidade",
+      "summary_pt": "Segundo o Diário do Transporte, decisões publicadas no Diário Oficial determinam 11 medidas técnicas imediatas para trens das séries 7000 e 7500 e fixam multa com valor-base de R$ 200 mil à ViaMobilidade nas linhas 8 e 9.",
+      "summary_es": "Según Diário do Transporte, decisiones publicadas en el Diario Oficial ordenan 11 medidas técnicas inmediatas para trenes de las series 7000 y 7500 y fijan una multa con valor base de BRL 200 mil a ViaMobilidade en las líneas 8 y 9.",
+      "impact_pt": "As decisões elevam a atenção sobre segurança, manutenção e resposta regulatória nas linhas afetadas. Não comprovam que as falhas já foram sanadas nem que o valor da multa seja definitivo.",
+      "impact_es": "Las decisiones elevan la atención sobre seguridad, mantenimiento y respuesta regulatoria en las líneas afectadas. No prueban que las fallas ya hayan sido resueltas ni que el valor de la multa sea definitivo.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-04",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://diariodotransporte.com.br/2026/12/09/estudo-da-prefeitura-do-rio-de-janeiro-confirma-menor-consumo-de-energia-da-byd-na-linha-28-do-conexao-brt-veja-desempenho-das-seis-marcas-de-onibus-eletricos/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Eletrificação / desempenho operacional",
+      "theme_es": "Electrificación / desempeño operativo",
+      "title_pt": "Testes do Conexão BRT com seis modelos elétricos apontam recarga como desafio operacional",
+      "title_es": "Pruebas del Conexão BRT con seis modelos eléctricos señalan la recarga como desafío operativo",
+      "summary_pt": "O Diário do Transporte reporta o resumo executivo de demonstrações da Mobi-Rio/SMTR com modelos Ankai, Higer, Eletra, Mercedes-Benz, Marcopolo e BYD. Todos cumpriram as viagens programadas sem panes; a infraestrutura de recarga apareceu como o principal desafio.",
+      "summary_es": "Diário do Transporte reporta el resumen ejecutivo de demostraciones de Mobi-Rio/SMTR con modelos Ankai, Higer, Eletra, Mercedes-Benz, Marcopolo y BYD. Todos cumplieron los viajes programados sin fallas; la infraestructura de recarga apareció como el principal desafío.",
+      "impact_pt": "A experiência oferece evidência operacional para decisões futuras de eletrificação. Os resultados pertencem ao estudo municipal e não equivalem a auditoria independente, contratação concluída ou frota entregue.",
+      "impact_es": "La experiencia ofrece evidencia operativa para futuras decisiones de electrificación. Los resultados pertenecen al estudio municipal y no equivalen a auditoría independiente, contratación concluida ni flota entregada.",
+      "members_cited": [
+        "SMTR Rio"
+      ]
+    },
+    {
+      "id": "BRA-05",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://technibus.com.br/2026/12/08/cuiaba-amplia-campanhas-contra-assedio-e-violencia-contra-mulheres-no-transporte-coletivo",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Segurança / informação ao passageiro",
+      "theme_es": "Seguridad / información al pasajero",
+      "title_pt": "Cuiabá amplia campanha permanente contra assédio e violência no transporte coletivo",
+      "title_es": "Cuiabá amplía campaña permanente contra el acoso y la violencia en el transporte colectivo",
+      "summary_pt": "A Technibus informa que a iniciativa Transporte Seguro para Elas reúne município, Ministério Público de Mato Grosso, governo estadual, Polícia Civil e empresas de transporte em comunicação contínua de prevenção, denúncia e busca de ajuda.",
+      "summary_es": "Technibus informa que la iniciativa Transporte Seguro para Elas reúne al municipio, Ministerio Público de Mato Grosso, gobierno estatal, Policía Civil y empresas de transporte en comunicación continua de prevención, denuncia y búsqueda de ayuda.",
+      "impact_pt": "A ação coloca segurança e orientação à usuária no centro da experiência de transporte. Não deve ser apresentada como novo protocolo operacional, indicador de redução de violência ou investimento material sem evidência adicional.",
+      "impact_es": "La acción sitúa la seguridad y la orientación a la usuaria en el centro de la experiencia de transporte. No debe presentarse como nuevo protocolo operativo, indicador de reducción de violencia ni inversión material sin evidencia adicional.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "watch",
+      "source": "Ministerio de Transportes y Telecomunicaciones de Chile",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://mtt.gob.cl/linares-pionero-en-electromovilidad-del-maule-tendra-74-buses-electricos-de-estandar-mundial-en-2028/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Eletrificação / sistema urbano",
+      "theme_es": "Electrificación / sistema urbano",
+      "title_pt": "Linares anuncia sistema urbano com 74 ônibus elétricos previsto para 2028",
+      "title_es": "Linares anuncia un sistema urbano con 74 autobuses eléctricos previsto para 2028",
+      "summary_pt": "O Ministério dos Transportes e Telecomunicações do Chile anuncia um sistema urbano com 74 ônibus 100% elétricos, padrão Red, para Linares. A fonte prevê operação em 2028 e informa alcance para mais de 66 mil pessoas.",
+      "summary_es": "El Ministerio de Transportes y Telecomunicaciones de Chile anuncia un sistema urbano con 74 autobuses 100% eléctricos, estándar Red, para Linares. La fuente prevé operación en 2028 e informa alcance para más de 66 mil personas.",
+      "impact_pt": "O anúncio amplia a interiorização da eletromobilidade no país. Trata-se de uma previsão de implantação: não confirma veículos entregues, contrato executado ou serviço já em operação.",
+      "impact_es": "El anuncio amplía la expansión territorial de la electromovilidad en el país. Se trata de una previsión de implementación: no confirma vehículos entregados, contrato ejecutado ni servicio ya en operación.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/linea-1-del-metro-de-bogota-llego-al-8551-de-avance-noviembre-2026",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Metrô / obras",
+      "theme_es": "Metro / obras",
+      "title_pt": "Linha 1 do Metrô de Bogotá alcança 85,51% de avanço em novembro",
+      "title_es": "La Línea 1 del Metro de Bogotá alcanza 85,51% de avance en noviembre",
+      "summary_pt": "Bogotá.gov.co atribui à Empresa Metro de Bogotá avanço geral de 85,51% da Linha 1, com corte em novembro, e informa que 24 trens já estão no país. A operação comercial é prevista pela fonte para março de 2028.",
+      "summary_es": "Bogotá.gov.co atribuye a la Empresa Metro de Bogotá un avance general de 85,51% de la Línea 1, con corte en noviembre, e informa que 24 trenes ya están en el país. La operación comercial está prevista por la fuente para marzo de 2028.",
+      "impact_pt": "O balanço institucional atualiza um marco físico relevante da obra. Não é inauguração, início de operação ou garantia de cronograma imutável.",
+      "impact_es": "El balance institucional actualiza un hito físico relevante de la obra. No es inauguración, inicio de operación ni garantía de un cronograma inmutable.",
+      "members_cited": [
+        "Metro de Bogotá"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Jefatura de Gobierno de la Ciudad de México",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://jefadegobierno.cdmx.gob.mx/emite-ciudad-de-mexico-bono-rosa-por-3-mil-400-mdp-el-primero-con-perspectiva-de-genero-en-america-latina-ayudara-a-saldar-deuda-historica-con-las-mujeres/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Financiamento / mobilidade por cabo",
+      "theme_es": "Financiamiento / movilidad por cable",
+      "title_pt": "CDMX emite MXN 3,4 bilhões para as futuras linhas 5 e 6 do Cablebús",
+      "title_es": "CDMX emite MXN 3,4 mil millones para las futuras líneas 5 y 6 del Cablebús",
+      "summary_pt": "A Jefatura de Gobierno informa emissão do Bono Rosa de MXN 3,4 bilhões, com prazo de dez anos e demanda de 2,25 vezes o objetivo. Segundo a nota, os recursos se destinam às futuras linhas 5 e 6 do Cablebús, com enfoque de gênero e segurança.",
+      "summary_es": "La Jefatura de Gobierno informa la emisión del Bono Rosa por MXN 3,4 mil millones, a diez años y con demanda de 2,25 veces el objetivo. Según la nota, los recursos se destinan a las futuras líneas 5 y 6 del Cablebús, con enfoque de género y seguridad.",
+      "impact_pt": "A emissão estabelece uma fonte de financiamento para os projetos. Não equivale a recursos já executados, obras iniciadas ou linhas construídas.",
+      "impact_es": "La emisión establece una fuente de financiamiento para los proyectos. No equivale a recursos ya ejecutados, obras iniciadas ni líneas construidas.",
+      "members_cited": []
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "watch",
+      "source": "Metro de Panamá",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://elmetrodepanama.com/attt-y-metro-de-panama-dialogan-con-transportistas-de-panama-oeste-sobre-integracion-del-servicio-a-la-linea-3-del-metro/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Integração / planejamento de rede",
+      "theme_es": "Integración / planificación de red",
+      "title_pt": "ATTT e Metro iniciam estudo de integração dos ônibus de Panamá Oeste à Linha 3",
+      "title_es": "ATTT y Metro inician estudio para integrar los autobuses de Panamá Oeste a la Línea 3",
+      "summary_pt": "O Metro de Panamá informa que ATTT e Metro apresentaram a transportistas as características da Linha 3 e o início do estudo para integrar o transporte público de Panamá Oeste, incluindo estações e facilidades intermodais.",
+      "summary_es": "El Metro de Panamá informa que ATTT y Metro presentaron a transportistas las características de la Línea 3 y el inicio del estudio para integrar el transporte público de Panamá Oeste, incluidas estaciones y facilidades intermodales.",
+      "impact_pt": "A iniciativa abre uma etapa de estudo e participação para a futura articulação da rede. Não corresponde a desenho concluído, contrato operacional ou integração implantada.",
+      "impact_es": "La iniciativa abre una etapa de estudio y participación para la futura articulación de la red. No corresponde a diseño concluido, contrato operativo ni integración implementada.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "monitor",
+      "source": "Energiminas",
+      "source_publication_date": "2026-12-04",
+      "source_url": "https://energiminas.com/2026/12/04/atu-incorporara-nueva-inteligencia-de-datos-para-mejorar-la-planificacion-del-transporte-en-lima-y-callao/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Dados / planejamento integrado",
+      "theme_es": "Datos / planificación integrada",
+      "title_pt": "ATU incorporará base de dados para atualizar o planejamento integrado em Lima–Callao",
+      "title_es": "ATU incorporará una base de datos para actualizar la planificación integrada en Lima–Callao",
+      "summary_pt": "A Energiminas reporta que a ATU, o MTC e a cooperação técnica da JICA incorporarão uma base de big data para atualizar o Plano Maestro de Transporte Público. A disponibilidade é prevista para o primeiro trimestre de 2027.",
+      "summary_es": "Energiminas reporta que ATU, MTC y la cooperación técnica de JICA incorporarán una base de big data para actualizar el Plan Maestro de Transporte Público. La disponibilidad está prevista para el primer trimestre de 2027.",
+      "impact_pt": "O acordo fortalece a capacidade de planejamento baseada em dados para o sistema integrado. Não equivale à implantação de linhas, contratação operacional ou resultado de demanda já obtido.",
+      "impact_es": "El acuerdo fortalece la capacidad de planificación basada en datos para el sistema integrado. No equivale a implementación de líneas, contratación operativa ni resultados de demanda ya obtenidos.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 1,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 1,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-10-0830-fontes-proprias.md",
+    "2026-12-10-0930-imprensa-instituicoes.md",
+    "2026-12-10-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-03",
+    "2026-12-10"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
