@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-11",
+    "pt_html_path": "edicoes/2026-12-11/index.html",
+    "es_html_path": "edicoes/2026-12-11/es/index.html",
+    "pt_pdf_path": null,
+    "es_pdf_path": null,
+    "pt_html_url": "https://panoramamobilidade.github.io/edicoes/2026-12-11/",
+    "es_html_url": "https://panoramamobilidade.github.io/edicoes/2026-12-11/es/",
+    "pt_pdf_url": null,
+    "es_pdf_url": null,
+    "cards": 11,
+    "countries": 10,
+    "country_counts": {
+      "Argentina": 2,
+      "Bolivia": 1,
+      "Chile": 1,
+      "Colombia": 1,
+      "Costa Rica": 1,
+      "Guatemala": 1,
+      "Mexico": 1,
+      "Panama": 1,
+      "Peru": 1,
+      "Uruguay": 1
+    },
+    "signal_counts": {
+      "op": 4,
+      "monitor": 2,
+      "watch": 4,
+      "risk": 1
+    }
+  },
+  {
     "date": "2026-12-10",
     "pt_html_path": "edicoes/2026-12-10/index.html",
     "es_html_path": "edicoes/2026-12-10/es/index.html",

@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-11",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Argentina.gob.ar — Trenes Argentinos Operaciones",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://www.argentina.gob.ar/noticias/la-linea-mitre-retoma-sus-servicios-habituales-tras-las-obras-de-renovacion-de-vias",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Ferrovias / confiabilidade operacional",
+      "theme_es": "Ferrocarril / confiabilidad operativa",
+      "title_pt": "Linha Mitre retoma operação regular após renovação de vias no ramal Tigre",
+      "title_es": "La línea Mitre retoma su operación regular tras la renovación de vías del ramal Tigre",
+      "summary_pt": "A Trenes Argentinos informa que o serviço regular voltou em 9 de dezembro, depois da troca de enlaces de via nos acessos às estações Núñez e Tigre, executada entre 5 e 8 de dezembro.",
+      "summary_es": "Trenes Argentinos informa que el servicio regular volvió el 9 de diciembre, después del reemplazo de enlaces de vía en los accesos a las estaciones Núñez y Tigre, ejecutado entre el 5 y el 8 de diciembre.",
+      "impact_pt": "A retomada fecha uma intervenção ligada à segurança e à confiabilidade do ramal, no marco da Emergência Ferroviária. Não equivale a uma modernização integral concluída da Linha Mitre.",
+      "impact_es": "La reanudación cierra una intervención vinculada a la seguridad y la confiabilidad del ramal, en el marco de la Emergencia Ferroviaria. No equivale a una modernización integral terminada de la Línea Mitre.",
+      "members_cited": []
+    },
+    {
+      "id": "ARG-02",
+      "country": "Argentina",
+      "signal": "monitor",
+      "source": "Filo News",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.filo.news/noticia/2026/12/10/claro-lanzo-geodata-en-argentina-como-funciona-la-herramienta-que-permite-analizar-la-movilidad-de-las-personas",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Dados / análise de mobilidade",
+      "theme_es": "Datos / análisis de movilidad",
+      "title_pt": "Claro lança Geodata para análise agregada de padrões de mobilidade",
+      "title_es": "Claro lanza Geodata para el análisis agregado de patrones de movilidad",
+      "summary_pt": "A Filo News informa o lançamento, na Argentina, de uma ferramenta que usa dados agregados e anonimizados para analisar padrões de deslocamento e permanência por áreas geográficas.",
+      "summary_es": "Filo News informa el lanzamiento, en Argentina, de una herramienta que utiliza datos agregados y anonimizados para analizar patrones de desplazamiento y permanencia por áreas geográficas.",
+      "impact_pt": "É um sinal de ampliação das ferramentas disponíveis para leitura de mobilidade. O lançamento não comprova adoção por autoridades públicas, contratação ou acesso a dados pessoais.",
+      "impact_es": "Es una señal de ampliación de las herramientas disponibles para leer la movilidad. El lanzamiento no prueba adopción por autoridades públicas, contratación ni acceso a datos personales.",
+      "members_cited": []
+    },
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "watch",
+      "source": "Unitel",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://unitel.bo/noticias/sociedad/sucre-alcaldia-alista-licitacion-de-32-lineas-del-transporte-y-confirma-creacion-de-empresa-municipal-con-buses-electricos-OM25382840",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ônibus / estruturação municipal",
+      "theme_es": "Autobuses / estructuración municipal",
+      "title_pt": "Sucre prepara licitação de 32 linhas e projeto de empresa municipal com ônibus elétricos",
+      "title_es": "Sucre prepara la licitación de 32 líneas y un proyecto de empresa municipal con autobuses eléctricos",
+      "summary_pt": "A Unitel reporta convocação para licitar 32 linhas de transporte público e gestões para a segunda fase do projeto de mobilidade urbana, que inclui empresa municipal e intenção de compra de ônibus elétricos com cooperação alemã citada pela prefeitura.",
+      "summary_es": "Unitel reporta una convocatoria para licitar 32 líneas de transporte público y gestiones para la segunda fase del proyecto de movilidad urbana, que incluye una empresa municipal y la intención de comprar autobuses eléctricos con cooperación alemana citada por la alcaldía.",
+      "impact_pt": "A pauta combina reorganização da oferta e uma possível transição tecnológica após a crise do diesel. Crédito, empresa municipal e aquisição da frota ainda não devem ser tratados como contratados, criados ou entregues.",
+      "impact_es": "El tema combina reorganización de la oferta y una posible transición tecnológica tras la crisis del diésel. El crédito, la empresa municipal y la compra de flota aún no deben tratarse como contratados, creados o entregados.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "Vilas Radio",
+      "source_publication_date": "2026-12-11",
+      "source_url": "https://vilasradio.cl/seis-nuevos-buses-electricos-se-sumaron-a-la-flota-del-transporte-publico-entre-iquique-y-alto-hospicio/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Eletrificação / frota urbana",
+      "theme_es": "Electrificación / flota urbana",
+      "title_pt": "Iquique–Alto Hospicio incorporam seis ônibus elétricos ao transporte público",
+      "title_es": "Iquique–Alto Hospicio incorporan seis autobuses eléctricos al transporte público",
+      "summary_pt": "A Vilas Radio registra a incorporação de seis novos veículos elétricos à frota que atende Iquique e Alto Hospicio.",
+      "summary_es": "Vilas Radio registra la incorporación de seis nuevos vehículos eléctricos a la flota que atiende Iquique y Alto Hospicio.",
+      "impact_pt": "A entrada dos veículos é um incremento concreto de frota elétrica no norte do Chile. Não demonstra, por si só, renovação integral das linhas ou uma mudança contratual sistêmica.",
+      "impact_es": "La entrada de los vehículos es un incremento concreto de flota eléctrica en el norte de Chile. No demuestra, por sí sola, una renovación integral de las líneas ni un cambio contractual sistémico.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "IFM Noticias",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://ifmnoticias.com/medellin/inician-obras-de-ampliacion-en-la-pasarela-peatonal-de-la-estacion-poblado-del-metro-de-medellin/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Acessibilidade / capacidade de estação",
+      "theme_es": "Accesibilidad / capacidad de estación",
+      "title_pt": "Medellín inicia ampliação da passarela de acesso à estação Poblado",
+      "title_es": "Medellín inicia la ampliación de la pasarela de acceso a la estación Poblado",
+      "summary_pt": "A IFM Noticias informa o início das obras de ampliação da passarela peatonal de acesso à estação Poblado do Metro de Medellín.",
+      "summary_es": "IFM Noticias informa el inicio de las obras de ampliación de la pasarela peatonal de acceso a la estación Poblado del Metro de Medellín.",
+      "impact_pt": "A intervenção atua sobre acesso e capacidade de uma estação de alta demanda. Não é expansão da rede metroviária nem solução integral para a integração urbana.",
+      "impact_es": "La intervención actúa sobre el acceso y la capacidad de una estación de alta demanda. No es una expansión de la red de metro ni una solución integral para la integración urbana.",
+      "members_cited": [
+        "Metro de Medellín"
+      ]
+    },
+    {
+      "id": "CRI-01",
+      "country": "Costa Rica",
+      "signal": "risk",
+      "source": "La Nación",
+      "source_publication_date": "2026-12-06",
+      "source_url": "https://www.nacion.com/economia/siete-anos-de-caida-en-transporte-publico-123/GUCNX6LOENF5NOESYJLVALOMIY/story/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ônibus / demanda e sustentabilidade",
+      "theme_es": "Autobuses / demanda y sostenibilidad",
+      "title_pt": "Reportagem aponta perda de 123 milhões de viagens e redução de rotas e operadores de ônibus",
+      "title_es": "Un reportaje señala la pérdida de 123 millones de viajes y la reducción de rutas y operadores de autobús",
+      "summary_pt": "A La Nación reporta queda de 123 milhões de viagens em sete anos, desaparecimento de 114 rotas e de 56 empresas de ônibus; a matéria também aponta geração de dados por mais de 2.300 veículos.",
+      "summary_es": "La Nación reporta una caída de 123 millones de viajes en siete años, la desaparición de 114 rutas y de 56 empresas de autobús; el artículo también señala generación de datos por más de 2.300 vehículos.",
+      "impact_pt": "O diagnóstico expõe um risco de demanda, oferta e sustentabilidade do sistema. Os números e as causas devem ser atribuídos à reportagem e às fontes por ela citadas, não a uma decisão regulatória nova.",
+      "impact_es": "El diagnóstico expone un riesgo de demanda, oferta y sostenibilidad del sistema. Las cifras y causas deben atribuirse al reportaje y a sus fuentes, no a una nueva decisión regulatoria.",
+      "members_cited": []
+    },
+    {
+      "id": "GUA-01",
+      "country": "Guatemala",
+      "signal": "watch",
+      "source": "Infobae Guatemala",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.infobae.com/guatemala/2026/12/10/avance-del-aerometro-en-guatemala-la-primera-linea-de-transporte-por-cable-llega-al-70-de-ejecucion/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Mobilidade por cabo / obras",
+      "theme_es": "Movilidad por cable / obras",
+      "title_pt": "AeroMetro chega a 70% de execução, segundo a concessionária",
+      "title_es": "AeroMetro alcanza 70% de ejecución, según la concesionaria",
+      "summary_pt": "A Infobae informa, com atribuição à concessionária Cablevía, 70% de execução do AeroMetro, obras em quatro paradas e suportes e previsão de concluir a obra civil entre meados e o fim de abril, antes de testes.",
+      "summary_es": "Infobae informa, con atribución a la concesionaria Cablevía, 70% de ejecución del AeroMetro, obras en cuatro paradas y soportes y previsión de concluir la obra civil entre mediados y finales de abril, antes de pruebas.",
+      "impact_pt": "O dado atualiza o estágio físico da primeira linha por cabo. A previsão de testes e operação comercial permanece atribuída à concessionária; não é entrega da linha nem operação assegurada.",
+      "impact_es": "El dato actualiza la etapa física de la primera línea por cable. La previsión de pruebas y operación comercial sigue atribuida a la concesionaria; no es entrega de la línea ni operación asegurada.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Grupo Animal",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://grupoanimal.mx/estados/congreso-cdmx-avala-garantia-linea-3-metro",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Financiamento / metrô",
+      "theme_es": "Financiamiento / metro",
+      "title_pt": "Congresso da CDMX aprova garantia para estruturar a renovação da Linha 3 do Metro",
+      "title_es": "El Congreso de CDMX aprueba una garantía para estructurar la renovación de la Línea 3 del Metro",
+      "summary_pt": "O Grupo Animal informa que o Congresso da Cidade do México aprovou a garantia solicitada pelo governo local para dar estrutura financeira ao projeto da Nova Linha 3, de 23,6 km e 21 estações.",
+      "summary_es": "Grupo Animal informa que el Congreso de Ciudad de México aprobó la garantía solicitada por el gobierno local para dar estructura financiera al proyecto de la Nueva Línea 3, de 23,6 km y 21 estaciones.",
+      "impact_pt": "O aval é um marco de estruturação financeira do projeto. Não confirma financiamento contratado, obras iniciadas, trens entregues ou renovação concluída.",
+      "impact_es": "La aprobación es un hito de estructuración financiera del proyecto. No confirma financiamiento contratado, obras iniciadas, trenes entregados ni renovación terminada.",
+      "members_cited": [
+        "Metro CDMX"
+      ]
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "watch",
+      "source": "Telemetro",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.telemetro.com/nacionales/san-miguelito-se-prepara-la-construccion-su-primer-teleferico-impacto-social-n6101044",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Mobilidade por cabo / estruturação de projeto",
+      "theme_es": "Movilidad por cable / estructuración de proyecto",
+      "title_pt": "San Miguelito prepara projeto de teleférico com foco em impacto social",
+      "title_es": "San Miguelito prepara un proyecto de teleférico con foco en impacto social",
+      "summary_pt": "A Telemetro reporta a preparação do primeiro projeto de teleférico de San Miguelito, apresentado com foco na conexão e no impacto social do distrito.",
+      "summary_es": "Telemetro reporta la preparación del primer proyecto de teleférico de San Miguelito, presentado con foco en la conexión y el impacto social del distrito.",
+      "impact_pt": "O sinal está no estágio de preparação do projeto. Não se deve tratar a pauta como obra iniciada, contrato executado ou operação garantida.",
+      "impact_es": "La señal está en la etapa de preparación del proyecto. No debe tratarse como obra iniciada, contrato ejecutado ni operación garantizada.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "monitor",
+      "source": "Energiminas",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://energiminas.com/2026/12/07/linea-1-del-metro-de-lima-movilizo-a-mas-de-154-millones-de-pasajeros-en-2026/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Metrô / demanda",
+      "theme_es": "Metro / demanda",
+      "title_pt": "Linha 1 do Metrô de Lima supera 154 milhões de passageiros nos primeiros nove meses de 2026",
+      "title_es": "La Línea 1 del Metro de Lima supera 154 millones de pasajeros en los primeros nueve meses de 2026",
+      "summary_pt": "A Energiminas, com dados atribuídos à Ositrán, informa 154.162.630 passageiros entre janeiro e setembro de 2026, alta de 2,44% em relação ao mesmo período de 2025.",
+      "summary_es": "Energiminas, con datos atribuidos a Ositrán, informa 154.162.630 pasajeros entre enero y septiembre de 2026, un aumento de 2,44% frente al mismo período de 2025.",
+      "impact_pt": "O indicador ajuda a dimensionar demanda e capacidade do principal eixo metroviário de Lima. O corte é de nove meses, não um resultado anual fechado ou prova de expansão física.",
+      "impact_es": "El indicador ayuda a dimensionar demanda y capacidad del principal eje de metro de Lima. El corte es de nueve meses, no un resultado anual cerrado ni prueba de expansión física.",
+      "members_cited": []
+    },
+    {
+      "id": "URY-01",
+      "country": "Uruguay",
+      "signal": "watch",
+      "source": "Presidencia Uruguay",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.gub.uy/presidencia/comunicacion/noticias/reforma-transporte-metropolitano-buses-biarticulados-frecuencias-agencia",
+      "source_class": "Fonte institucional",
+      "theme_pt": "BRT elétrico / reforma metropolitana",
+      "theme_es": "BRT eléctrico / reforma metropolitana",
+      "title_pt": "Reforma metropolitana prevê 100 ônibus rápidos biarticulados e reorganização de frota",
+      "title_es": "La reforma metropolitana prevé 100 autobuses rápidos biarticulados y una reorganización de flota",
+      "summary_pt": "A Presidencia informa que o desenho conceitual da reforma termina no fim de janeiro de 2027 e prevê 100 ônibus rápidos biarticulados nas duas troncais iniciais, além da reassigação de 200 unidades.",
+      "summary_es": "Presidencia informa que el diseño conceptual de la reforma termina a finales de enero de 2027 y prevé 100 autobuses rápidos biarticulados en los dos corredores iniciales, además de la reasignación de 200 unidades.",
+      "impact_pt": "O anúncio detalha um novo estágio de estruturação da reforma metropolitana. Marco normativo, licitações, compra de veículos e implantação ainda são etapas futuras.",
+      "impact_es": "El anuncio detalla una nueva etapa de estructuración de la reforma metropolitana. El marco normativo, las licitaciones, la compra de vehículos y la implementación siguen siendo etapas futuras.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Brasil",
+    "Equador",
+    "Paraguai"
+  ],
+  "country_shortfalls": {
+    "Argentina": 0,
+    "Bolivia": 1,
+    "Brasil": 2,
+    "Chile": 1,
+    "Colombia": 1,
+    "Costa Rica": 1,
+    "Equador": 2,
+    "Guatemala": 1,
+    "Mexico": 1,
+    "Panama": 1,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-11-0830-fontes-proprias.md",
+    "2026-12-11-0930-imprensa-instituicoes.md",
+    "2026-12-11-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-04",
+    "2026-12-11"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
