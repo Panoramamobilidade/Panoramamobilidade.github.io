@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-12",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "watch",
+      "source": "Argentina.gob.ar — Trenes Argentinos Operaciones",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://www.argentina.gob.ar/noticias/linea-sarmiento-por-obras-fundamentales-para-la-seguridad-operacional-el-servicio-estara-1",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Ferrovias / sinalização e confiabilidade",
+      "theme_es": "Ferrocarril / señalización y confiabilidad",
+      "title_pt": "Linha Sarmiento terá operação limitada para obras de sinalização entre Once e Castelar",
+      "title_es": "La línea Sarmiento tendrá operación limitada por obras de señalización entre Once y Castelar",
+      "summary_pt": "A Trenes Argentinos informa operação limitada entre Once e Castelar em 13 de dezembro, até o meio-dia, para trabalhos de sinalização entre Castelar e Ituzaingó, no âmbito da Emergência Ferroviária.",
+      "summary_es": "Trenes Argentinos informa una operación limitada entre Once y Castelar el 13 de diciembre, hasta el mediodía, por trabajos de señalización entre Castelar e Ituzaingó, en el marco de la Emergencia Ferroviaria.",
+      "impact_pt": "É uma intervenção programada de confiabilidade e segurança com impacto localizado no serviço. Não equivale à conclusão de uma modernização integral da linha.",
+      "impact_es": "Es una intervención programada de confiabilidad y seguridad con impacto localizado en el servicio. No equivale a la conclusión de una modernización integral de la línea.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-11",
+      "source_url": "https://diariodotransporte.com.br/2026/12/11/prefeitura-de-sao-paulo-volta-a-retirar-recursos-de-mobilidade-sustentavel-cancela-empenho-de-r-61-milhoes-para-linha-20-rosa-do-metro-e-prorroga-contrato-do-corredor-imirim/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Orçamento / transporte público",
+      "theme_es": "Presupuesto / transporte público",
+      "title_pt": "São Paulo cancela empenho de R$ 61 milhões para a Linha 20-Rosa e remaneja recursos de mobilidade",
+      "title_es": "São Paulo cancela un compromiso de R$ 61 millones para la Línea 20-Rosa y reasigna recursos de movilidad",
+      "summary_pt": "O Diário do Transporte relata cancelamento de um empenho de R$ 61 milhões ligado à implantação da Linha 20-Rosa e remanejamento de R$ 47,4 milhões de ciclovias, transporte hidroviário e habitação para outras intervenções municipais.",
+      "summary_es": "Diário do Transporte reporta la cancelación de un compromiso de R$ 61 millones vinculado a la implantación de la Línea 20-Rosa y la reasignación de R$ 47,4 millones desde ciclovías, transporte hidroviario y vivienda hacia otras intervenciones municipales.",
+      "impact_pt": "O fato é um alerta sobre execução e prioridades orçamentárias. A reportagem não confirma cancelamento definitivo da Linha 20-Rosa nem identifica individualmente as obras que receberão os recursos suplementados.",
+      "impact_es": "El hecho es una alerta sobre ejecución y prioridades presupuestarias. El reportaje no confirma la cancelación definitiva de la Línea 20-Rosa ni identifica individualmente las obras que recibirán los recursos suplementados.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://viatrolebus.com.br/2026/12/tatuzao-da-linha-2-chega-a-guilherme-giorgi/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Metrô / obras e expansão",
+      "theme_es": "Metro / obras y expansión",
+      "title_pt": "Tuneladora alcança a futura estação Guilherme Giorgi na expansão da Linha 2-Verde",
+      "title_es": "La tuneladora alcanza la futura estación Guilherme Giorgi en la ampliación de la Línea 2-Verde",
+      "summary_pt": "A Via Trolebus informa que a tuneladora Cora Coralina chegou à sétima das oito estações do primeiro trecho entre Vila Prudente e Penha. A matéria atribui ao Governo de São Paulo quase 85% de execução da nova via subterrânea.",
+      "summary_es": "Via Trolebus informa que la tuneladora Cora Coralina llegó a la séptima de las ocho estaciones del primer tramo entre Vila Prudente y Penha. El artículo atribuye al Gobierno de São Paulo casi 85% de ejecución de la nueva vía subterránea.",
+      "impact_pt": "O avanço é um marco físico de escavação da expansão. Não representa estação entregue, trecho inaugurado nem cronograma garantido.",
+      "impact_es": "El avance es un hito físico de excavación de la ampliación. No representa una estación entregada, un tramo inaugurado ni un cronograma garantizado.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "monitor",
+      "source": "Quito Informa",
+      "source_publication_date": "2026-12-08",
+      "source_url": "https://quitoinforma.quito.gob.ec/2026/12/08/mas-de-93-millones-de-viajes-con-el-sir-un-sistema-de-pago-agil-y-accesible-en-quito/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Bilhetagem / integração",
+      "theme_es": "Recaudo / integración",
+      "title_pt": "Sistema Integrado de Recaudo de Quito registra 93,6 milhões de viagens em oito meses",
+      "title_es": "El Sistema Integrado de Recaudo de Quito registra 93,6 millones de viajes en ocho meses",
+      "summary_pt": "Quito Informa registra 93,6 milhões de viagens entre 1º de abril e 30 de novembro nos sistemas Metro, Trolebús e Ecovía. A nota também informa mais de 1 milhão de Contas Ciudad e mais de 7.200 pontos de recarga.",
+      "summary_es": "Quito Informa registra 93,6 millones de viajes entre el 1 de abril y el 30 de noviembre en Metro, Trolebús y Ecovía. La nota también informa más de 1 millón de Cuentas Ciudad y más de 7.200 puntos de recarga.",
+      "impact_pt": "O balanço institucional dimensiona a adoção da bilhetagem integrada, com corte temporal explícito. Não é medição independente de qualidade nem prova de expansão física dos sistemas.",
+      "impact_es": "El balance institucional dimensiona la adopción del recaudo integrado, con un corte temporal explícito. No es una medición independiente de calidad ni prueba de expansión física de los sistemas.",
+      "members_cited": [
+        "Metro de Quito"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-11",
+      "source_url": "https://www.pasajero7.com/chetumal-implementara-pago-digital-transbordos-gratuitos-en-transporte-publico/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Bilhetagem / integração tarifária",
+      "theme_es": "Recaudo / integración tarifaria",
+      "title_pt": "Chetumal prepara pagamento digital e transbordos gratuitos no transporte público",
+      "title_es": "Chetumal prepara pago digital y transbordos gratuitos en el transporte público",
+      "summary_pt": "A Pasajero7 informa que Chetumal avançará para um sistema de arrecadação eletrônica com integração tarifária e transbordos gratuitos em até três horas; a digitalização deve chegar a todas as rotas da capital antes do fim de dezembro, segundo a fonte.",
+      "summary_es": "Pasajero7 informa que Chetumal avanzará hacia un sistema de recaudo electrónico con integración tarifaria y transbordos gratuitos dentro de tres horas; la digitalización debe llegar a todas las rutas de la capital antes de finalizar diciembre, según la fuente.",
+      "impact_pt": "É um marco anunciado de integração tarifária e digitalização. O serviço ainda está em expansão e não demonstra interoperabilidade estadual plena nem resultado operacional consolidado.",
+      "impact_es": "Es un hito anunciado de integración tarifaria y digitalización. El servicio todavía está en expansión y no demuestra interoperabilidad estatal plena ni resultados operativos consolidados.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-04",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-09",
+      "source_url": "https://www.pasajero7.com/morelos-renovara-300-unidades-transporte-publico-apuesta-la-capacitacion-operadores/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Ônibus / renovação de frota",
+      "theme_es": "Autobuses / renovación de flota",
+      "title_pt": "Morelos anuncia renovação de 300 veículos e capacitação de operadores",
+      "title_es": "Morelos anuncia la renovación de 300 vehículos y capacitación de operadores",
+      "summary_pt": "A Pasajero7 registra acordos entre autoridades e organizações de transportistas para renovar 300 veículos e ampliar a capacitação de operadores; 71 Urvan e seis ônibus participaram do ato de apresentação em Cuernavaca.",
+      "summary_es": "Pasajero7 registra acuerdos entre autoridades y organizaciones de transportistas para renovar 300 vehículos y ampliar la capacitación de operadores; 71 Urvan y seis autobuses participaron en el acto de presentación en Cuernavaca.",
+      "impact_pt": "É um sinal de renovação de frota e qualidade do serviço. As 300 unidades não devem ser tratadas como já entregues, e a fonte não especifica tecnologia dos veículos.",
+      "impact_es": "Es una señal de renovación de flota y calidad del servicio. Las 300 unidades no deben tratarse como ya entregadas, y la fuente no especifica la tecnología de los vehículos.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-05",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.pasajero7.com/incorporaran-11-nuevos-trenes-a-las-lineas-1-2-del-tren-ligero-del-amg/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Trens / capacidade e modernização",
+      "theme_es": "Trenes / capacidad y modernización",
+      "title_pt": "Guadalajara incorporará 11 novos trens elétricos às linhas 1 e 2 do Tren Ligero",
+      "title_es": "Guadalajara incorporará 11 nuevos trenes eléctricos a las líneas 1 y 2 del Tren Ligero",
+      "summary_pt": "A Pasajero7 informa que sete unidades foram apresentadas e que 11 trens passarão por testes antes da operação, prevista pela fonte para março de 2027, prioritariamente na Linha 1 e com possibilidade de uso também na Linha 2.",
+      "summary_es": "Pasajero7 informa que siete unidades fueron presentadas y que 11 trenes pasarán por pruebas antes de la operación, prevista por la fuente para marzo de 2027, prioritariamente en la Línea 1 y con posibilidad de uso también en la Línea 2.",
+      "impact_pt": "O anúncio aponta reforço futuro de capacidade e modernização da rede existente. É distinto dos trens destinados à futura Linha 4 e ainda depende de testes antes da operação.",
+      "impact_es": "El anuncio apunta a un futuro refuerzo de capacidad y modernización de la red existente. Es distinto de los trenes destinados a la futura Línea 4 y todavía depende de pruebas antes de la operación.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-06",
+      "country": "Mexico",
+      "signal": "monitor",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.pasajero7.com/regresa-transporte-publico-nocturno-al-amg-a-puerto-vallarta/",
+      "source_class": "Imprensa setorial",
+      "theme_pt": "Ônibus / serviço noturno e segurança",
+      "theme_es": "Autobuses / servicio nocturno y seguridad",
+      "title_pt": "AMG e Puerto Vallarta iniciam piloto de transporte noturno com 13 ônibus",
+      "title_es": "AMG y Puerto Vallarta inician un piloto de transporte nocturno con 13 autobuses",
+      "summary_pt": "A Pasajero7 relata que o piloto começou em 11 de dezembro, com 13 ônibus em três rotas, operação inicial até 10 de janeiro de 2027, monitoramento e componentes de segurança.",
+      "summary_es": "Pasajero7 reporta que el piloto comenzó el 11 de diciembre, con 13 autobuses en tres rutas, operación inicial hasta el 10 de enero de 2027, monitoreo y componentes de seguridad.",
+      "impact_pt": "É um teste operacional de cobertura noturna e segurança. A continuidade posterior, a expansão e o resultado de demanda ainda não estão confirmados.",
+      "impact_es": "Es una prueba operativa de cobertura nocturna y seguridad. La continuidad posterior, la expansión y los resultados de demanda todavía no están confirmados.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Guatemala",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 2,
+    "Colombia": 2,
+    "Costa Rica": 2,
+    "Equador": 1,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-12-0830-fontes-proprias.md",
+    "2026-12-12-0930-imprensa-instituicoes.md",
+    "2026-12-12-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-05",
+    "2026-12-12"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
