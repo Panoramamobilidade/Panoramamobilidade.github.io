@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-13",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Pura Ciudad",
+      "source_publication_date": "2026-12-11",
+      "source_url": "https://www.puraciudad.com.ar/el-trambus-t1-comenzara-a-funcionar-este-lunes-entre-nueva-pompeya-y-aeroparque/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Ônibus elétrico / integração urbana",
+      "theme_es": "Autobuses eléctricos / integración urbana",
+      "title_pt": "TramBus T1 tem início de operação previsto para 14 de dezembro em Buenos Aires",
+      "title_es": "El TramBus T1 tiene inicio de operación previsto para el 14 de diciembre en Buenos Aires",
+      "summary_pt": "A Pura Ciudad informa que a linha T1 deverá ligar Aeroparque e Nueva Pompeya em quase 20 km, com veículos elétricos, oito bairros atendidos e conexões previstas com cinco linhas de Subte e serviços ferroviários.",
+      "summary_es": "Pura Ciudad informa que la línea T1 deberá conectar Aeroparque y Nueva Pompeya en casi 20 km, con vehículos eléctricos, ocho barrios atendidos y conexiones previstas con cinco líneas de Subte y servicios ferroviarios.",
+      "impact_pt": "É uma entrada em operação anunciada para uma nova ligação elétrica transversal. A fonte não permite antecipar demanda, redução efetiva de tempos de viagem ou a implantação integral de futuras linhas do sistema.",
+      "impact_es": "Es una entrada en operación anunciada para una nueva conexión eléctrica transversal. La fuente no permite anticipar demanda, reducción efectiva de tiempos de viaje ni la implantación integral de futuras líneas del sistema.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Ministério das Cidades",
+      "source_publication_date": "2026-12-10",
+      "source_url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2456",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Política pública / planejamento da mobilidade",
+      "theme_es": "Política pública / planificación de la movilidad",
+      "title_pt": "Ministério das Cidades divulga relatório da primeira consulta pública do PlanMob-Brasil",
+      "title_es": "El Ministerio de las Ciudades divulga el informe de la primera consulta pública del PlanMob-Brasil",
+      "summary_pt": "A Secretaria Nacional de Mobilidade Urbana publicou o relatório da primeira consulta pública do PlanMob-Brasil, com 398 contribuições de 180 participantes, após aprovação pelo Comitê de Governança. A fonte prevê nova consulta pública.",
+      "summary_es": "La Secretaría Nacional de Movilidad Urbana publicó el informe de la primera consulta pública del PlanMob-Brasil, con 398 contribuciones de 180 participantes, tras la aprobación del Comité de Gobernanza. La fuente prevé una nueva consulta pública.",
+      "impact_pt": "O documento marca uma etapa de formulação do plano que deverá orientar ações e investimentos. Não representa plano final aprovado, regulamentação concluída ou recursos já contratados.",
+      "impact_es": "El documento marca una etapa de formulación del plan que deberá orientar acciones e inversiones. No representa un plan final aprobado, una reglamentación concluida ni recursos ya contratados.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "CAF",
+      "source_publication_date": "2026-12-11",
+      "source_url": "https://www.caf.com/es/actualidad/noticias/caf-amplia-a-usd-300-millones-su-linea-de-credito-para-impulsar-la-movilidad-sostenible-de-bogota/",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Financiamento / mobilidade sustentável",
+      "theme_es": "Financiamiento / movilidad sostenible",
+      "title_pt": "CAF amplia para US$ 300 milhões a linha de crédito para mobilidade sustentável de Bogotá",
+      "title_es": "CAF amplía a USD 300 millones la línea de crédito para la movilidad sostenible de Bogotá",
+      "summary_pt": "A CAF informa que ampliou de US$ 200 milhões para US$ 300 milhões uma linha de crédito não comprometida e não rotativa para o Distrito Capital. Entre projetos passíveis de apoio parcial, cita a Linha 2 do Metrô, o Cable Aéreo Potosí, a Troncal da Calle 13 e frota elétrica para TransMilenio.",
+      "summary_es": "CAF informa que amplió de USD 200 millones a USD 300 millones una línea de crédito no comprometida y no revolvente para el Distrito Capital. Entre los proyectos susceptibles de apoyo parcial cita la Línea 2 del Metro, el Cable Aéreo Potosí, la Troncal de la Calle 13 y flota eléctrica para TransMilenio.",
+      "impact_pt": "A ampliação reforça capacidade financeira para uma carteira de mobilidade; não equivale a desembolso integral, contrato de cada obra ou compra de frota já concluída.",
+      "impact_es": "La ampliación refuerza la capacidad financiera para una cartera de movilidad; no equivale a un desembolso integral, a la contratación de cada obra ni a una compra de flota ya concluida.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-02",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "La FM",
+      "source_publication_date": "2026-12-12",
+      "source_url": "https://www.lafm.com.co/actualidad/monteria-transporte-publico-fluvial-colombia-estrena-businu-420002",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Transporte fluvial / integração urbana",
+      "theme_es": "Transporte fluvial / integración urbana",
+      "title_pt": "Businú inicia operação de transporte público fluvial em Montería",
+      "title_es": "Businú inicia operación de transporte público fluvial en Montería",
+      "summary_pt": "A La FM registra o início da operação gratuita inicial do Businú no rio Sinú, com duas embarcações e três embarcadouros. A proposta prevê integração com outros meios de transporte da cidade.",
+      "summary_es": "La FM registra el inicio de la operación gratuita inicial de Businú en el río Sinú, con dos embarcaciones y tres embarcaderos. La propuesta prevé integración con otros medios de transporte de la ciudad.",
+      "impact_pt": "É a entrada em operação de uma alternativa fluvial urbana. Tarifa definitiva, cobertura plena e impactos em tempo de viagem ainda não estão demonstrados.",
+      "impact_es": "Es la entrada en operación de una alternativa fluvial urbana. La tarifa definitiva, la cobertura plena y los impactos en tiempo de viaje todavía no están demostrados.",
+      "members_cited": []
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "monitor",
+      "source": "El Capital Financiero",
+      "source_publication_date": "2026-12-13",
+      "source_url": "https://elcapitalfinanciero.com/mibus-suma-nuevos-operadores-sin-costos-adicionales-panama/",
+      "source_class": "Imprensa jornalística",
+      "theme_pt": "Operação / gestão de força de trabalho",
+      "theme_es": "Operación / gestión de la fuerza laboral",
+      "title_pt": "MiBus amplia quadro para mais de 3.100 operadores com reorganização de jornadas",
+      "title_es": "MiBus amplía su plantilla a más de 3.100 operadores con reorganización de jornadas",
+      "summary_pt": "El Capital Financiero, citando a MiBus, relata a incorporação de 210 operadores em 2026, com conversão progressiva de 630 postos de oito horas em 840 postos de seis horas, sem aumentar as 5.040 horas diárias contratadas.",
+      "summary_es": "El Capital Financiero, citando a MiBus, reporta la incorporación de 210 operadores en 2026, con la conversión progresiva de 630 puestos de ocho horas en 840 puestos de seis horas, sin aumentar las 5.040 horas diarias contratadas.",
+      "impact_pt": "O ajuste sinaliza uma estratégia de capacidade operacional, redução de fadiga e segurança viária. Não comprova aumento de frequência, expansão de frota ou elevação do orçamento.",
+      "impact_es": "El ajuste señala una estrategia de capacidad operativa, reducción de fatiga y seguridad vial. No comprueba aumento de frecuencias, expansión de flota ni incremento presupuestario.",
+      "members_cited": [
+        "MiBus Panamá"
+      ]
+    },
+    {
+      "id": "URU-01",
+      "country": "Uruguay",
+      "signal": "op",
+      "source": "Ministério de Indústria, Energia e Mineração (MIEM/GUB.UY)",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/comision-interinstitucional-movilidad-sostenible-realizo-balance-su-primer",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Eletrificação / coordenação de política pública",
+      "theme_es": "Electrificación / coordinación de política pública",
+      "title_pt": "CIMS define prioridades para 2027 e registra 80 ônibus elétricos incorporados via fideicomisso",
+      "title_es": "La CIMS define prioridades para 2027 y registra 80 autobuses eléctricos incorporados mediante fideicomiso",
+      "summary_pt": "O MIEM informa que a Comissão Interinstitucional de Mobilidade Sustentável definiu cinco linhas prioritárias para 2027. A nota atribui ao Fideicomiso de Movilidad Sostenible a incorporação de 80 ônibus elétricos em 2026, em Montevidéu, Canelones e Maldonado.",
+      "summary_es": "El MIEM informa que la Comisión Interinstitucional de Movilidad Sostenible definió cinco líneas prioritarias para 2027. La nota atribuye al Fideicomiso de Movilidad Sostenible la incorporación de 80 autobuses eléctricos en 2026, en Montevideo, Canelones y Maldonado.",
+      "impact_pt": "O balanço combina resultado de eletrificação e agenda de coordenação pública. Não configura nova licitação, expansão nacional contratada ou meta de 2027 já garantida.",
+      "impact_es": "El balance combina un resultado de electrificación y una agenda de coordinación pública. No configura una nueva licitación, una expansión nacional contratada ni una meta de 2027 ya garantizada.",
+      "members_cited": []
+    },
+    {
+      "id": "URU-02",
+      "country": "Uruguay",
+      "signal": "monitor",
+      "source": "Ministério de Indústria, Energia e Mineração (MIEM/GUB.UY)",
+      "source_publication_date": "2026-12-07",
+      "source_url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/ute-cutcsa-amplian-opciones-carga-para-vehiculos-electricos-montevideo",
+      "source_class": "Fonte institucional",
+      "theme_pt": "Recarga / reutilização de infraestrutura",
+      "theme_es": "Recarga / reutilización de infraestructura",
+      "title_pt": "UTE e CUTCSA abrirão 20 pontos de recarga para automóveis elétricos em Montevidéu",
+      "title_es": "UTE y CUTCSA abrirán 20 puntos de recarga para automóviles eléctricos en Montevideo",
+      "summary_pt": "A planta José Añón da CUTCSA deverá abrir 20 pontos de recarga a automóveis elétricos a partir de 2 de janeiro de 2027. A CUTCSA ficará responsável pela infraestrutura e acesso; a UTE, por identificação, medição e faturamento. A prioridade dos ônibus será preservada.",
+      "summary_es": "La planta José Añón de CUTCSA deberá abrir 20 puntos de recarga para automóviles eléctricos a partir del 2 de enero de 2027. CUTCSA será responsable de la infraestructura y el acceso; UTE, de la identificación, medición y facturación. Se preservará la prioridad de los autobuses.",
+      "impact_pt": "A iniciativa testa o aproveitamento compartilhado de infraestrutura de recarga, sem deslocar a prioridade do transporte coletivo. A abertura ainda é futura e não amplia, por si só, a recarga dos ônibus.",
+      "impact_es": "La iniciativa prueba el aprovechamiento compartido de infraestructura de recarga, sin desplazar la prioridad del transporte colectivo. La apertura aún es futura y no amplía, por sí sola, la recarga de los autobuses.",
+      "members_cited": [
+        "CUTCSA"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Chile",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Paraguay",
+    "Peru"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 0,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 1,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 0
+  },
+  "intake_records": [
+    "2026-12-13-0830-fontes-proprias.md",
+    "2026-12-13-0930-imprensa-instituicoes.md",
+    "2026-12-13-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-06",
+    "2026-12-13"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
