@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-14",
+  "cards": [
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Metro de Medellín",
+      "source_publication_date": "2026-12-10",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.metrodemedellin.gov.co/al-dia/noticias/boletin-prensa-ampliacion-pasarela-peatonal-poblado",
+      "theme_pt": "Acessibilidade / acesso à estação",
+      "theme_es": "Accesibilidad / acceso a la estación",
+      "title_pt": "Metro de Medellín inicia ampliação da passarela de acesso da estação Poblado",
+      "title_es": "Metro de Medellín inicia la ampliación de la pasarela de acceso de la estación Poblado",
+      "summary_pt": "O Metro de Medellín informa que as obras começaram em 9 de dezembro para ampliar de 3 para 7,40 metros a passarela no lado nordeste da estação Poblado. O projeto prevê cobertura parcial em dois trechos, investimento próximo de COP 9,416 bilhões e conclusão estimada para meados de 2027.",
+      "summary_es": "Metro de Medellín informa que las obras comenzaron el 9 de diciembre para ampliar de 3 a 7,40 metros la pasarela en el lado noreste de la estación Poblado. El proyecto prevé cubierta parcial en dos tramos, una inversión cercana a COP 9.416 millones y finalización estimada para mediados de 2027.",
+      "impact_pt": "A intervenção busca melhorar circulação, acessibilidade e segurança no acesso de mais de 38 mil usuários diários, com a operação comercial mantida. Não é expansão de linha, aumento de capacidade ferroviária nem obra concluída.",
+      "impact_es": "La intervención busca mejorar circulación, accesibilidad y seguridad en el acceso de más de 38 mil usuarios diarios, manteniendo la operación comercial. No es una ampliación de línea, aumento de capacidad ferroviaria ni una obra terminada.",
+      "members_cited": [
+        "Metro de Medellín"
+      ]
+    },
+    {
+      "id": "COL-02",
+      "country": "Colombia",
+      "signal": "monitor",
+      "source": "Portal Bogotá / Secretaría Distrital de Movilidad",
+      "source_publication_date": "2026-12-11",
+      "source_class": "Fonte institucional",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/bogota-nuevas-reglas-para-circulacion-de-vehiculos-electricos",
+      "theme_pt": "Micromobilidade / regulação e segurança viária",
+      "theme_es": "Micromovilidad / regulación y seguridad vial",
+      "title_pt": "Bogotá abre consulta pública sobre regras de circulação para veículos elétricos leves",
+      "title_es": "Bogotá abre consulta pública sobre reglas de circulación para vehículos eléctricos ligeros",
+      "summary_pt": "A Secretaria Distrital de Mobilidade colocou em consulta um projeto de resolução para veículos elétricos leves de mobilidade pessoal urbana. A proposta diferencia tipos de veículo e vias, prevê condições de uso da cicloinfraestrutura e veda esses veículos nas vias com componente troncal ou faixa preferencial do SITP.",
+      "summary_es": "La Secretaría Distrital de Movilidad abrió consulta sobre un proyecto de resolución para vehículos eléctricos ligeros de movilidad personal urbana. La propuesta diferencia tipos de vehículo y vías, prevé condiciones de uso de la cicloinfraestructura y prohíbe estos vehículos en vías con componente troncal o carril preferencial del SITP.",
+      "impact_pt": "O processo antecipa uma possível atualização regulatória para segurança e convivência modal, com seis meses iniciais de monitoramento previstos no texto. Ainda é uma consulta: não representa regra vigente, proibição definitiva ou mudança operacional já aprovada no TransMilenio.",
+      "impact_es": "El proceso anticipa una posible actualización regulatoria para seguridad y convivencia modal, con seis meses iniciales de monitoreo previstos en el texto. Sigue siendo una consulta: no representa una regla vigente, prohibición definitiva ni un cambio operacional ya aprobado en TransMilenio.",
+      "members_cited": []
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "monitor",
+      "source": "El Capital Financiero",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://elcapitalfinanciero.com/georgia-tech-entrega-hoja-ruta-urbana-teleferico-san-miguelito/",
+      "theme_pt": "Infraestrutura / preparação urbana e acessibilidade",
+      "theme_es": "Infraestructura / preparación urbana y accesibilidad",
+      "title_pt": "San Miguelito recebe diagnóstico e roteiro urbano para o entorno do futuro Teleférico",
+      "title_es": "San Miguelito recibe diagnóstico y hoja de ruta urbana para el entorno del futuro Teleférico",
+      "summary_pt": "O El Capital Financiero registra a entrega, em 10 de dezembro, de um diagnóstico comunitário e da guia técnica Ruta de Intervenciones, elaborados com participação da Georgia Tech. Os documentos buscam orientar acessibilidade, segurança e coordenação de intervenções próximas às estações do teleférico de 6,6 km ligado à Linha 2.",
+      "summary_es": "El Capital Financiero registra la entrega, el 10 de diciembre, de un diagnóstico comunitario y de la guía técnica Ruta de Intervenciones, elaborados con participación de Georgia Tech. Los documentos buscan orientar accesibilidad, seguridad y coordinación de intervenciones cerca de las estaciones del teleférico de 6,6 km conectado a la Línea 2.",
+      "impact_pt": "É um insumo de preparação urbana para integrar infraestrutura e território. Não equivale a nova adjudicação, autorização de obra, início de construção, mudança de prazo ou confirmação de operação do teleférico.",
+      "impact_es": "Es un insumo de preparación urbana para integrar infraestructura y territorio. No equivale a una nueva adjudicación, autorización de obra, inicio de construcción, cambio de plazo ni confirmación de operación del teleférico.",
+      "members_cited": []
+    },
+    {
+      "id": "PAR-01",
+      "country": "Paraguay",
+      "signal": "risk",
+      "source": "Municipalidad de Asunción",
+      "source_publication_date": "2026-12-12",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.asuncion.gov.py/transito/asuncion-recupero-el-funcionamiento-del-54-de-su-red-semaforica",
+      "theme_pt": "Risco operacional / gestão de contingência",
+      "theme_es": "Riesgo operacional / gestión de contingencia",
+      "title_pt": "Assunção recupera 54% da rede semafórica após temporal",
+      "title_es": "Asunción recupera el 54% de su red semafórica tras el temporal",
+      "summary_pt": "A Direção de Trânsito da Municipalidad de Asunción informa que 54% da rede semafórica voltou a funcionar após o temporal. A prefeitura mantém agentes da Polícia Municipal de Trânsito nos cruzamentos afetados e alerta que o percentual pode variar com novas tempestades.",
+      "summary_es": "La Dirección de Tránsito de la Municipalidad de Asunción informa que el 54% de la red semafórica volvió a funcionar tras el temporal. La alcaldía mantiene agentes de la Policía Municipal de Tránsito en los cruces afectados y advierte que el porcentaje puede variar con nuevas tormentas.",
+      "impact_pt": "A recuperação parcial reduz parte da disrupção, mas mantém um risco sistêmico para circulação urbana e operação de ônibus nos corredores afetados. A fonte não permite afirmar normalização integral ou estabilidade permanente da rede.",
+      "impact_es": "La recuperación parcial reduce parte de la disrupción, pero mantiene un riesgo sistémico para la circulación urbana y la operación de autobuses en los corredores afectados. La fuente no permite afirmar normalización total ni estabilidad permanente de la red.",
+      "members_cited": []
+    },
+    {
+      "id": "URU-01",
+      "country": "Uruguay",
+      "signal": "op",
+      "source": "Presidencia / GUB.UY",
+      "source_publication_date": "2026-12-12",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.gub.uy/presidencia/comunicacion/noticias/ute-duplica-red-carga-electrica-avanza-hacia-cobertura-nacional-1000-puntos-rocha-maldonado-verano",
+      "theme_pt": "Eletrificação / infraestrutura pública de recarga",
+      "theme_es": "Electrificación / infraestructura pública de recarga",
+      "title_pt": "UTE amplia infraestrutura pública de recarga no Leste uruguaio para a temporada",
+      "title_es": "UTE amplía la infraestructura pública de recarga en el este uruguayo para la temporada",
+      "summary_pt": "A Presidencia informa que a UTE inaugurou eletropostos em Rocha e Maldonado e prevê novas instalações em La Paloma, nas rotas 9 e 15, em Chuy, Piriápolis e Punta del Este. A nota cita meta de mil pontos no país, três brigadas de manutenção no Leste, atualização do UTE Mueve e um posto móvel de carga.",
+      "summary_es": "Presidencia informa que UTE inauguró puestos de carga en Rocha y Maldonado y prevé nuevas instalaciones en La Paloma, en las rutas 9 y 15, en Chuy, Piriápolis y Punta del Este. La nota cita una meta de mil puntos en el país, tres brigadas de mantenimiento en el este, actualización de UTE Mueve y un puesto móvil de carga.",
+      "impact_pt": "A medida reforça a infraestrutura elétrica e sua manutenção num período de maior pressão turística. É distinta da recarga de ônibus da CUTCSA já publicada: não anuncia ampliação de frota elétrica do transporte coletivo nem nova política tarifária.",
+      "impact_es": "La medida refuerza la infraestructura eléctrica y su mantenimiento en un período de mayor presión turística. Es distinta de la recarga de autobuses de CUTCSA ya publicada: no anuncia ampliación de flota eléctrica de transporte colectivo ni una nueva política tarifaria.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Peru"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 2,
+    "Chile": 2,
+    "Colombia": 0,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 1,
+    "Paraguay": 1,
+    "Peru": 2,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-14-0830-fontes-proprias.md",
+    "2026-12-14-0930-imprensa-instituicoes.md",
+    "2026-12-14-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-07",
+    "2026-12-14"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
