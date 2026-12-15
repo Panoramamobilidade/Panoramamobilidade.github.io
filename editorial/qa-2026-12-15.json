@@ -30,5 +30,5 @@
   "google_news_final_urls": 0,
   "local_qa": "passed",
   "pdf": "not generated: established WeasyPrint converter missing libpangoft2-1.0-0",
-  "public_qa": "not deployed"
+  "public_qa": "passed: 15 Dec dated/current PT/ES, landing and archive served HTTP 200 with cache-buster; dates, cards, brand and zero Google News URLs verified"
 }
