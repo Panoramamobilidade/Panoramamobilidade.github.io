@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-15",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "risk",
+      "source": "Infobae",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.infobae.com/sociedad/2026/12/14/el-gobierno-porteno-iniciara-una-investigacion-por-el-incendio-del-trambus-en-caballito-no-descartan-un-sabotaje/",
+      "theme_pt": "Risco operacional / confiabilidade de implantação",
+      "theme_es": "Riesgo operacional / confiabilidad de la implementación",
+      "title_pt": "Incêndio em unidade do TramBus T1 suspende temporariamente o serviço em Buenos Aires",
+      "title_es": "Incendio en una unidad del TramBus T1 suspende temporalmente el servicio en Buenos Aires",
+      "summary_pt": "Uma unidade do TramBus T1 pegou fogo no primeiro dia de operação, em Caballito. Segundo o governo portenho citado pela reportagem, não houve feridos; o serviço foi suspenso temporariamente, e foram solicitados perícia e relatório às operadoras.",
+      "summary_es": "Una unidad del TramBus T1 se incendió el primer día de operación, en Caballito. Según el gobierno porteño citado por el reportaje, no hubo heridos; el servicio fue suspendido temporalmente y se solicitaron peritajes e informes a las operadoras.",
+      "impact_pt": "O episódio testa protocolos de segurança e resposta na entrada em operação de um corredor elétrico. A causa estava sob apuração: não é possível atribuir sabotagem, falha técnica ou responsabilidade definitiva com a evidência disponível.",
+      "impact_es": "El episodio pone a prueba los protocolos de seguridad y respuesta en la puesta en marcha de un corredor eléctrico. La causa estaba bajo investigación: con la evidencia disponible no se puede atribuir sabotaje, falla técnica ni responsabilidad definitiva.",
+      "members_cited": []
+    },
+    {
+      "id": "ARG-02",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Reporte Asia",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://reporteasia.com/america/argentina/2026/12/14/ciudad-preadjudico-construccion-linea-f-subte-consorcio-chino-argentino/",
+      "theme_pt": "Metrô / contratação e expansão",
+      "theme_es": "Metro / contratación y expansión",
+      "title_pt": "Cidade de Buenos Aires pré-adjudica a construção da Linha F do Subte",
+      "title_es": "Ciudad de Buenos Aires preadjudica la construcción de la Línea F del Subte",
+      "summary_pt": "Reporte Asia informa que o consórcio formado por CITIC Construction, Ranken, Supercemento, Eleprint e Panedile apresentou a menor oferta e foi pré-adjudicado para a Linha F. A reportagem menciona intenção de assinatura antes do fim do ano e pendências legislativas relacionadas a desapropriações.",
+      "summary_es": "Reporte Asia informa que el consorcio integrado por CITIC Construction, Ranken, Supercemento, Eleprint y Panedile presentó la menor oferta y fue preadjudicado para la Línea F. El reportaje menciona intención de firma antes de fin de año y pendientes legislativos vinculados a expropiaciones.",
+      "impact_pt": "É uma etapa relevante de contratação para expansão metroviária, mas ainda pré-contratual. Não equivale a contrato assinado, início de obras ou cronograma definitivo de implantação.",
+      "impact_es": "Es una etapa relevante de contratación para la expansión metroviaria, pero sigue siendo precontractual. No equivale a un contrato firmado, inicio de obras ni cronograma definitivo de implementación.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://viatrolebus.com.br/2026/12/patio-tamanduatei-chega-a-75-e-prepara-espaco-para-novos-trens/",
+      "theme_pt": "Metrô / capacidade operacional e infraestrutura de apoio",
+      "theme_es": "Metro / capacidad operacional e infraestructura de apoyo",
+      "title_pt": "Ampliação do Pátio Tamanduateí chega a cerca de 75% para preparar a Linha 2-Verde",
+      "title_es": "Ampliación del Patio Tamanduateí alcanza cerca del 75% para preparar la Línea 2-Verde",
+      "summary_pt": "Segundo a Via Trolebus, com informações atribuídas ao Metrô de São Paulo, a ampliação do Pátio Tamanduateí alcançou aproximadamente 75% dos serviços civis e da implantação de sistemas. O pátio deve receber estrutura para manutenção e operação de 22 novos trens, com conclusão indicada para 2027.",
+      "summary_es": "Según Via Trolebus, con información atribuida al Metro de São Paulo, la ampliación del Patio Tamanduateí alcanzó aproximadamente el 75% de los servicios civiles y de la implantación de sistemas. El patio tendrá estructura para mantenimiento y operación de 22 nuevos trenes, con finalización indicada para 2027.",
+      "impact_pt": "A obra aumenta a capacidade de apoio operacional à expansão da Linha 2-Verde. Não representa extensão entregue, entrada imediata da nova frota ou inauguração de serviço.",
+      "impact_es": "La obra aumenta la capacidad de apoyo operacional a la expansión de la Línea 2-Verde. No representa una extensión entregada, entrada inmediata de la nueva flota ni inauguración de servicio.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://viatrolebus.com.br/2026/12/apos-falhas-linhas-8-e-9-operam-com-restricoes-nesta-terca-feira/",
+      "theme_pt": "Trilhos / confiabilidade operacional",
+      "theme_es": "Ferrocarril / confiabilidad operacional",
+      "title_pt": "Restrições nas Linhas 8-Diamante e 9-Esmeralda prolongam impacto de falhas em São Paulo",
+      "title_es": "Restricciones en las Líneas 8-Diamante y 9-Esmeralda prolongan el impacto de fallas en São Paulo",
+      "summary_pt": "A Via Trolebus relata interrupções em 14 de dezembro e operação com restrições por manutenção em 15 de dezembro nas Linhas 8-Diamante e 9-Esmeralda, operadas pela ViaMobilidade. A reportagem aponta reflexos para os passageiros nas duas linhas.",
+      "summary_es": "Via Trolebus reporta interrupciones el 14 de diciembre y operación con restricciones por mantenimiento el 15 de diciembre en las Líneas 8-Diamante y 9-Esmeralda, operadas por ViaMobilidade. El reportaje señala impactos para los pasajeros en ambas líneas.",
+      "impact_pt": "A recorrência no dia seguinte mantém o tema de confiabilidade do serviço em evidência. A fonte não sustenta atribuição definitiva de causa nem permite antecipar um desfecho regulatório ou contratual.",
+      "impact_es": "La recurrencia al día siguiente mantiene en evidencia la confiabilidad del servicio. La fuente no sustenta una atribución definitiva de causa ni permite anticipar un desenlace regulatorio o contractual.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "monitor",
+      "source": "Diario Correo",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://diariocorreo.pe/edicion/la-libertad/avanza-proyecto-de-bus-rapido-trujillo-la-libertad-peru-noticia/",
+      "theme_pt": "BRT / estruturação e apoio técnico",
+      "theme_es": "BRT / estructuración y apoyo técnico",
+      "title_pt": "Corredor Troncal Norte–Sul de Trujillo avança em estruturação com visita técnica da CAF",
+      "title_es": "Corredor Troncal Norte–Sur de Trujillo avanza en estructuración con visita técnica de CAF",
+      "summary_pt": "O Diario Correo atribui ao Transportes Metropolitanos de Trujillo o avanço da gestão do corredor BRT Norte–Sul e registra uma visita de campo de equipe técnica da CAF. O projeto informado prevê 12 km de troncal, três alimentadoras, 16 estações, dois terminais, dois pátios-taller, sistemas inteligentes e centro de controle.",
+      "summary_es": "Diario Correo atribuye a Transportes Metropolitanos de Trujillo el avance de la gestión del corredor BRT Norte–Sur y registra una visita de campo de un equipo técnico de CAF. El proyecto informado prevé 12 km de troncal, tres alimentadoras, 16 estaciones, dos terminales, dos patios-taller, sistemas inteligentes y centro de control.",
+      "impact_pt": "O sinal é de preparação técnica e institucional de um projeto estruturante fora das capitais. Não é financiamento aprovado, contrato assinado, início de obras ou entrega confirmada.",
+      "impact_es": "La señal es de preparación técnica e institucional de un proyecto estructurante fuera de las capitales. No es financiamiento aprobado, contrato firmado, inicio de obras ni entrega confirmada.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 0,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 2,
+    "Colombia": 2,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-15-0830-fontes-proprias.md",
+    "2026-12-15-0930-imprensa-instituicoes.md",
+    "2026-12-15-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-08",
+    "2026-12-15"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
