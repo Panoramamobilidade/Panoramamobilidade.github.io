@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-16",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "monitor",
+      "source": "LatamByte",
+      "source_publication_date": "2026-12-12",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://latambyte.com/notas/argentina-drones-ia-rutas-bonaerenses/",
+      "theme_pt": "Segurança viária / tecnologia",
+      "theme_es": "Seguridad vial / tecnología",
+      "title_pt": "Província de Buenos Aires anuncia drones com IA para fiscalização viária no verão",
+      "title_es": "Provincia de Buenos Aires anuncia drones con IA para fiscalización vial en verano",
+      "summary_pt": "O Ministério de Transporte bonaerense anunciou o uso de drones com inteligência artificial em rotas e autopistas durante o verão, com foco em condutas como uso de celular ao volante e cinto de segurança. A reportagem não informa homologação para autuação, cobertura definida ou início efetivo da operação.",
+      "summary_es": "El Ministerio de Transporte bonaerense anunció el uso de drones con inteligencia artificial en rutas y autopistas durante el verano, con foco en conductas como uso de celular al volante y cinturón de seguridad. El reportaje no informa homologación para sanciones, cobertura definida ni inicio efectivo de la operación.",
+      "impact_pt": "É um sinal de incorporação de tecnologia à fiscalização e à segurança viária, mas ainda requer definição operacional e regulatória para medir seu alcance real.",
+      "impact_es": "Es una señal de incorporación de tecnología a la fiscalización y seguridad vial, pero todavía requiere definición operativa y regulatoria para medir su alcance real.",
+      "members_cited": []
+    },
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "monitor",
+      "source": "El Deber",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://eldeber.com.bo/pais/brasil-podria-financiar-compra-micros-electricos-transporte_1797371804",
+      "theme_pt": "Eletromobilidade / articulação financeira",
+      "theme_es": "Electromovilidad / articulación financiera",
+      "title_pt": "Tarija e FAM articulam com o Brasil possível financiamento para micros elétricos",
+      "title_es": "Tarija y la FAM articulan con Brasil un posible financiamiento para micros eléctricos",
+      "summary_pt": "A Federação de Associações Municipais da Bolívia e a Prefeitura de Tarija buscam diálogo com o governo brasileiro sobre mecanismos do Proex, cotações e fabricantes para uma possível compra de micros elétricos. Não há crédito aprovado, contrato, frota contratada ou cronograma de entrega informado.",
+      "summary_es": "La Federación de Asociaciones Municipales de Bolivia y la Alcaldía de Tarija buscan diálogo con el gobierno brasileño sobre mecanismos de Proex, cotizaciones y fabricantes para una posible compra de micros eléctricos. No hay crédito aprobado, contrato, flota contratada ni cronograma de entrega informado.",
+      "impact_pt": "A iniciativa abre uma frente de cooperação financeira para eletromobilidade municipal, mas permanece em fase exploratória e não equivale a implantação de frota.",
+      "impact_es": "La iniciativa abre una vía de cooperación financiera para la electromovilidad municipal, pero permanece en fase exploratoria y no equivale a implementación de flota.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/16/em-primeira-mao-tribunal-de-contas-impede-prefeitura-de-sao-paulo-de-assinar-novo-convenio-do-bilhete-unico-e-alterar-gestao-da-arrecadacao-para-o-sistema-top-sem-autorizacao/",
+      "theme_pt": "Bilhetagem / governança e arrecadação",
+      "theme_es": "Recaudo / gobernanza y gestión financiera",
+      "title_pt": "TCM suspende convênio que alteraria a gestão da arrecadação do Bilhete Único em São Paulo",
+      "title_es": "TCM suspende convenio que modificaría la gestión del recaudo de Bilhete Único en São Paulo",
+      "summary_pt": "O Tribunal de Contas do Município determinou cautelarmente que Prefeitura e SPTrans se abstenham de assinar instrumento que modifique a gestão dos recursos das passagens em direção ao sistema TOP. A reportagem aponta pedidos de informação sobre segurança, fraudes e administração financeira.",
+      "summary_es": "El Tribunal de Cuentas del Municipio determinó cautelarmente que la Prefeitura y SPTrans se abstengan de firmar un instrumento que modifique la gestión de los recursos de las tarifas hacia el sistema TOP. El reportaje señala pedidos de información sobre seguridad, fraudes y administración financiera.",
+      "impact_pt": "A decisão interrompe uma mudança potencial na arquitetura de arrecadação e reforça os requisitos de controle, segurança e governança antes de qualquer transição.",
+      "impact_es": "La decisión interrumpe un cambio potencial en la arquitectura de recaudo y refuerza los requisitos de control, seguridad y gobernanza antes de cualquier transición.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/15/importante-distribuidoras-de-energia-terao-de-considerar-planos-de-eletrificacao-das-empresas-de-onibus-na-expansao-das-redes-determina-aneel/",
+      "theme_pt": "Eletrificação / rede elétrica e recarga",
+      "theme_es": "Electrificación / red eléctrica y recarga",
+      "title_pt": "Regra da ANEEL passa a considerar planos de eletrificação de ônibus na expansão das redes",
+      "title_es": "Regla de ANEEL pasa a considerar planes de electrificación de buses en la expansión de las redes",
+      "summary_pt": "Segundo o Diário do Transporte, determinações publicadas em 15 de dezembro preveem que distribuidoras considerem planos de eletrificação de empresas de ônibus na expansão das redes, com interlocução com operadores e poder público e alternativas técnicas de conexão quando viáveis.",
+      "summary_es": "Según Diário do Transporte, determinaciones publicadas el 15 de diciembre prevén que las distribuidoras consideren planes de electrificación de empresas de buses en la expansión de las redes, con interlocución con operadores y poder público y alternativas técnicas de conexión cuando sean viables.",
+      "impact_pt": "O enquadramento aproxima o planejamento energético das necessidades de recarga do transporte coletivo. Não representa financiamento, frota entregue ou capacidade elétrica já disponibilizada.",
+      "impact_es": "El marco acerca la planificación energética a las necesidades de recarga del transporte colectivo. No representa financiamiento, flota entregada ni capacidad eléctrica ya disponible.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-03",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/15/prefeitura-de-sao-paulo-e-banco-mundial-prorrogam-ate-maio-de-2028-financiamento-de-us-97-milhoes-do-brt-aricanduva/",
+      "theme_pt": "BRT / financiamento e cronograma",
+      "theme_es": "BRT / financiamiento y cronograma",
+      "title_pt": "Financiamento do BRT Aricanduva é prorrogado até maio de 2028",
+      "title_es": "Financiamiento del BRT Aricanduva se prorroga hasta mayo de 2028",
+      "summary_pt": "Prefeitura de São Paulo e Banco Mundial prorrogaram até maio de 2028 o encerramento do financiamento de US$ 97 milhões para o BRT Aricanduva, sem aumento do valor do empréstimo, conforme reportagem setorial.",
+      "summary_es": "La Prefeitura de São Paulo y el Banco Mundial prorrogaron hasta mayo de 2028 el cierre del financiamiento de US$ 97 millones para el BRT Aricanduva, sin aumento del valor del préstamo, según prensa sectorial.",
+      "impact_pt": "A prorrogação preserva horizonte administrativo e financeiro do corredor. Não equivale à entrega da obra, início de operação ou alteração de escopo físico confirmada.",
+      "impact_es": "La prórroga preserva el horizonte administrativo y financiero del corredor. No equivale a entrega de obra, inicio de operación ni cambio de alcance físico confirmado.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Fonte institucional",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/llego-tren-25-linea-1-del-metro-bogota-y-van-21-kilometros-de-viaducto",
+      "theme_pt": "Metrô / obras e material rodante",
+      "theme_es": "Metro / obras y material rodante",
+      "title_pt": "Linha 1 do Metrô de Bogotá chega a 21 km de viaduto e recebe o 25º trem",
+      "title_es": "Línea 1 del Metro de Bogotá llega a 21 km de viaducto y recibe el tren 25",
+      "summary_pt": "A Prefeitura de Bogotá informou 21 km de viaduto construídos, 12,6 km de trilhos instalados e a chegada do 25º trem da Linha 1. O avanço geral de 85,51% reportado em novembro não é reapresentado como dado novo nesta edição.",
+      "summary_es": "La Alcaldía de Bogotá informó 21 km de viaducto construidos, 12,6 km de rieles instalados y la llegada del tren 25 de la Línea 1. El avance general de 85,51% reportado en noviembre no se presenta nuevamente como dato nuevo en esta edición.",
+      "impact_pt": "Os marcos atualizam a evolução física e de material rodante do projeto. A previsão oficial de operação comercial em março de 2028 permanece uma previsão, não uma entrega antecipada.",
+      "impact_es": "Los hitos actualizan la evolución física y del material rodante del proyecto. La previsión oficial de operación comercial en marzo de 2028 sigue siendo una previsión, no una entrega anticipada.",
+      "members_cited": [
+        "Metro de Bogotá"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "monitor",
+      "source": "Latam Mobility",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://latamobility.com/mexico-proyecta-mas-de-350-camiones-electricos-en-busca-de-infraestructura-de-recarga-para-2027/",
+      "theme_pt": "Eletrificação de carga / infraestrutura de recarga",
+      "theme_es": "Electrificación de carga / infraestructura de recarga",
+      "title_pt": "Diagnóstico projeta mais de 350 caminhões elétricos em 2027 no corredor Cidade do México–Querétaro",
+      "title_es": "Diagnóstico proyecta más de 350 camiones eléctricos en 2027 en el corredor Ciudad de México–Querétaro",
+      "summary_pt": "Diagnóstico de 11 empresas no Task Force de Infraestrutura de Carga projeta mais de 350 caminhões elétricos em 2027 e demanda de recarga pesada no corredor Cidade do México–Querétaro. A matéria situa a coordenação de investimentos como hipótese em análise.",
+      "summary_es": "Un diagnóstico de 11 empresas del Task Force de Infraestructura de Carga proyecta más de 350 camiones eléctricos en 2027 y demanda de recarga pesada en el corredor Ciudad de México–Querétaro. El artículo sitúa la coordinación de inversiones como una hipótesis en análisis.",
+      "impact_pt": "O levantamento torna visível uma pressão potencial sobre infraestrutura de recarga e coordenação logística. É projeção e demanda identificada, não compra confirmada, rede construída ou investimento decidido.",
+      "impact_es": "El relevamiento hace visible una presión potencial sobre infraestructura de recarga y coordinación logística. Es proyección y demanda identificada, no compra confirmada, red construida ni inversión decidida.",
+      "members_cited": []
+    },
+    {
+      "id": "PAN-01",
+      "country": "Panama",
+      "signal": "op",
+      "source": "TVN Panamá",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.tvn-2.com/nacionales/mibus-preve-estrenar-nuevos-buses-inicio-de-enero-2027-creacion-nuevas-rutas_1_2275505.html",
+      "theme_pt": "Ônibus / renovação de frota e cobertura",
+      "theme_es": "Buses / renovación de flota y cobertura",
+      "title_pt": "MiBus prepara entrada gradual de 58 ônibus para janeiro de 2027 e testes de novas rotas",
+      "title_es": "MiBus prepara entrada gradual de 58 buses para enero de 2027 y pruebas de nuevas rutas",
+      "summary_pt": "A MiBus prepara 58 ônibus médios já chegados ao país para entrada gradual em 2 ou 3 de janeiro de 2027, após instalação de validadores. A empresa prevê testes em comunidades e novas rotas, segundo declarações de seu gerente à TVN Panamá.",
+      "summary_es": "MiBus prepara 58 buses medianos ya llegados al país para una entrada gradual el 2 o 3 de enero de 2027, después de instalar validadores. La empresa prevé pruebas en comunidades y nuevas rutas, según declaraciones de su gerente a TVN Panamá.",
+      "impact_pt": "O movimento antecipa reforço de frota e experimentação de cobertura, mas as unidades ainda não estão em serviço e as rotas não foram implementadas.",
+      "impact_es": "El movimiento anticipa refuerzo de flota y experimentación de cobertura, pero las unidades aún no están en servicio y las rutas no han sido implementadas.",
+      "members_cited": [
+        "MiBus Panamá"
+      ]
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "ATU/MTC — gob.pe",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.gob.pe/institucion/atu/noticias/1488509-mtc-atu-participa-en-presentacion-de-proceso-para-contratar-asistencia-tecnica-para-las-lineas-3-y-4-del-metro",
+      "theme_pt": "Metrô / estruturação de contratação",
+      "theme_es": "Metro / estructuración de contratación",
+      "title_pt": "Peru apresenta processo para assistência técnica das Linhas 3 e 4 do Metrô de Lima–Callao",
+      "title_es": "Perú presenta proceso para asistencia técnica de las Líneas 3 y 4 del Metro de Lima–Callao",
+      "summary_pt": "ProInversión apresentou o processo para contratar assistência técnica especializada que subsidiará a futura contratação de uma PMO para as Linhas 3 e 4. A assistência tem prazo estimado de seis meses, prorrogável, segundo nota da ATU/MTC.",
+      "summary_es": "ProInversión presentó el proceso para contratar asistencia técnica especializada que sustentará la futura contratación de una PMO para las Líneas 3 y 4. La asistencia tiene un plazo estimado de seis meses, prorrogable, según nota de ATU/MTC.",
+      "impact_pt": "É uma etapa preparatória relevante para estruturação do projeto, sem equivaler a licitação de obras, adjudicação da PMO ou início da construção.",
+      "impact_es": "Es una etapa preparatoria relevante para estructurar el proyecto, sin equivaler a licitación de obras, adjudicación de la PMO ni inicio de construcción.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    },
+    {
+      "id": "PER-02",
+      "country": "Peru",
+      "signal": "watch",
+      "source": "ATU/MTC — gob.pe",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.gob.pe/institucion/atu/noticias/1488270-atu-adenda-del-metropolitano-esta-lista-para-su-firma-y-permitira-renovar-y-ampliar-la-flota-de-buses",
+      "theme_pt": "BRT / adenda e renovação de frota",
+      "theme_es": "BRT / adenda y renovación de flota",
+      "title_pt": "ATU declara pronta para assinatura a adenda do Metropolitano, com renovação de frota prevista",
+      "title_es": "ATU declara lista para firma la adenda del Metropolitano, con renovación de flota prevista",
+      "summary_pt": "A ATU declarou pronta para assinatura a adenda do Metropolitano, com projeção de 672 ônibus a GNV até 2030 e melhorias em estações, terminais e paradas. O documento ainda não está assinado e a frota projetada não foi incorporada.",
+      "summary_es": "La ATU declaró lista para firma la adenda del Metropolitano, con proyección de 672 buses a GNV hasta 2030 y mejoras en estaciones, terminales y paraderos. El documento aún no está firmado y la flota proyectada no ha sido incorporada.",
+      "impact_pt": "O estágio declarado indica avanço parcial sobre pendências orçamentárias, mas exige assinatura e execução para produzir efeito operacional.",
+      "impact_es": "La etapa declarada indica avance parcial sobre pendientes presupuestarios, pero requiere firma y ejecución para producir efecto operativo.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    },
+    {
+      "id": "URU-01",
+      "country": "Uruguay",
+      "signal": "risk",
+      "source": "Uypress",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.uypress.net/Actualidad/Incendio-en-una-planta-de-Cutcsa-destruyo-ocho-omnibus-y-afecto-parcialmente-a-otro-uc158631",
+      "theme_pt": "Ônibus / risco operacional e ativos",
+      "theme_es": "Buses / riesgo operacional y activos",
+      "title_pt": "Incêndio em planta da Cutcsa destrói oito ônibus em Montevidéu",
+      "title_es": "Incendio en planta de Cutcsa destruye ocho buses en Montevideo",
+      "summary_pt": "Um incêndio em 13 de dezembro destruiu oito ônibus a diesel e afetou parcialmente outro em uma planta da Cutcsa. Bombeiros investigam a causa; a empresa informou que não prevê impacto no serviço.",
+      "summary_es": "Un incendio el 13 de diciembre destruyó ocho buses diésel y afectó parcialmente a otro en una planta de Cutcsa. Bomberos investigan la causa; la empresa informó que no prevé impacto en el servicio.",
+      "impact_pt": "O caso afeta ativos operacionais e exige acompanhamento de continuidade e apuração de causa. Não há evidência para vincular o sinistro a outros incêndios ou afirmar redução de oferta.",
+      "impact_es": "El caso afecta activos operacionales y exige seguimiento de continuidad y de la causa. No hay evidencia para vincular el siniestro a otros incendios ni para afirmar reducción de oferta.",
+      "members_cited": [
+        "CUTCSA"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Chile",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Paraguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 1,
+    "Brasil": 0,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 1,
+    "Paraguay": 2,
+    "Peru": 0,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-16-0830-fontes-proprias.md",
+    "2026-12-16-0930-imprensa-instituicoes.md",
+    "2026-12-16-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-09",
+    "2026-12-16"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
