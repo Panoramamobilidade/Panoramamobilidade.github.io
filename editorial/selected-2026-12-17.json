@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-17",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Infobae",
+      "source_publication_date": "2026-12-14",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.infobae.com/sociedad/2026/12/14/comienza-a-funcionar-hoy-el-trambus-que-conectara-aeroparque-con-nueva-pompeya/",
+      "theme_pt": "Ônibus elétrico / implantação operacional",
+      "theme_es": "Buses eléctricos / puesta en operación",
+      "title_pt": "TramBus começa a operar entre Aeroparque e Nueva Pompeya, em Buenos Aires",
+      "title_es": "TramBus comienza a operar entre Aeroparque y Nueva Pompeya, en Buenos Aires",
+      "summary_pt": "A reportagem informa o início do serviço TramBus que conecta Aeroparque a Nueva Pompeya. O card trata o fato como início de operação de um serviço, sem atribuir dados de demanda, expansão adicional ou resultados ainda não divulgados.",
+      "summary_es": "El reportaje informa el inicio del servicio TramBus que conecta Aeroparque con Nueva Pompeya. La tarjeta trata el hecho como puesta en operación de un servicio, sin atribuir demanda, expansiones adicionales ni resultados aún no divulgados.",
+      "impact_pt": "A entrada em serviço cria um marco operacional para o corredor e permite acompanhar integração, confiabilidade e adesão dos passageiros a partir da operação real.",
+      "impact_es": "La puesta en servicio crea un hito operacional para el corredor y permite seguir integración, confiabilidad y adopción de pasajeros a partir de la operación real.",
+      "members_cited": []
+    },
+    {
+      "id": "ARG-02",
+      "country": "Argentina",
+      "signal": "monitor",
+      "source": "Buenos Aires Ciudad / SBASE",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Fonte institucional",
+      "source_url": "https://buenosaires.gob.ar/noticias/la-linea-b-extiende-su-horario-de-servicio-los-viernes-y-sabados",
+      "theme_pt": "Metrô / serviço noturno",
+      "theme_es": "Metro / servicio nocturno",
+      "title_pt": "Linha B do Subte amplia serviço noturno às sextas e sábados",
+      "title_es": "La Línea B del Subte amplía el servicio nocturno los viernes y sábados",
+      "summary_pt": "A Linha B passa a operar até 1h30 nas duas cabeceiras às sextas e aos sábados. A SBASE apresenta a extensão como evolução de um teste iniciado em 2024 e informa que avalia a aplicação em outras linhas para eventos de grande público.",
+      "summary_es": "La Línea B pasa a operar hasta la 1:30 en ambas cabeceras los viernes y sábados. SBASE presenta la extensión como evolución de una prueba iniciada en 2024 e informa que evalúa aplicarla en otras líneas para eventos de gran convocatoria.",
+      "impact_pt": "É um ajuste de oferta que aproxima o metrô dos horários de lazer e eventos; o alcance para outras linhas ainda depende de avaliação operacional.",
+      "impact_es": "Es un ajuste de oferta que acerca el metro a los horarios de ocio y eventos; su alcance a otras líneas todavía depende de evaluación operativa.",
+      "members_cited": [
+        "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+      ]
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://technibus.com.br/2026/12/16/ministerio-das-cidades-seleciona-nove-propostas-do-refrota-para-aquisicao-de-143-onibus",
+      "theme_pt": "Financiamento / renovação de frota",
+      "theme_es": "Financiamiento / renovación de flota",
+      "title_pt": "Refrota seleciona nove propostas para aquisição de 143 ônibus",
+      "title_es": "Refrota selecciona nueve propuestas para la adquisición de 143 buses",
+      "summary_pt": "Segundo a Technibus, a seleção publicada no Diário Oficial da União soma R$ 129,76 milhões de FGTS para 143 ônibus Euro 6 em operadores de seis áreas de atuação no Rio Grande do Sul, Paraná e Goiás.",
+      "summary_es": "Según Technibus, la selección publicada en el Diario Oficial de la Unión suma R$ 129,76 millones de FGTS para 143 buses Euro 6 en operadores de seis áreas de actuación de Rio Grande do Sul, Paraná y Goiás.",
+      "impact_pt": "O marco destrava uma etapa de financiamento para renovação de frota. Não equivale à entrega dos veículos nem ao início de operação.",
+      "impact_es": "El hito habilita una etapa de financiamiento para la renovación de flota. No equivale a la entrega de vehículos ni al inicio de operación.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Technibus",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://technibus.com.br/2026/12/16/byd-responde-por-um-terco-da-ultima-entrega-de-onibus-do-ano-em-sao-paulo",
+      "theme_pt": "Eletrificação / frota urbana",
+      "theme_es": "Electrificación / flota urbana",
+      "title_pt": "São Paulo recebe mais 120 ônibus elétricos para renovação da frota municipal",
+      "title_es": "São Paulo recibe otros 120 buses eléctricos para renovar la flota municipal",
+      "summary_pt": "A Technibus reporta a entrega de 120 ônibus 100% elétricos destinados às empresas Campo Belo, Pêssego, Auto Bless e Transpass para incorporação à frota municipal de São Paulo.",
+      "summary_es": "Technibus reporta la entrega de 120 buses 100% eléctricos destinados a las empresas Campo Belo, Pêssego, Auto Bless y Transpass para incorporarse a la flota municipal de São Paulo.",
+      "impact_pt": "A entrega amplia a base física da eletrificação, mas a fonte não detalha linhas, início de serviço nem a quantidade já efetivamente incorporada à operação.",
+      "impact_es": "La entrega amplía la base física de la electrificación, pero la fuente no detalla líneas, inicio de servicio ni la cantidad ya efectivamente incorporada a la operación.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "watch",
+      "source": "Municipalidad de Providencia",
+      "source_publication_date": "2026-12-11",
+      "source_class": "Fonte institucional",
+      "source_url": "https://providencia.cl/provi/explora/noticias/municipalidad/proyectos-de-movilidad-y-espacio-publico-para-el-periodo-2026-2028",
+      "theme_pt": "Mobilidade urbana / programação de investimentos",
+      "theme_es": "Movilidad urbana / programación de inversiones",
+      "title_pt": "Providencia apresenta carteira 2026–2028 de mobilidade e espaço público",
+      "title_es": "Providencia presenta cartera 2026–2028 de movilidad y espacio público",
+      "summary_pt": "A municipalidade divulgou uma carteira para 2026–2028 que reúne intervenções de mobilidade e espaço público. O enquadramento é de programação local: o material não deve ser lido como confirmação de expansão de metrô ou da Red Movilidad.",
+      "summary_es": "La municipalidad divulgó una cartera para 2026–2028 que reúne intervenciones de movilidad y espacio público. El encuadre es de programación local: el material no debe leerse como confirmación de expansión de Metro o Red Movilidad.",
+      "impact_pt": "A agenda oferece referência para acompanhar prioridades urbanas, valores e marcos de execução quando cada projeto avançar para fases próprias.",
+      "impact_es": "La agenda ofrece una referencia para seguir prioridades urbanas, valores e hitos de ejecución cuando cada proyecto avance a sus propias fases.",
+      "members_cited": []
+    },
+    {
+      "id": "CRI-01",
+      "country": "Costa Rica",
+      "signal": "risk",
+      "source": "INCOFER",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.incofer.go.cr/horarios-servicio-de-trenes-de-pasajeros-fin-y-principio-de-ano-3/",
+      "theme_pt": "Ferrovia / manutenção de infraestrutura",
+      "theme_es": "Ferrocarril / mantenimiento de infraestructura",
+      "title_pt": "INCOFER programa obras em três pontes e suspende trecho Pavas–Belén",
+      "title_es": "INCOFER programa obras en tres puentes y suspende el tramo Pavas–Belén",
+      "summary_pt": "Entre 21 de dezembro de 2026 e 25 de janeiro de 2027, o trecho Pavas–Belén ficará suspenso para intervenções nas pontes Torres, Virilla e Bermúdez, vinculadas ao PROERI. O comunicado também prevê horários reduzidos e suspensão geral em parte do recesso.",
+      "summary_es": "Entre el 21 de diciembre de 2026 y el 25 de enero de 2027, el tramo Pavas–Belén quedará suspendido para intervenciones en los puentes Torres, Virilla y Bermúdez, vinculadas a PROERI. El comunicado también prevé horarios reducidos y suspensión general durante parte del receso.",
+      "impact_pt": "A obra atua sobre resiliência da infraestrutura, mas produz impacto temporário de serviço e exige comunicação e alternativas claras aos passageiros.",
+      "impact_es": "La obra actúa sobre la resiliencia de la infraestructura, pero produce un impacto temporal de servicio y exige comunicación y alternativas claras para los pasajeros.",
+      "members_cited": []
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "monitor",
+      "source": "Quito Informa",
+      "source_publication_date": "2026-12-10",
+      "source_class": "Fonte institucional",
+      "source_url": "https://quitoinforma.quito.gob.ec/2026/12/10/35-millones-de-viajes-en-2026-confirman-al-trolebus-como-eje-clave-de-la-movilidad-diaria-en-quito/",
+      "theme_pt": "Trolebús / demanda e integração de arrecadação",
+      "theme_es": "Trolebús / demanda e integración de recaudo",
+      "title_pt": "Trolebús de Quito registra cerca de 35 milhões de viagens em 2026",
+      "title_es": "El Trolebús de Quito registra cerca de 35 millones de viajes en 2026",
+      "summary_pt": "A nota municipal informa média de 120 mil viagens em dias úteis, 49 paradas requalificadas e integração do SIR entre Trole, Ecovía e Metro desde abril. Também registra 60 trolebuses elétricos já em operação desde março de 2025.",
+      "summary_es": "La nota municipal informa un promedio de 120 mil viajes en días hábiles, 49 paradas rehabilitadas e integración del SIR entre Trole, Ecovía y Metro desde abril. También registra 60 trolebuses eléctricos ya en operación desde marzo de 2025.",
+      "impact_pt": "O balanço combina demanda, integração de pagamento e qualidade da infraestrutura; não se trata de anúncio de nova compra de veículos ou lançamento recente do sistema.",
+      "impact_es": "El balance combina demanda, integración de pago y calidad de infraestructura; no se trata de un anuncio de nueva compra de vehículos ni de un lanzamiento reciente del sistema.",
+      "members_cited": []
+    },
+    {
+      "id": "GTM-01",
+      "country": "Guatemala",
+      "signal": "watch",
+      "source": "Soy502",
+      "source_publication_date": "2026-12-10",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.soy502.com/articulo/metroriel-primeras-licitaciones-preven-finales-2027-102052",
+      "theme_pt": "Ferrovia / preparação de infraestrutura",
+      "theme_es": "Ferrocarril / preparación de infraestructura",
+      "title_pt": "MetroRiel prevê primeiras licitações de obras para o fim de 2027",
+      "title_es": "MetroRiel prevé las primeras licitaciones de obras para fines de 2027",
+      "summary_pt": "A reportagem apresenta a previsão de que as primeiras licitações de obras do MetroRiel ocorram ao fim de 2027. É um cronograma projetado, não uma licitação aberta, financiamento fechado ou obra iniciada.",
+      "summary_es": "El reportaje presenta la previsión de que las primeras licitaciones de obras de MetroRiel ocurran a fines de 2027. Es un cronograma proyectado, no una licitación abierta, financiamiento cerrado ni obra iniciada.",
+      "impact_pt": "O marco ajuda a dimensionar a maturidade do projeto e mantém como próximos sinais decisivos a modelagem, os recursos e a abertura efetiva dos processos.",
+      "impact_es": "El hito ayuda a dimensionar la madurez del proyecto y mantiene como próximas señales decisivas la estructuración, los recursos y la apertura efectiva de los procesos.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "watch",
+      "source": "Chilango",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.chilango.com/noticias/transporte/metro-pantitlan-anuncian-obras-de-remodelacion-esto-es-lo-que-haran/",
+      "theme_pt": "Metrô / acessibilidade e segurança",
+      "theme_es": "Metro / accesibilidad y seguridad",
+      "title_pt": "Metro anuncia modernização do acesso Pantitlán–AICM na Cidade do México",
+      "title_es": "Metro anuncia la modernización del acceso Pantitlán–AICM en Ciudad de México",
+      "summary_pt": "Com base em declaração do diretor-geral do STC em 15 de dezembro, a reportagem descreve intervenções de segurança, câmeras, iluminação e recuperação do entorno entre Pantitlán e o Terminal 2, com início indicado para as próximas semanas.",
+      "summary_es": "Con base en una declaración del director general del STC el 15 de diciembre, el reportaje describe intervenciones de seguridad, cámaras, iluminación y recuperación del entorno entre Pantitlán y la Terminal 2, con inicio indicado para las próximas semanas.",
+      "impact_pt": "A conexão é relevante para segurança e acessibilidade entre metrô e aeroporto, mas não há orçamento, contratação concluída ou data de entrega informados.",
+      "impact_es": "La conexión es relevante para seguridad y accesibilidad entre metro y aeropuerto, pero no se informan presupuesto, contratación concluida ni fecha de entrega.",
+      "members_cited": [
+        "Metro CDMX"
+      ]
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "monitor",
+      "source": "Agencia Andina",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://andina.pe/agencia/noticia-minam-proyecto-emob-peru-reducira-las-emisiones-contaminantes-lima-y-arequipa-1103763.aspx",
+      "theme_pt": "Eletromobilidade / programa público",
+      "theme_es": "Electromovilidad / programa público",
+      "title_pt": "Minam apresenta Emob Perú para mobilidade de baixas emissões em Lima e Arequipa",
+      "title_es": "Minam presenta Emob Perú para movilidad de bajas emisiones en Lima y Arequipa",
+      "summary_pt": "A Agência Andina informa a apresentação do Emob Perú pelo Minam, voltado à redução de emissões em Lima e Arequipa com ônibus e mototáxis elétricas. O estágio é de projeto/programa, sem base para tratar os veículos como frota regular já em operação.",
+      "summary_es": "Agencia Andina informa la presentación de Emob Perú por parte de Minam, orientado a reducir emisiones en Lima y Arequipa con buses y mototaxis eléctricos. Su etapa es de proyecto/programa, sin base para tratar los vehículos como flota regular ya en operación.",
+      "impact_pt": "O programa abre frente de monitoramento para mobilidade de baixas emissões; cronograma, escala e resultados operacionais ainda determinarão seu alcance.",
+      "impact_es": "El programa abre una línea de monitoreo para movilidad de bajas emisiones; cronograma, escala y resultados operacionales todavía determinarán su alcance.",
+      "members_cited": []
+    },
+    {
+      "id": "URU-01",
+      "country": "Uruguay",
+      "signal": "watch",
+      "source": "Presidencia Uruguay / Agencia del Sistema de Transporte Metropolitano",
+      "source_publication_date": "2026-12-10",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.gub.uy/presidencia/comunicacion/noticias/reforma-transporte-metropolitano-buses-biarticulados-frecuencias-agencia",
+      "theme_pt": "Reforma metropolitana / BRT e eletrificação",
+      "theme_es": "Reforma metropolitana / BRT y electrificación",
+      "title_pt": "Reforma metropolitana do Uruguai detalha dois corredores BRT elétricos",
+      "title_es": "La reforma metropolitana de Uruguay detalla dos corredores BRT eléctricos",
+      "summary_pt": "O desenho conceitual prevê dois eixos tronco-alimentados, 100 ônibus elétricos biarticulados, reordenação de cerca de 200 ônibus e pagamento por serviço e indicadores. A revisão do desenho está prevista até o fim de janeiro de 2027, antes de marco regulatório e licitações.",
+      "summary_es": "El diseño conceptual prevé dos ejes tronco-alimentados, 100 buses eléctricos biarticulados, reordenamiento de cerca de 200 buses y pago por servicio e indicadores. La revisión del diseño está prevista hasta fines de enero de 2027, antes del marco regulatorio y las licitaciones.",
+      "impact_pt": "A proposta combina rede de alta capacidade, eletrificação e mudança de modelo operacional, mas contratação e implementação permanecem em etapas futuras.",
+      "impact_es": "La propuesta combina red de alta capacidad, electrificación y cambio de modelo operacional, pero la contratación y la implementación permanecen en etapas futuras.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Colombia",
+    "Panama",
+    "Paraguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 0,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 1,
+    "Colombia": 2,
+    "Costa Rica": 1,
+    "Equador": 1,
+    "Guatemala": 1,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 1
+  },
+  "intake_records": [
+    "2026-12-17-0830-fontes-proprias.md",
+    "2026-12-17-0930-imprensa-instituicoes.md",
+    "2026-12-17-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-10",
+    "2026-12-17"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
