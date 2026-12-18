@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-18",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "op",
+      "source": "Argentina.gob.ar / SUBE",
+      "source_publication_date": "2026-12-17",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.argentina.gob.ar/noticias/mas-opciones-de-pago-en-las-siete-lineas-de-trenes-del-amba",
+      "theme_pt": "Bilhetagem / meios de pagamento",
+      "theme_es": "Recaudo / medios de pago",
+      "title_pt": "SUBE amplia opções de pagamento nas sete linhas ferroviárias do AMBA",
+      "title_es": "SUBE amplía las opciones de pago en las siete líneas ferroviarias del AMBA",
+      "summary_pt": "A nota oficial anuncia a ampliação dos meios de pagamento da SUBE para as sete linhas de trens da Área Metropolitana de Buenos Aires. O card trata o avanço como acesso ao sistema ferroviário, sem estender a medida a toda a rede de transporte.",
+      "summary_es": "La nota oficial anuncia la ampliación de los medios de pago de SUBE a las siete líneas de trenes del Área Metropolitana de Buenos Aires. La tarjeta trata el avance como acceso al sistema ferroviario, sin extender la medida a toda la red de transporte.",
+      "impact_pt": "A mudança reduz fricção na entrada ao serviço ferroviário e merece acompanhamento por cobertura efetiva nas linhas e experiência do usuário.",
+      "impact_es": "El cambio reduce fricción en el acceso al servicio ferroviario y merece seguimiento por cobertura efectiva en las líneas y experiencia de usuario.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "monitor",
+      "source": "G5 Noticias",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://g5noticias.cl/2026/12/16/efe-valparaiso-rompe-record-y-supera-los-24-millones-de-pasajeros-en-2026/",
+      "theme_pt": "Ferrovia regional / demanda",
+      "theme_es": "Ferrocarril regional / demanda",
+      "title_pt": "EFE Valparaíso supera 24 milhões de passageiros em 2026",
+      "title_es": "EFE Valparaíso supera los 24 millones de pasajeros en 2026",
+      "summary_pt": "A reportagem informa que o Trem Limache–Puerto ultrapassou 24 milhões de passageiros em 2026, acima dos 23.278.320 registrados em 2025. O dado é apresentado como balanço anual de demanda do serviço regional.",
+      "summary_es": "El reportaje informa que el Tren Limache–Puerto superó los 24 millones de pasajeros en 2026, por encima de los 23.278.320 registrados en 2025. El dato se presenta como balance anual de demanda del servicio regional.",
+      "impact_pt": "O indicador ajuda a medir a pressão sobre capacidade, frequência e integração do sistema; não equivale, por si só, a anúncio de expansão.",
+      "impact_es": "El indicador ayuda a medir presión sobre capacidad, frecuencia e integración del sistema; no equivale, por sí solo, a un anuncio de expansión.",
+      "members_cited": [
+        "EFE"
+      ]
+    },
+    {
+      "id": "CHL-02",
+      "country": "Chile",
+      "signal": "op",
+      "source": "Puranoticia",
+      "source_publication_date": "2026-12-17",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://puranoticia.pnt.cl/region-valparaiso/metro-de-valparaiso-completa-incorporacion-de-sus-cinco-nuevos-trenes-y",
+      "theme_pt": "Material rodante / capacidade operacional",
+      "theme_es": "Material rodante / capacidad operativa",
+      "title_pt": "Metro de Valparaíso completa incorporação de cinco novos trens",
+      "title_es": "Metro de Valparaíso completa la incorporación de cinco nuevos trenes",
+      "summary_pt": "A quinta unidade concluí a incorporação de cinco novos trens ao Metro de Valparaíso. Segundo a reportagem, a frota passa de 35 para 40 unidades, com investimento superior a US$ 32 milhões e aumento projetado de mais de 20% da capacidade no pico.",
+      "summary_es": "La quinta unidad completa la incorporación de cinco nuevos trenes al Metro de Valparaíso. Según el reportaje, la flota pasa de 35 a 40 unidades, con inversión superior a US$ 32 millones y un aumento proyectado de más del 20% de la capacidad en punta.",
+      "impact_pt": "O reforço de frota cria condição material para responder à demanda; o ganho efetivo dependerá da programação operacional e da entrada das unidades no serviço.",
+      "impact_es": "El refuerzo de flota crea una condición material para responder a la demanda; la ganancia efectiva dependerá de la programación operativa y la entrada de las unidades en servicio.",
+      "members_cited": [
+        "EFE"
+      ]
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Metro de Medellín",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.metrodemedellin.gov.co/al-dia/noticias/metro-de-medell%C3%ADn-lanza-app-tu-c%C3%ADvica-y-el-portal-transaccional-c%C3%ADvica",
+      "theme_pt": "Bilhetagem / experiência digital",
+      "theme_es": "Recaudo / experiencia digital",
+      "title_pt": "Metro de Medellín lança App Tu Cívica e portal transacional Cívica",
+      "title_es": "Metro de Medellín lanza la App Tu Cívica y el portal transaccional Cívica",
+      "summary_pt": "O Metro de Medellín anunciou a App Tu Cívica e o portal transacional Cívica como novos canais digitais vinculados ao ecossistema Cívica. A nota oficial enquadra a iniciativa em serviços digitais ao usuário.",
+      "summary_es": "Metro de Medellín anunció la App Tu Cívica y el portal transaccional Cívica como nuevos canales digitales vinculados al ecosistema Cívica. La nota oficial enmarca la iniciativa en servicios digitales al usuario.",
+      "impact_pt": "A iniciativa amplia o acompanhamento sobre autosserviço e jornada digital de passageiros. As funcionalidades e a adesão precisam ser avaliadas pela operação real, sem inferir integração tarifária além do que a fonte declara.",
+      "impact_es": "La iniciativa amplía el seguimiento sobre autoservicio y viaje digital de pasajeros. Las funcionalidades y la adopción deben evaluarse en la operación real, sin inferir integración tarifaria más allá de lo declarado por la fuente.",
+      "members_cited": [
+        "Metro de Medellín"
+      ]
+    },
+    {
+      "id": "CRI-01",
+      "country": "Costa Rica",
+      "signal": "watch",
+      "source": "Teletica",
+      "source_publication_date": "2026-12-17",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.teletica.com/nacional/google-maps-dira-como-llegar-en-bus-o-tren-a-cualquier-lugar-de-costa-rica_398381",
+      "theme_pt": "Dados ao passageiro / integração modal",
+      "theme_es": "Información al pasajero / integración modal",
+      "title_pt": "Costa Rica anuncia dados de ônibus e trem no Google Maps para janeiro de 2027",
+      "title_es": "Costa Rica anuncia datos de buses y trenes en Google Maps para enero de 2027",
+      "summary_pt": "Segundo a reportagem, o MOPT prevê disponibilizar no Google Maps o planejamento de viagens que combina ônibus e trem, com paradas, rotas e horários, a partir de janeiro de 2027.",
+      "summary_es": "Según el reportaje, el MOPT prevé habilitar en Google Maps la planificación de viajes que combina buses y trenes, con paradas, rutas y horarios, a partir de enero de 2027.",
+      "impact_pt": "O passo pode qualificar a informação ao passageiro e a leitura da rede integrada. Não é integração tarifária nem lançamento já disponível; a entrega ainda é anunciada para 2027.",
+      "impact_es": "El paso puede mejorar la información al pasajero y la lectura de la red integrada. No es integración tarifaria ni un lanzamiento ya disponible; la entrega sigue anunciada para 2027.",
+      "members_cited": []
+    },
+    {
+      "id": "URU-01",
+      "country": "Uruguay",
+      "signal": "risk",
+      "source": "Diario La R / comunicado CUTCSA",
+      "source_publication_date": "2026-12-13",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://grupormultimedio.com/cutcsa-comunicado-de-prensa-id213792/",
+      "theme_pt": "Ônibus urbanos / risco operacional",
+      "theme_es": "Buses urbanos / riesgo operativo",
+      "title_pt": "Incêndio atinge dez ônibus da CUTCSA; empresa informa continuidade do serviço",
+      "title_es": "Incendio afecta a diez buses de CUTCSA; la empresa informa continuidad del servicio",
+      "summary_pt": "O comunicado reproduzido pela imprensa relata incêndio na planta de Veracierto que atingiu dez unidades. A CUTCSA afirmou que o episódio não afetou a normalidade do serviço.",
+      "summary_es": "El comunicado reproducido por la prensa reporta un incendio en la planta de Veracierto que afectó a diez unidades. CUTCSA afirmó que el episodio no afectó la normalidad del servicio.",
+      "impact_pt": "É um alerta sobre resiliência operacional e gestão de ativos. A fonte não permite atribuir causa, perdas definitivas ou impacto futuro na frota disponível.",
+      "impact_es": "Es una alerta sobre resiliencia operativa y gestión de activos. La fuente no permite atribuir causa, pérdidas definitivas ni impacto futuro sobre la flota disponible.",
+      "members_cited": [
+        "CUTCSA"
+      ]
+    },
+    {
+      "id": "URU-02",
+      "country": "Uruguay",
+      "signal": "op",
+      "source": "Notimérica",
+      "source_publication_date": "2026-12-18",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.notimerica.com/economia/noticia-uruguay-consorcio-liderado-sacyr-refinancia-ferrocarril-central-uruguay-1079-millones-euros-20261218091029.html",
+      "theme_pt": "Ferrovia de carga / refinanciamento",
+      "theme_es": "Ferrocarril de carga / refinanciamiento",
+      "title_pt": "Consórcio liderado pela Sacyr refinancia o Ferrocarril Central do Uruguai",
+      "title_es": "Consorcio liderado por Sacyr refinancia el Ferrocarril Central de Uruguay",
+      "summary_pt": "A matéria informa refinanciamento de EUR 1,079 bilhão para o Ferrocarril Central, conexão entre o Porto de Montevidéu e Paso de los Toros. O texto também registra acompanhamento de padrões ambientais, sociais e de governança pelo BID Invest.",
+      "summary_es": "La nota informa un refinanciamiento de EUR 1.079 millones para el Ferrocarril Central, conexión entre el Puerto de Montevideo y Paso de los Toros. El texto también registra seguimiento de estándares ambientales, sociales y de gobernanza por BID Invest.",
+      "impact_pt": "O refinanciamento reforça a sustentabilidade financeira da infraestrutura ferroviária de carga. Não deve ser tratado como expansão de transporte urbano de passageiros.",
+      "impact_es": "El refinanciamiento refuerza la sostenibilidad financiera de la infraestructura ferroviaria de carga. No debe tratarse como expansión de transporte urbano de pasajeros.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Brasil",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 2,
+    "Brasil": 2,
+    "Chile": 0,
+    "Colombia": 1,
+    "Costa Rica": 1,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 2,
+    "Uruguay": 0
+  },
+  "intake_records": [
+    "2026-12-18-0830-fontes-proprias.md",
+    "2026-12-18-0930-imprensa-instituicoes.md",
+    "2026-12-18-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-11",
+    "2026-12-18"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
