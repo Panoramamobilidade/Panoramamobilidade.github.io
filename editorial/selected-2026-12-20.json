@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-20",
+  "cards": [
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "watch",
+      "source": "Red Uno",
+      "source_publication_date": "2026-12-18",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.reduno.com.bo/noticias/buses-municipales-de-el-alto-volveran-a-operar-en-enero-tras-mas-de-seis-meses-de-paralizacion-20261218091033",
+      "theme_pt": "Retomada operacional / frota municipal",
+      "theme_es": "Reanudación operativa / flota municipal",
+      "title_pt": "El Alto prevê retomada parcial do serviço municipal de ônibus em janeiro",
+      "title_es": "El Alto prevé la reanudación parcial del servicio municipal de buses en enero",
+      "summary_pt": "A Prefeitura de El Alto indicou a retomada de 20 dos 60 ônibus municipais na segunda quinzena de janeiro de 2027, após mais de seis meses de paralisação. Os demais 40 veículos seguem condicionados por questões judiciais e de manutenção; tarifas e rotas ainda estavam em avaliação.",
+      "summary_es": "La Alcaldía de El Alto indicó la reanudación de 20 de los 60 buses municipales en la segunda quincena de enero de 2027, tras más de seis meses de paralización. Los otros 40 vehículos siguen condicionados por asuntos judiciales y de mantenimiento; las tarifas y rutas aún estaban en evaluación.",
+      "impact_pt": "O anúncio aponta recuperação parcial de capacidade, não normalização integral da rede. A efetivação depende das condições pendentes e da definição operacional de rotas e tarifa.",
+      "impact_es": "El anuncio apunta a una recuperación parcial de capacidad, no a la normalización total de la red. La materialización depende de las condiciones pendientes y de la definición operativa de rutas y tarifa.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "monitor",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-19",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/19/tic-trens-inicia-formacao-de-mais-de-30-operadores-de-trem-para-a-linha-7-rubi/",
+      "theme_pt": "Capacidade operacional / ferrovia",
+      "theme_es": "Capacidad operativa / ferrocarril",
+      "title_pt": "TIC Trens inicia formação de operadores para a Linha 7–Rubi",
+      "title_es": "TIC Trens inicia la formación de operadores para la Línea 7–Rubi",
+      "summary_pt": "A TIC Trens iniciou uma primeira turma com mais de 30 egressos do Exército para formação de operadores da Linha 7–Rubi. A capacitação anunciada soma cerca de 770 horas; contratação e prática operacional dependem da conclusão da etapa teórica e da aprovação.",
+      "summary_es": "TIC Trens inició una primera cohorte con más de 30 egresados del Ejército para formar operadores de la Línea 7–Rubi. La capacitación anunciada suma cerca de 770 horas; la contratación y la práctica operativa dependen de completar la etapa teórica y aprobarla.",
+      "impact_pt": "É um sinal de preparação de capacidade para a operação ferroviária. Não representa aumento imediato de oferta nem incorporação já concluída de novos operadores.",
+      "impact_es": "Es una señal de preparación de capacidad para la operación ferroviaria. No representa un aumento inmediato de oferta ni la incorporación ya concluida de nuevos operadores.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-19",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://viatrolebus.com.br/2026/12/nova-linha-21-vinho-metro-assina-contrato-para-sondagens/",
+      "theme_pt": "Estudos de engenharia / expansão metroviária",
+      "theme_es": "Estudios de ingeniería / expansión metroviaria",
+      "title_pt": "Metrô de São Paulo contrata sondagens para o anteprojeto da Linha 21–Vinho",
+      "title_es": "Metro de São Paulo contrata sondeos para el anteproyecto de la Línea 21–Vino",
+      "summary_pt": "O Metrô de São Paulo assinou em 18 de dezembro o contrato nº 1002331801, de R$ 3,844 milhões, para investigações geotécnicas e sondagens do anteprojeto da Linha 21–Vinho. A vigência é de 12 meses e os serviços têm prazo de oito meses após a primeira ordem de serviço.",
+      "summary_es": "Metro de São Paulo firmó el 18 de diciembre el contrato n.º 1002331801, por R$ 3,844 millones, para investigaciones geotécnicas y sondeos del anteproyecto de la Línea 21–Vino. La vigencia es de 12 meses y los servicios tienen ocho meses tras la primera orden de servicio.",
+      "impact_pt": "O contrato avança a preparação técnica do anteprojeto. Não significa início de obra, definição de traçado, licitação de implantação ou data de operação.",
+      "impact_es": "El contrato avanza la preparación técnica del anteproyecto. No significa inicio de obra, definición de trazado, licitación de implantación ni fecha de operación.",
+      "members_cited": [
+        "Metrô de São Paulo"
+      ]
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "SoyChile Puerto Montt",
+      "source_publication_date": "2026-12-19",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.soychile.cl/Puerto-Montt/Sociedad/2026/12/19/976790/puerto-montt-moderniza-sistema-transportes.html",
+      "theme_pt": "Eletrificação / capacidade ferroviária regional",
+      "theme_es": "Electrificación / capacidad ferroviaria regional",
+      "title_pt": "Puerto Montt recebe 20 ônibus elétricos e prepara serviço ferroviário para Llanquihue",
+      "title_es": "Puerto Montt recibe 20 buses eléctricos y prepara servicio ferroviario hacia Llanquihue",
+      "summary_pt": "A cidade recebeu 20 ônibus elétricos: 12 serão incorporados à Linha 1 Transmontt e oito à Linha 4 Chinquihue, elevando a frota elétrica urbana local de oito para 28 veículos. A reportagem também registra dois trens para a rota La Paloma–Llanquihue, com início regular previsto para 21 de dezembro.",
+      "summary_es": "La ciudad recibió 20 buses eléctricos: 12 serán incorporados a la Línea 1 Transmontt y ocho a la Línea 4 Chinquihue, elevando la flota eléctrica urbana local de ocho a 28 vehículos. El reportaje también registra dos trenes para la ruta La Paloma–Llanquihue, con inicio regular previsto para el 21 de diciembre.",
+      "impact_pt": "A medida combina renovação elétrica no transporte urbano e reforço de capacidade ferroviária regional. A entrada regular dos trens era prevista pela fonte e deve ser acompanhada como marco futuro.",
+      "impact_es": "La medida combina renovación eléctrica del transporte urbano y refuerzo de capacidad ferroviaria regional. El inicio regular de los trenes era previsto por la fuente y debe seguirse como un hito futuro.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "monitor",
+      "source": "Red+ Noticias",
+      "source_publication_date": "2026-12-15",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://redmas.com.co/colombia/el-metro-de-bogota-lo-espera-abren-programa-para-preparar-a-los-futuros-operadores-del-sistema-masivo-de-transporte-20261215-0035.html",
+      "theme_pt": "Capital humano / preparação metroferroviária",
+      "theme_es": "Capital humano / preparación metroferroviaria",
+      "title_pt": "Programa forma profissionais em controle de tráfego e energia para a futura Linha 1 de Bogotá",
+      "title_es": "Programa forma profesionales en control de tráfico y energía para la futura Línea 1 de Bogotá",
+      "summary_pt": "A Escola Colombiana de Engenharia, CHEC e Xi'an Rail Transportation Group estruturaram formação presencial de 282 horas em controle de tráfego e energia para operação ferroviária. A reportagem vincula o programa à preparação de profissionais para a Primeira Linha do Metrô de Bogotá.",
+      "summary_es": "La Escuela Colombiana de Ingeniería, CHEC y Xi'an Rail Transportation Group estructuraron una formación presencial de 282 horas en control de tráfico y energía para operación ferroviaria. El reportaje vincula el programa con la preparación de profesionales para la Primera Línea del Metro de Bogotá.",
+      "impact_pt": "O curso antecipa uma frente de qualificação de capital humano, mas não equivale a contratação de operadores, início de operação ou confirmação de entrega do metrô.",
+      "impact_es": "El curso anticipa un frente de calificación de capital humano, pero no equivale a contratación de operadores, inicio de operación ni confirmación de entrega del metro.",
+      "members_cited": []
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "watch",
+      "source": "El Telégrafo",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.eltelegrafo.com.ec/noticias/locales/232/pasaje-de-bus-en-quito-subira-a-40-centavos-desde-enero-entre-reclamos-por-compensaciones",
+      "theme_pt": "Tarifa / modernização tecnológica",
+      "theme_es": "Tarifa / modernización tecnológica",
+      "title_pt": "Quito implementa nova tarifa de ônibus com contrapartidas tecnológicas em cronograma separado",
+      "title_es": "Quito implementa nueva tarifa de bus con contrapartidas tecnológicas en un cronograma separado",
+      "summary_pt": "A Ordenanza 127-2026 eleva a tarifa convencional de ônibus de Quito para US$ 0,40 em 1º de janeiro de 2027. A fonte relata compensação municipal temporária, 24 operadoras fora do primeiro desembolso e cronogramas próprios para SIR, SAE e SIU; o pagamento eletrônico pode avançar apenas no primeiro semestre de 2027.",
+      "summary_es": "La Ordenanza 127-2026 eleva la tarifa convencional de buses de Quito a US$ 0,40 el 1 de enero de 2027. La fuente informa una compensación municipal temporal, 24 operadoras fuera del primer desembolso y cronogramas propios para SIR, SAE y SIU; el pago electrónico podría avanzar solo en el primer semestre de 2027.",
+      "impact_pt": "É um marco de implementação tarifária, não uma nova aprovação. O descompasso entre tarifa, compensações e modernização tecnológica exigirá acompanhamento de execução e de impacto para operadores e passageiros.",
+      "impact_es": "Es un hito de implementación tarifaria, no una nueva aprobación. La diferencia de ritmos entre tarifa, compensaciones y modernización tecnológica requerirá seguimiento de ejecución e impacto para operadores y pasajeros.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "op",
+      "source": "Infobae Perú",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.infobae.com/peru/2026/12/16/chorrillos-y-miraflores-estaran-conectados-por-siete-nuevos-buses-a-gnv-con-pago-digital-del-pasaje/",
+      "theme_pt": "Renovação de frota / pagamento digital",
+      "theme_es": "Renovación de flota / pago digital",
+      "title_pt": "Eixo Chorrillos–Miraflores recebe sete ônibus a GNV com cobrança digital",
+      "title_es": "El eje Chorrillos–Miraflores recibe siete buses a GNV con cobro digital",
+      "summary_pt": "Sete unidades da empresa Norteamérica, movidas a GNV, foram incorporadas ao eixo Chorrillos–Miraflores em Lima. A reportagem registra cobrança digital e participação da ATU, mas informa que os meios de pagamento habilitados ao passageiro ainda não foram detalhados.",
+      "summary_es": "Siete unidades de la empresa Norteamérica, a GNV, fueron incorporadas al eje Chorrillos–Miraflores en Lima. El reportaje registra cobro digital y participación de la ATU, pero informa que aún no se detallaron los medios de pago habilitados para el pasajero.",
+      "impact_pt": "A renovação localizada combina combustível alternativo e digitalização da cobrança. Não deve ser apresentada como implantação ampla de bilhetagem digital em Lima e Callao.",
+      "impact_es": "La renovación localizada combina combustible alternativo y digitalización del cobro. No debe presentarse como una implantación amplia de recaudo digital en Lima y Callao.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Costa Rica",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 1,
+    "Brasil": 0,
+    "Chile": 1,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 1,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-20-0830-fontes-proprias.md",
+    "2026-12-20-0930-imprensa-instituicoes.md",
+    "2026-12-20-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-13",
+    "2026-12-20"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
