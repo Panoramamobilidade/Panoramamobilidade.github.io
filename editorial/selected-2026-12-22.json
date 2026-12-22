@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-22",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "watch",
+      "source": "El Argentino",
+      "source_publication_date": "2026-12-19",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://elargentino.com.ar/actualidad/buenos-aires/19/12/2026/linea-f-la-ciudad-quiere-firmar-en-diciembre-y-falta-el-aval-legal/",
+      "theme_pt": "Contratação / expansão metroviária",
+      "theme_es": "Contratación / expansión metroviaria",
+      "title_pt": "Linha F avança na pré-adjudicação, ainda condicionada a revisão jurídica e pendências fundiárias",
+      "title_es": "La Línea F avanza en la preadjudicación, aún condicionada a revisión jurídica y pendientes prediales",
+      "summary_pt": "A reportagem informa que a pré-adjudicação da Linha F, registrada em 11 de dezembro e publicada no Boletín Oficial em 14 de dezembro, não recebeu impugnações. A assinatura ainda depende de parecer da Procuración e de definições sobre parte dos terrenos.",
+      "summary_es": "El reportaje informa que la preadjudicación de la Línea F, registrada el 11 de diciembre y publicada en el Boletín Oficial el 14 de diciembre, no recibió impugnaciones. La firma aún depende de dictamen de la Procuración y de definiciones sobre parte de los terrenos.",
+      "impact_pt": "O marco destrava a etapa contratual, mas não equivale a contrato assinado, obra iniciada ou cronograma assegurado.",
+      "impact_es": "El hito destraba la etapa contractual, pero no equivale a contrato firmado, inicio de obra ni cronograma garantizado.",
+      "members_cited": [
+        "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+      ]
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/22/tarifa-de-onibus-sp-chegaria-a-r-785-autorizados-r-724-bilhoes-em-subsidios-aos-onibus-para-2027-e-regras-para-reequilibrar-contratos-de-viacoes-veja-simulacoes/",
+      "theme_pt": "Orçamento / subsídio e contratos",
+      "theme_es": "Presupuesto / subsidio y contratos",
+      "title_pt": "São Paulo autoriza R$ 7,244 bilhões para compensações tarifárias dos ônibus em 2027",
+      "title_es": "São Paulo autoriza R$ 7.244 millones para compensaciones tarifarias de los autobuses en 2027",
+      "summary_pt": "Atos do município autorizam empenhos de R$ 7.244.158.849 para compensações tarifárias da SPTrans em 2027. O Decreto nº 65.864 também disciplina pedidos de reequilíbrio econômico-financeiro ligados à Reforma Tributária do Consumo.",
+      "summary_es": "Actos del municipio autorizan compromisos por R$ 7.244.158.849 para compensaciones tarifarias de SPTrans en 2027. El Decreto n.º 65.864 también regula solicitudes de reequilibrio económico-financiero vinculadas a la Reforma Tributaria del Consumo.",
+      "impact_pt": "O ato combina previsibilidade orçamentária e regra contratual; não determina reajuste automático da tarifa ao passageiro.",
+      "impact_es": "El acto combina previsibilidad presupuestaria y regla contractual; no determina un aumento automático de la tarifa al pasajero.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/22/governo-de-sp-autoriza-desapropriacoes-de-27-mil-m%C2%B2-para-linha-22-marrom-do-metro-e-trem-intercidades-entre-sao-paulo-e-campinas/",
+      "theme_pt": "Infraestrutura metroferroviária / etapa fundiária",
+      "theme_es": "Infraestructura metroferroviaria / etapa predial",
+      "title_pt": "São Paulo declara utilidade pública de 27.005,11 m² para Linha 22-Marrom e TIC",
+      "title_es": "São Paulo declara utilidad pública sobre 27.005,11 m² para la Línea 22-Marrón y el TIC",
+      "summary_pt": "O Governo de São Paulo declarou utilidade pública para 13.205 m² em Cotia, destinados à Linha 22-Marrom, e cerca de 13.800 m² em Jundiaí, Louveira e Vinhedo, para o Trecho 3 do TIC Eixo Norte.",
+      "summary_es": "El Gobierno de São Paulo declaró utilidad pública sobre 13.205 m² en Cotia, destinados a la Línea 22-Marrón, y cerca de 13.800 m² en Jundiaí, Louveira y Vinhedo, para el Tramo 3 del TIC Eje Norte.",
+      "impact_pt": "A providência fundiária é um avanço preparatório para os projetos, sem significar início de obras, contratação concluída ou operação confirmada.",
+      "impact_es": "La medida predial es un avance preparatorio para los proyectos, sin significar inicio de obras, contratación concluida ni operación confirmada.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-03",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/22/artesp-multa-next-mobilidade-em-r-8396-mil-por-manter-garantia-financeira-da-concessao-dos-transportes-do-abc-paulista-abaixo-do-valor-exigido/",
+      "theme_pt": "Concessão / regulação",
+      "theme_es": "Concesión / regulación",
+      "title_pt": "Artesp multa Next Mobilidade por garantia financeira abaixo da referência contratual",
+      "title_es": "Artesp multa a Next Mobilidade por garantía financiera inferior a la referencia contractual",
+      "summary_pt": "A Artesp aplicou multa de R$ 839.646 à ABC Sistema de Transporte SPE S.A. (Next Mobilidade) por garantia apresentada entre setembro de 2024 e setembro de 2025 abaixo da referência contratual. A fonte registra prazo de recurso de 15 dias.",
+      "summary_es": "Artesp aplicó una multa de R$ 839.646 a ABC Sistema de Transporte SPE S.A. (Next Mobilidade) por una garantía presentada entre septiembre de 2024 y septiembre de 2025 por debajo de la referencia contractual. La fuente registra un plazo de apelación de 15 días.",
+      "impact_pt": "É um alerta regulatório-financeiro específico; não deve ser confundido com caducidade, rescisão ou decisão definitiva sobre a concessão.",
+      "impact_es": "Es una alerta regulatoria-financiera específica; no debe confundirse con caducidad, rescisión ni decisión definitiva sobre la concesión.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-04",
+      "country": "Brasil",
+      "signal": "risk",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/22/video-linha-7-rubi-continua-com-problemas-nesta-terca-feira-22-apos-deslizamento-de-terra-vias-serao-novamente-interditadas-depois-do-horario-de-pico/",
+      "theme_pt": "Operação ferroviária / contingência",
+      "theme_es": "Operación ferroviaria / contingencia",
+      "title_pt": "Linha 7-Rubi mantém operação degradada após deslizamento e prevê nova interdição fora do pico",
+      "title_es": "La Línea 7-Rubí mantiene operación degradada tras deslizamiento y prevé nuevo corte fuera de hora punta",
+      "summary_pt": "Após o deslizamento entre Botujuru e Campo Limpo Paulista, os trens operavam em via única entre Francisco Morato e Botujuru, com intervalos de 16 minutos até Jundiaí e apoio de ônibus PAESE. O comunicado citado não previa normalização integral.",
+      "summary_es": "Tras el deslizamiento entre Botujuru y Campo Limpo Paulista, los trenes operaban en vía única entre Francisco Morato y Botujuru, con intervalos de 16 minutos hasta Jundiaí y apoyo de autobuses PAESE. El comunicado citado no preveía una normalización total.",
+      "impact_pt": "O caso exige acompanhamento de continuidade e comunicação ao passageiro, sem extrapolar a ocorrência para toda a malha da TIC Trens.",
+      "impact_es": "El caso exige seguimiento de continuidad y comunicación al pasajero, sin extrapolar el incidente a toda la red de TIC Trens.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-05",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-21",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/21/bndes-ja-financiou-aquisicao-de-1-185-onibus-eletricos-em-sao-paulo-mas-envelhecimento-da-frota-alta-dos-custos-dos-transportes-e-necessidade-de-novos-creditos-desafiam-ritmo-de-renovacao/",
+      "theme_pt": "Financiamento / eletrificação",
+      "theme_es": "Financiamiento / electrificación",
+      "title_pt": "BNDES informa R$ 2,5 bilhões contratados para 1.185 ônibus elétricos em São Paulo",
+      "title_es": "BNDES informa R$ 2.500 millones contratados para 1.185 autobuses eléctricos en São Paulo",
+      "summary_pt": "A reportagem informa operação de crédito de R$ 2,5 bilhões, com R$ 2,486 bilhões liberados, para apoiar 1.185 ônibus elétricos no sistema municipal de São Paulo. Os dados são atribuídos ao BNDES, à Prefeitura e à SPTrans.",
+      "summary_es": "El reportaje informa una operación de crédito de R$ 2.500 millones, con R$ 2.486 millones liberados, para apoyar 1.185 autobuses eléctricos en el sistema municipal de São Paulo. Los datos se atribuyen al BNDES, a la Municipalidad y a SPTrans.",
+      "impact_pt": "O financiamento dá escala à renovação de frota, mas não deve ser confundido com a entrega pontual de veículos já tratada em edições anteriores.",
+      "impact_es": "El financiamiento da escala a la renovación de flota, pero no debe confundirse con la entrega puntual de vehículos tratada en ediciones anteriores.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "monitor",
+      "source": "EFE Trenes de Chile",
+      "source_publication_date": "2026-12-18",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.efe.cl/efe-inicia-pruebas-en-china-de-los-nuevos-trenes-para-los-servicios-tren-a-melipilla-y-tren-santiago-batuco/",
+      "theme_pt": "Material rodante / implantação ferroviária",
+      "theme_es": "Material rodante / implantación ferroviaria",
+      "title_pt": "EFE inicia testes na China dos trens para Melipilla e Santiago–Batuco",
+      "title_es": "EFE inicia pruebas en China de los trenes para Melipilla y Santiago–Batuco",
+      "summary_pt": "A EFE iniciou testes dinâmicos de funcionamento, segurança e desempenho da nova frota. O primeiro embarque, com cinco composições, é previsto para chegar ao Chile em 2027, enquanto avançam oficinas e pátios de manutenção.",
+      "summary_es": "EFE inició pruebas dinámicas de funcionamiento, seguridad y desempeño de la nueva flota. El primer embarque, con cinco composiciones, está previsto para llegar a Chile en 2027, mientras avanzan talleres y patios de mantenimiento.",
+      "impact_pt": "O teste é uma etapa de implantação da futura oferta ferroviária; os trens ainda não foram entregues nem entraram em circulação.",
+      "impact_es": "La prueba es una etapa de implantación de la futura oferta ferroviaria; los trenes aún no han sido entregados ni entraron en circulación.",
+      "members_cited": [
+        "EFE"
+      ]
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "monitor",
+      "source": "Prensario TILA",
+      "source_publication_date": "2026-12-18",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://prensariotila.com/el-metro-de-medellin-apuesta-por-motorola-solutions-para-fortalecer-su-seguridad/",
+      "theme_pt": "Tecnologia / segurança operacional",
+      "theme_es": "Tecnología / seguridad operacional",
+      "title_pt": "Metro de Medellín atualiza comunicações críticas com conectividade e contingência automática",
+      "title_es": "Metro de Medellín actualiza comunicaciones críticas con conectividad y contingencia automática",
+      "summary_pt": "A publicação descreve atualização do sistema TETRA do Metro de Medellín com rádios conectáveis por Wi-Fi/LTE, alternância automática à rede celular e localização de equipes em campo, voltadas à resposta a incidentes e à continuidade operacional.",
+      "summary_es": "La publicación describe la actualización del sistema TETRA del Metro de Medellín con radios conectables por Wi-Fi/LTE, alternancia automática a la red celular y localización de equipos de campo, orientadas a respuesta a incidentes y continuidad operacional.",
+      "impact_pt": "É uma atualização de infraestrutura de comunicação e segurança, não um anúncio de expansão física da rede. Ganhos e métricas permanecem atribuídos à publicação e à fornecedora.",
+      "impact_es": "Es una actualización de infraestructura de comunicación y seguridad, no un anuncio de expansión física de la red. Las ganancias y métricas siguen atribuidas a la publicación y al proveedor.",
+      "members_cited": [
+        "Metro de Medellín"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "op",
+      "source": "Chilango",
+      "source_publication_date": "2026-12-18",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.chilango.com/noticias/transporte/xochimilco-estrena-2-rutas-de-autobuses-rtp-a-metro-taxquena-y-tlahuac-costo-y-horarios/",
+      "theme_pt": "Conexão alimentadora / operação",
+      "theme_es": "Conexión alimentadora / operación",
+      "title_pt": "RTP inicia duas rotas entre San Luis Tlaxialtemalco e Taxqueña/Tláhuac",
+      "title_es": "RTP inicia dos rutas entre San Luis Tlaxialtemalco y Taxqueña/Tláhuac",
+      "summary_pt": "As rotas 150 e 150A passaram a conectar San Luis Tlaxialtemalco às estações Taxqueña e Tláhuac. A rota 150 tem 59 paradas, 43,3 km e frequência prevista de 15 a 20 minutos; ambas são serviços expressos de MXN 4.",
+      "summary_es": "Las rutas 150 y 150A pasaron a conectar San Luis Tlaxialtemalco con las estaciones Taxqueña y Tláhuac. La ruta 150 tiene 59 paradas, 43,3 km y una frecuencia prevista de 15 a 20 minutos; ambas son servicios expresos de MXN 4.",
+      "impact_pt": "É início efetivo de serviço e não deve ser confundido com a proposta anterior de reorganização RTP/Cablebús em Xochimilco.",
+      "impact_es": "Es un inicio efectivo de servicio y no debe confundirse con la propuesta anterior de reorganización RTP/Cablebús en Xochimilco.",
+      "members_cited": []
+    },
+    {
+      "id": "MEX-02",
+      "country": "Mexico",
+      "signal": "watch",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://www.pasajero7.com/puebla-proyecta-operar-primer-corredor-autobuses-electricos-en-2027/",
+      "theme_pt": "Política pública / eletrificação",
+      "theme_es": "Política pública / electrificación",
+      "title_pt": "Puebla projeta primeiro corredor Ecobús elétrico para 2027",
+      "title_es": "Puebla proyecta su primer corredor de Ecobús eléctrico para 2027",
+      "summary_pt": "A reportagem descreve um corredor entre a capital de Puebla, Cholula e a conexão à CAPU, com 56 paradas, terminais inteligentes e incorporação gradual de quase 100 ônibus elétricos. O modelo anunciado é de operação estatal direta.",
+      "summary_es": "El reportaje describe un corredor entre la capital de Puebla, Cholula y la conexión con CAPU, con 56 paradas, terminales inteligentes e incorporación gradual de casi 100 autobuses eléctricos. El modelo anunciado es de operación estatal directa.",
+      "impact_pt": "É um projeto de política pública em recuperação editorial: não representa corredor em operação, frota entregue ou tarifa definida.",
+      "impact_es": "Es un proyecto de política pública en recuperación editorial: no representa un corredor en operación, flota entregada ni tarifa definida.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "risk",
+      "source": "RPP",
+      "source_publication_date": "2026-12-21",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://rpp.pe/lima/actualidad/metropolitano-reportan-humo-en-bus-y-videos-muestran-a-pasajeros-correr-para-ponerse-a-salvo-video-noticia-1723776",
+      "theme_pt": "Segurança / operação BRT",
+      "theme_es": "Seguridad / operación BRT",
+      "title_pt": "Fumaça em ônibus do Expreso 1 do Metropolitano provoca transbordo e operação temporária em via mista",
+      "title_es": "Humo en un bus del Expreso 1 del Metropolitano provoca transbordo y operación temporal por vía mixta",
+      "summary_pt": "Segundo informação atribuída à ATU, uma unidade do Expreso 1 apresentou fumaça na altura da estação Estadio Nacional. Usuários foram transbordados, os veículos circularam temporariamente pela via mista no sentido sul–norte e a via exclusiva foi posteriormente restabelecida.",
+      "summary_es": "Según información atribuida a la ATU, una unidad del Expreso 1 presentó humo a la altura de la estación Estadio Nacional. Los usuarios fueron transbordados, los vehículos circularon temporalmente por la vía mixta en sentido sur-norte y la vía exclusiva fue posteriormente restablecida.",
+      "impact_pt": "É um alerta operacional pontual. A fonte não informa vítimas nem causa técnica conclusiva; não cabe atribuir incêndio ou falha mecânica sem evidência adicional.",
+      "impact_es": "Es una alerta operacional puntual. La fuente no informa víctimas ni una causa técnica concluyente; no corresponde atribuir incendio o falla mecánica sin evidencia adicional.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Bolivia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Panama",
+    "Paraguay",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 1,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 0,
+    "Panama": 2,
+    "Paraguay": 2,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-22-0830-fontes-proprias.md",
+    "2026-12-22-0930-imprensa-instituicoes.md",
+    "2026-12-22-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-16",
+    "2026-12-22"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
