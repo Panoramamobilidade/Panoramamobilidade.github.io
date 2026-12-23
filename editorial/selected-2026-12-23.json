@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-23",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Via Trolebus",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://viatrolebus.com.br/2026/12/tic-campinas-sp-chega-a-20-frentes-de-obras/",
+      "theme_pt": "Infraestrutura ferroviária / implantação",
+      "theme_es": "Infraestructura ferroviaria / implantación",
+      "title_pt": "TIC Campinas–São Paulo chega a 20 frentes de obras",
+      "title_es": "El TIC Campinas–São Paulo alcanza 20 frentes de obra",
+      "summary_pt": "A reportagem registra 20 frentes em Vinhedo, Jundiaí, Louveira, Valinhos e Campinas, com preparação de terrenos, terraplenagem, drenagem, contenções e estruturas ferroviárias. Entre os serviços está o viaduto ferroviário de 685 metros em Jundiaí.",
+      "summary_es": "El reportaje registra 20 frentes en Vinhedo, Jundiaí, Louveira, Valinhos y Campinas, con preparación de terrenos, movimiento de suelo, drenaje, contenciones y estructuras ferroviarias. Entre los servicios figura el viaducto ferroviario de 685 metros en Jundiaí.",
+      "impact_pt": "É avanço físico de implantação. As previsões de operação para 2029 no TIM e 2031 no TIC seguem atribuídas ao governo estadual, sem constituir cronograma garantido.",
+      "impact_es": "Es un avance físico de implantación. Las previsiones de operación para 2029 en el TIM y 2031 en el TIC siguen atribuidas al gobierno estadual y no constituyen un calendario garantizado.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "Ministerio de Transportes y Telecomunicaciones de Chile",
+      "source_publication_date": "2026-12-21",
+      "source_class": "Fonte institucional",
+      "source_url": "https://mtt.gob.cl/mtt-y-gobierno-regional-presentan-20-nuevos-buses-electricos-para-el-transporte-publico-de-puerto-montt/",
+      "theme_pt": "Eletrificação / renovação de frota",
+      "theme_es": "Electrificación / renovación de flota",
+      "title_pt": "Puerto Montt incorpora 20 ônibus elétricos ao transporte público",
+      "title_es": "Puerto Montt incorpora 20 buses eléctricos al transporte público",
+      "summary_pt": "São 12 veículos para a Linha 1, operada pela Transmontt, e oito para a Linha 4, com investimento público próximo de CLP 2.531 milhões pelo programa Renueva Tu Micro/Ley Espejo. A frota elétrica local passa de 8 para 28 ônibus.",
+      "summary_es": "Son 12 vehículos para la Línea 1, operada por Transmontt, y ocho para la Línea 4, con inversión pública cercana a CLP 2.531 millones mediante el programa Renueva Tu Micro/Ley Espejo. La flota eléctrica local pasa de 8 a 28 buses.",
+      "impact_pt": "A medida amplia uma frota elétrica já existente em Puerto Montt; não deve ser confundida com a meta nacional de ônibus elétricos divulgada anteriormente.",
+      "impact_es": "La medida amplía una flota eléctrica ya existente en Puerto Montt; no debe confundirse con la meta nacional de buses eléctricos divulgada anteriormente.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-02",
+      "country": "Chile",
+      "signal": "risk",
+      "source": "LOS40 Chile",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://los40.cl/2026/12/22/linea-7-del-metro-podria-retrasar-su-inauguracion-hasta-2029-que-paso-con-el-proyecto/",
+      "theme_pt": "Infraestrutura metroviária / risco de execução",
+      "theme_es": "Infraestructura de metro / riesgo de ejecución",
+      "title_pt": "Disputa contratual da Linha 7 abre risco de atraso de até 14 meses",
+      "title_es": "La disputa contractual de la Línea 7 abre riesgo de retraso de hasta 14 meses",
+      "summary_pt": "A reportagem descreve ação da Metro de Santiago contra a CRCC, com alegações de baixa produtividade da tuneladora, incidente em 2025 e questões de segurança. A demanda menciona impacto potencial de até 14 meses na programação da obra.",
+      "summary_es": "El reportaje describe una demanda de Metro de Santiago contra CRCC, con alegaciones de baja productividad de la tuneladora, un incidente en 2025 y cuestiones de seguridad. La demanda menciona un impacto potencial de hasta 14 meses en la programación de la obra.",
+      "impact_pt": "É um risco de execução em disputa. A referência ao fim de 2029 deve ser tratada como cenário atribuído à ação, não como nova data oficial de abertura.",
+      "impact_es": "Es un riesgo de ejecución en disputa. La referencia a fines de 2029 debe tratarse como un escenario atribuido a la demanda, no como nueva fecha oficial de apertura.",
+      "members_cited": [
+        "Metro de Santiago"
+      ]
+    },
+    {
+      "id": "CRI-01",
+      "country": "Costa Rica",
+      "signal": "watch",
+      "source": "Delfino.cr",
+      "source_publication_date": "2026-12-17",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://delfino.cr/2026/12/mopt-plantea-reorganizar-rutas-de-buses-para-que-alimenten-el-nuevo-tren",
+      "theme_pt": "Política pública / integração modal",
+      "theme_es": "Política pública / integración modal",
+      "title_pt": "MOPT propõe reorganizar linhas de ônibus como alimentadoras do novo trem a partir de 2027",
+      "title_es": "El MOPT propone reorganizar rutas de buses como alimentadoras del nuevo tren desde 2027",
+      "summary_pt": "Em balanço de gestão, o MOPT declarou meta de reformular o transporte público em 2027 para conectar linhas de ônibus ao projeto ferroviário Cartago–Alajuela. A proposta prevê migrar de rotas individuais para zonas de serviço e incorporar dados oficiais de rotas e horários ao Google Maps.",
+      "summary_es": "En un balance de gestión, el MOPT declaró la meta de reformular el transporte público en 2027 para conectar rutas de buses al proyecto ferroviario Cartago–Alajuela. La propuesta prevé migrar de rutas individuales a zonas de servicio e incorporar datos oficiales de rutas y horarios a Google Maps.",
+      "impact_pt": "É diretriz anunciada de integração, vinculada também à expiração de parte das concessões em 2028; não é rede redesenhada, concessão renovada ou integração já implantada.",
+      "impact_es": "Es una directriz anunciada de integración, vinculada también al vencimiento de parte de las concesiones en 2028; no es una red rediseñada, concesión renovada ni integración ya implantada.",
+      "members_cited": []
+    },
+    {
+      "id": "CRI-02",
+      "country": "Costa Rica",
+      "signal": "risk",
+      "source": "Diário Extra",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.diarioextra.com/noticia/pais-perderia-4-de-cada-10-rutas-de-buses/",
+      "theme_pt": "Rede de ônibus / risco sistêmico",
+      "theme_es": "Red de buses / riesgo sistémico",
+      "title_pt": "ARESEP registra 108 rotas de ônibus abandonadas e 69 em risco",
+      "title_es": "ARESEP registra 108 rutas de buses abandonadas y 69 en riesgo",
+      "summary_pt": "O anuário da ARESEP aponta 108 rotas abandonadas e 69 em risco, totalizando 177. A reportagem também registra 520 veículos autorizados ligados às rotas em risco e referências a defasagens tarifárias em parte da rede.",
+      "summary_es": "El anuario de ARESEP señala 108 rutas abandonadas y 69 en riesgo, para un total de 177. El reportaje también registra 520 vehículos autorizados vinculados a las rutas en riesgo y referencias a rezagos tarifarios en parte de la red.",
+      "impact_pt": "O dado dimensiona uma vulnerabilidade de cobertura da rede. Os esforços de recuperação e revisão do modelo citados por CTP e Viceministério não equivalem a solução já entregue.",
+      "impact_es": "El dato dimensiona una vulnerabilidad de cobertura de la red. Los esfuerzos de recuperación y revisión del modelo citados por el CTP y el Viceministerio no equivalen a una solución ya implementada.",
+      "members_cited": [
+        "ARESEP"
+      ]
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "watch",
+      "source": "Metro Ecuador",
+      "source_publication_date": "2026-12-23",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.metroecuador.com.ec/noticias/2026/12/23/buses-de-quito-se-conectaran-a-centro-de-monitoreo-desde-enero-cuando-suba-el-pasaje-a-usd-040/",
+      "theme_pt": "Dados operacionais / tarifa",
+      "theme_es": "Datos operacionales / tarifa",
+      "title_pt": "Quito prevê conexão de ônibus ao Centro de Monitoreo e tarifa de USD 0,40 em 1º de janeiro",
+      "title_es": "Quito prevé conectar los buses al Centro de Monitoreo y subir la tarifa a USD 0,40 el 1 de enero",
+      "summary_pt": "Segundo o secretário de Mobilidade citado pela reportagem, as operadoras convencionais deverão conectar-se ao Centro de Monitoreo em 1º de janeiro de 2027, com marcha branca de SAE/SIU para controle de rotas e frequências. A tarifa indicada sobe de USD 0,35 para USD 0,40 na mesma data.",
+      "summary_es": "Según el secretario de Movilidad citado por el reportaje, las operadoras convencionales deberán conectarse al Centro de Monitoreo el 1 de enero de 2027, con marcha blanca de SAE/SIU para control de rutas y frecuencias. La tarifa indicada sube de USD 0,35 a USD 0,40 en la misma fecha.",
+      "impact_pt": "O anúncio combina gestão operacional e tarifa. Não confirma informação ao passageiro universalizada nem arrecadação integrada plena: a matéria prevê marcha branca da arrecadação apenas em maio.",
+      "impact_es": "El anuncio combina gestión operacional y tarifa. No confirma información al pasajero universalizada ni recaudo integrado pleno: la nota prevé marcha blanca del recaudo recién en mayo.",
+      "members_cited": [
+        "Transporte de Pasajeros Quito"
+      ]
+    },
+    {
+      "id": "MEX-01",
+      "country": "Mexico",
+      "signal": "watch",
+      "source": "Pasajero7",
+      "source_publication_date": "2026-12-16",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://www.pasajero7.com/jalisco-mantendra-subsidio-al-transporte-publico-absorber-ajustes-inflacionarios/",
+      "theme_pt": "Subsídio tarifário / financiamento",
+      "theme_es": "Subsidio tarifario / financiamiento",
+      "title_pt": "Jalisco projeta manter subsídio e tarifa de MXN 11 até 2029",
+      "title_es": "Jalisco proyecta mantener el subsidio y la tarifa de MXN 11 hasta 2029",
+      "summary_pt": "A Secretaria de Transporte de Jalisco projeta subsídio de MXN 1,55 bilhão ao fim de 2026 e manutenção pelos três anos seguintes para cobrir a diferença entre custos reconhecidos e tarifa paga. O ajuste de custos citado é de 7,7%; a tarifa ao usuário permanece em MXN 11, segundo a declaração reproduzida.",
+      "summary_es": "La Secretaría de Transporte de Jalisco proyecta un subsidio de MXN 1.550 millones al cierre de 2026 y su mantenimiento durante los tres años siguientes para cubrir la diferencia entre costos reconocidos y tarifa pagada. El ajuste de costos citado es de 7,7%; la tarifa al usuario se mantiene en MXN 11, según la declaración reproducida.",
+      "impact_pt": "É projeção de financiamento e proteção tarifária anunciada. Não permite inferir o custo fiscal consolidado do período nem elimina a necessidade de acompanhamento da execução.",
+      "impact_es": "Es una proyección anunciada de financiamiento y protección tarifaria. No permite inferir el costo fiscal consolidado del período ni elimina la necesidad de seguimiento de la ejecución.",
+      "members_cited": []
+    },
+    {
+      "id": "PRY-01",
+      "country": "Paraguay",
+      "signal": "risk",
+      "source": "Última Hora",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.ultimahora.com/buses-electricos-operan-desde-san-lorenzo-y-una-linea-cambia-de-itinerario-por-la-inundacion",
+      "theme_pt": "Operação de frota elétrica / risco climático",
+      "theme_es": "Operación de flota eléctrica / riesgo climático",
+      "title_pt": "Inundação desloca temporariamente a operação dos ônibus elétricos e altera a linha E3",
+      "title_es": "La inundación desplaza temporalmente la operación de los buses eléctricos y modifica la línea E3",
+      "summary_pt": "Por acúmulo de água nas imediações das oficinas de Governo, os ônibus elétricos passaram a operar temporariamente da estação de recarga de San Lorenzo. A E3 deixou de passar pelo centro de Assunção; o acesso ao aeroporto usa integração tarifária com a E2.",
+      "summary_es": "Por acumulación de agua en las cercanías de los talleres de Gobierno, los buses eléctricos pasaron a operar temporalmente desde la estación de carga de San Lorenzo. La E3 dejó de pasar por el centro de Asunción; el acceso al aeropuerto utiliza integración tarifaria con la E2.",
+      "impact_pt": "É contingência climática-operacional temporária, não alteração permanente da rede ou novo projeto de eletrificação.",
+      "impact_es": "Es una contingencia climática-operacional temporal, no un cambio permanente de red ni un nuevo proyecto de electrificación.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Colombia",
+    "Guatemala",
+    "Panama",
+    "Peru",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 1,
+    "Chile": 0,
+    "Colombia": 2,
+    "Costa Rica": 0,
+    "Equador": 1,
+    "Guatemala": 2,
+    "Mexico": 1,
+    "Panama": 2,
+    "Paraguay": 1,
+    "Peru": 2,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-23-0830-fontes-proprias.md",
+    "2026-12-23-0930-imprensa-instituicoes.md",
+    "2026-12-23-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-16",
+    "2026-12-23"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
