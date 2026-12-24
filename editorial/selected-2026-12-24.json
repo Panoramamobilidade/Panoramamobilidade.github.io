@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-24",
+  "cards": [
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "watch",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-23",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/23/em-primeira-mao-onibus-de-sao-paulo-poderao-rodar-sem-cobradores-aos-domingos-aos-sabados-medida-e-facultativa-com-obrigacao-em-corredores-sptrans-garante-manutencao-dos-empregos/",
+      "theme_pt": "Operação de ônibus / trabalho e custo",
+      "theme_es": "Operación de buses / trabajo y costo",
+      "title_pt": "São Paulo reorganiza presença de cobradores aos sábados e domingos a partir de 26 de dezembro",
+      "title_es": "São Paulo reorganiza la presencia de cobradores los sábados y domingos desde el 26 de diciembre",
+      "summary_pt": "Segundo a reportagem, a SPTrans e a SMT autorizaram que 340 linhas possam operar sem cobrador aos sábados e que toda a frota possa fazê-lo aos domingos. As 337 linhas de corredores exclusivos ou pontos à esquerda manterão cobrador aos sábados; a implantação é gradual e depende da disponibilidade das concessionárias.",
+      "summary_es": "Según el reportaje, SPTrans y SMT autorizaron que 340 líneas puedan operar sin cobrador los sábados y que toda la flota pueda hacerlo los domingos. Las 337 líneas de corredores exclusivos o paradas a la izquierda mantendrán cobrador los sábados; la implementación es gradual y depende de la disponibilidad de las concesionarias.",
+      "impact_pt": "É uma mudança operacional com efeitos sobre custo e organização do trabalho. A previsão de economia anual de R$ 191,5 milhões é estimativa atribuída à SPTrans; não significa retirada generalizada de cobradores em dias úteis nem demissões.",
+      "impact_es": "Es un cambio operacional con efectos sobre costo y organización del trabajo. La previsión de ahorro anual de R$ 191,5 millones es una estimación atribuida a SPTrans; no implica retiro generalizado de cobradores en días hábiles ni despidos.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-02",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Diário do Transporte",
+      "source_publication_date": "2026-12-24",
+      "source_class": "Imprensa setorial",
+      "source_url": "https://diariodotransporte.com.br/2026/12/24/ancora-matias-e-vereda-transporte-tem-r-5244-milhoes-selecionados-pelo-novo-pac-para-compra-de-onibus-no-rio-de-janeiro-e-no-espirito-santo/",
+      "theme_pt": "Financiamento / renovação de frota",
+      "theme_es": "Financiamiento / renovación de flota",
+      "title_pt": "Novo PAC seleciona R$ 52,44 milhões para propostas de renovação de frota no Rio e na Grande Vitória",
+      "title_es": "Nuevo PAC selecciona R$ 52,44 millones para propuestas de renovación de flota en Río y Gran Vitória",
+      "summary_pt": "A reportagem informa seleção de R$ 41,8 milhões para Rodoviária A Matias/Âncora Matias, no Rio de Janeiro, e R$ 10,64 milhões para Vereda Transporte, no Transcol da Grande Vitória. As propostas integram o subeixo Renovação de Frota do Novo PAC/Pró-Transporte, com recursos do FGTS.",
+      "summary_es": "El reportaje informa la selección de R$ 41,8 millones para Rodoviária A Matias/Âncora Matias, en Río de Janeiro, y R$ 10,64 millones para Vereda Transporte, en el Transcol de Gran Vitória. Las propuestas integran el subeje Renovación de Flota del Nuevo PAC/Pró-Transporte, con recursos del FGTS.",
+      "impact_pt": "A seleção permite avançar à contratação e pode viabilizar renovação de frota. Não equivale a contrato assinado, recursos já liberados, ônibus entregues ou definição de quantidade, modelo e propulsão dos veículos.",
+      "impact_es": "La selección permite avanzar hacia la contratación y puede viabilizar renovación de flota. No equivale a contrato firmado, recursos ya liberados, buses entregados ni definición de cantidad, modelo y propulsión de los vehículos.",
+      "members_cited": []
+    },
+    {
+      "id": "CHL-01",
+      "country": "Chile",
+      "signal": "op",
+      "source": "EFE Trenes de Chile",
+      "source_publication_date": "2026-12-21",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.efe.cl/efe-recibe-dos-nuevos-trenes-para-reforzar-el-servicio-ferroviario-llanquihue-puerto-montt-durante-el-verano-2027/",
+      "theme_pt": "Serviço ferroviário / capacidade",
+      "theme_es": "Servicio ferroviario / capacidad",
+      "title_pt": "EFE adiciona dois trens ao serviço Llanquihue–Puerto Montt para o verão de 2027",
+      "title_es": "EFE incorpora dos trenes al servicio Llanquihue–Puerto Montt para el verano de 2027",
+      "summary_pt": "Dois automotores SFD passam a atender Llanquihue, Puerto Varas e Puerto Montt no Plano Verano 2027. Segundo a EFE, os veículos duplicam a capacidade e permitem operação aos sábados; o serviço acumulou mais de 660 mil viagens e cerca de 460 mil passageiros entre janeiro e o início de dezembro de 2026.",
+      "summary_es": "Dos automotores SFD pasan a atender Llanquihue, Puerto Varas y Puerto Montt en el Plan Verano 2027. Según EFE, los vehículos duplican la capacidad y permiten operación los sábados; el servicio acumuló más de 660 mil viajes y cerca de 460 mil pasajeros entre enero y comienzos de diciembre de 2026.",
+      "impact_pt": "É reforço de oferta para o período de verão. A duplicação de capacidade deve ser atribuída à EFE e não projeta, por si, uma demanda futura assegurada.",
+      "impact_es": "Es un refuerzo de oferta para el período de verano. La duplicación de capacidad debe atribuirse a EFE y no proyecta, por sí sola, una demanda futura asegurada.",
+      "members_cited": [
+        "EFE Trenes"
+      ]
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Fonte institucional",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/obras-movilidad-llego-bogota-nuevo-tren-de-la-linea-1-del-metro",
+      "theme_pt": "Metrô / material rodante",
+      "theme_es": "Metro / material rodante",
+      "title_pt": "25º trem da Linha 1 chega a Bogotá; frota prevista soma 30 unidades",
+      "title_es": "El 25.º tren de la Línea 1 llega a Bogotá; la flota prevista suma 30 unidades",
+      "summary_pt": "O 25º trem da futura Linha 1 chegou a Bogotá após desembarque em Cartagena. A Prefeitura informa que faltam cinco unidades para completar a frota de 30 e que o equipamento seguirá para testes no pátio-taller antes de circular no viaduto.",
+      "summary_es": "El 25.º tren de la futura Línea 1 llegó a Bogotá tras su desembarque en Cartagena. La Alcaldía informa que faltan cinco unidades para completar la flota de 30 y que el equipo seguirá a pruebas en el patio-taller antes de circular por el viaducto.",
+      "impact_pt": "É avanço de implantação e preparação operacional. Não representa início do serviço comercial nem conclusão da frota.",
+      "impact_es": "Es un avance de implantación y preparación operacional. No representa inicio del servicio comercial ni conclusión de la flota.",
+      "members_cited": [
+        "Metro de Bogotá"
+      ]
+    },
+    {
+      "id": "COL-02",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "TransMilenio S.A.",
+      "source_publication_date": "2026-12-18",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.transmilenio.gov.co/comunicaciones/noticias-de-transmilenio/comunicados-oficiales/transmilenio-s-consolida-titularizacion-cercana-3-billones-financiar-dos-proyectos-estrategicos",
+      "theme_pt": "Financiamento / infraestrutura BRT",
+      "theme_es": "Financiamiento / infraestructura BRT",
+      "title_pt": "TransMilenio consolida titularização de cerca de COP 2,995 bilhões para as troncais Avenida 68 e Ciudad de Cali",
+      "title_es": "TransMilenio consolida titularización cercana a COP 2,995 billones para las troncales Avenida 68 y Ciudad de Cali",
+      "summary_pt": "A TransMilenio informou a consolidação de uma titularização de cerca de COP 2,995 bilhões, baseada em direitos econômicos de vigências futuras nacionais, para financiar as troncais Avenida 68 e Avenida Ciudad de Cali.",
+      "summary_es": "TransMilenio informó la consolidación de una titularización cercana a COP 2,995 billones, basada en derechos económicos de vigencias futuras nacionales, para financiar las troncales Avenida 68 y Avenida Ciudad de Cali.",
+      "impact_pt": "O movimento antecipa recursos para a execução da infraestrutura. Não deve ser tratado como recursos integralmente novos, obra concluída ou benefício já entregue aos usuários.",
+      "impact_es": "El movimiento anticipa recursos para ejecutar la infraestructura. No debe tratarse como recursos íntegramente nuevos, obra terminada ni beneficio ya entregado a los usuarios.",
+      "members_cited": [
+        "TransMilenio"
+      ]
+    },
+    {
+      "id": "COL-03",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-12-19",
+      "source_class": "Fonte institucional",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/alcalde-carlos-galan-habilito-transmilenio-por-la-carrera-68-en-bogota",
+      "theme_pt": "Infraestrutura BRT / início de operação",
+      "theme_es": "Infraestructura BRT / inicio de operación",
+      "title_pt": "Bogotá põe em operação três trechos e quatro estações da troncal Carrera 68",
+      "title_es": "Bogotá pone en operación tres tramos y cuatro estaciones de la troncal Carrera 68",
+      "summary_pt": "A Prefeitura informou a operação dos grupos 3, 4 e 5 da Carrera 68, com 4,04 km de faixas exclusivas e quatro estações. A estimativa oficial é de cerca de 310 mil usuários em um dia útil típico para o corredor; a obra integral segue em execução.",
+      "summary_es": "La Alcaldía informó la operación de los grupos 3, 4 y 5 de la Carrera 68, con 4,04 km de carriles exclusivos y cuatro estaciones. La estimación oficial es de cerca de 310 mil usuarios en un día hábil típico para el corredor; la obra integral continúa en ejecución.",
+      "impact_pt": "É uma entrega operacional parcial do corredor. A troncal de 17,07 km não está concluída: a própria fonte situa o projeto em cerca de 92–93% e prevê os grupos restantes em 2027.",
+      "impact_es": "Es una entrega operacional parcial del corredor. La troncal de 17,07 km no está concluida: la propia fuente sitúa el proyecto en cerca de 92–93% y prevé los grupos restantes en 2027.",
+      "members_cited": [
+        "TransMilenio"
+      ]
+    },
+    {
+      "id": "PRY-01",
+      "country": "Paraguay",
+      "signal": "risk",
+      "source": "Última Hora",
+      "source_publication_date": "2026-12-23",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.ultimahora.com/pgn-2026-sacan-g-46-000-millones-de-obras-para-pagar-subsidios-a-transportistas",
+      "theme_pt": "Orçamento público / subsídio ao transporte",
+      "theme_es": "Presupuesto público / subsidio al transporte",
+      "title_pt": "Paraguai reprograma G. 46 bilhões do orçamento do MOPC para subsídios ao transporte",
+      "title_es": "Paraguay reprograma G. 46 mil millones del presupuesto del MOPC para subsidios al transporte",
+      "summary_pt": "A reportagem, com referência ao Decreto 7382, informa modificação no orçamento do MOPC para destinar G. 46 bilhões a subsídios a transportadoras. O texto também aponta desembolso acumulado de USD 60 milhões até outubro.",
+      "summary_es": "El reportaje, con referencia al Decreto 7382, informa una modificación del presupuesto del MOPC para destinar G. 46 mil millones a subsidios a transportadoras. El texto también señala desembolsos acumulados de USD 60 millones hasta octubre.",
+      "impact_pt": "A reprogramação evidencia pressão fiscal e de priorização orçamentária no sistema. Não comprova melhoria de serviço, solução tarifária ou execução de obras.",
+      "impact_es": "La reprogramación evidencia presión fiscal y de priorización presupuestaria en el sistema. No demuestra mejora de servicio, solución tarifaria ni ejecución de obras.",
+      "members_cited": []
+    },
+    {
+      "id": "PER-01",
+      "country": "Peru",
+      "signal": "risk",
+      "source": "Defensoría del Pueblo",
+      "source_publication_date": "2026-12-23",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.defensoria.gob.pe/defensoria-del-pueblo-solicita-al-poder-judicial-mediante-accion-de-amparo-a-favor-de-los-usuarios-del-metropolitano-la-reduccion-del-pasaje-renovacion-inmediata-de-los-buses-y-la-mejora-de-las-estac/",
+      "theme_pt": "Qualidade do serviço / ação judicial",
+      "theme_es": "Calidad del servicio / acción judicial",
+      "title_pt": "Defensoría propõe ação de amparo sobre tarifa, frota e estações do Metropolitano",
+      "title_es": "Defensoría presenta acción de amparo sobre tarifa, flota y estaciones del Metropolitano",
+      "summary_pt": "A Defensoría del Pueblo informou que promoverá demanda de amparo contra concessionárias e a ATU, pedindo redução da tarifa, cronograma público para substituir veículos que excederam a vida útil, condições de salubridade e segurança nas estações e entrega integral da infraestrutura.",
+      "summary_es": "La Defensoría del Pueblo informó que promoverá una demanda de amparo contra concesionarias y la ATU, solicitando reducción de tarifa, cronograma público para reemplazar vehículos que excedieron su vida útil, condiciones de salubridad y seguridad en estaciones y entrega integral de la infraestructura.",
+      "impact_pt": "É um sinal regulatório e judicial sobre qualidade do serviço. Trata-se de um pedido à Justiça, não de decisão, redução tarifária, sanção ou renovação já determinada.",
+      "impact_es": "Es una señal regulatoria y judicial sobre calidad del servicio. Se trata de una solicitud a la Justicia, no de una decisión, reducción tarifaria, sanción ni renovación ya ordenada.",
+      "members_cited": [
+        "ATU Lima-Callao"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "Argentina",
+    "Bolivia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 2,
+    "Bolivia": 2,
+    "Brasil": 0,
+    "Chile": 1,
+    "Colombia": 0,
+    "Costa Rica": 2,
+    "Equador": 2,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 1,
+    "Peru": 1,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-24-0830-fontes-proprias.md",
+    "2026-12-24-0930-imprensa-instituicoes.md",
+    "2026-12-24-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-17",
+    "2026-12-24"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
