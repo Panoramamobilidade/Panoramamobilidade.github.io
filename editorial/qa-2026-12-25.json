@@ -26,5 +26,7 @@
   "google_news_final_urls": 0,
   "local_qa": "passed",
   "pdf": "not generated: established WeasyPrint converter missing libpangoft2-1.0-0",
-  "public_qa": "not deployed"
+  "public_qa": "passed: dated/current PT/ES, landing and archive served HTTP 200 with cache-buster; dated/current pages show 25/12/2026, 1 card, 13 national sections, approved logo markup, functional internal anchors and zero Google News final URLs",
+  "source_url_reachability": "1 of 1 final-source URLs returned HTTP 200 at publication QA",
+  "commit": "2b376f3"
 }
