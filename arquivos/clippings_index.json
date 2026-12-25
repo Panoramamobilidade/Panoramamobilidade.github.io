@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-25",
+    "pt_html_path": "edicoes/2026-12-25/index.html",
+    "es_html_path": "edicoes/2026-12-25/es/index.html",
+    "pt_pdf_path": null,
+    "es_pdf_path": null,
+    "pt_html_url": "https://panoramamobilidade.github.io/edicoes/2026-12-25/",
+    "es_html_url": "https://panoramamobilidade.github.io/edicoes/2026-12-25/es/",
+    "pt_pdf_url": null,
+    "es_pdf_url": null,
+    "cards": 1,
+    "countries": 1,
+    "country_counts": {
+      "Brasil": 1
+    },
+    "signal_counts": {
+      "watch": 1
+    }
+  },
+  {
     "date": "2026-12-24",
     "pt_html_path": "edicoes/2026-12-24/index.html",
     "es_html_path": "edicoes/2026-12-24/es/index.html",
