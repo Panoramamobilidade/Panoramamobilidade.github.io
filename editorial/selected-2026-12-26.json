@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-26",
+  "cards": [
+    {
+      "id": "ARG-01",
+      "country": "Argentina",
+      "signal": "watch",
+      "source": "Argentina.gob.ar / Trenes Argentinos Operaciones",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.argentina.gob.ar/noticias/tren-tigre-con-mas-del-83-de-avance-en-la-renovacion-de-vias-continuan-las-obras-esenciales",
+      "theme_pt": "Infraestrutura ferroviária / segurança operacional",
+      "theme_es": "Infraestructura ferroviaria / seguridad operacional",
+      "title_pt": "Ramal Tigre supera 83% de renovação e terá interrupção programada para concluir obras",
+      "title_es": "El ramal Tigre supera 83% de renovación y tendrá una interrupción programada para concluir obras",
+      "summary_pt": "A Trenes Argentinos informa que a renovação integral do ramal Tigre da linha Mitre superou 83% de execução. Para concluir intervenções de via nos acessos de Victoria e no empalme Maldonado, o ramal ficará interrompido de 4 de janeiro a 9 de fevereiro de 2027; a fonte cita 37 km de vias renovadas, além de estações, terceiro trilho, passagens e pontes.",
+      "summary_es": "Trenes Argentinos informa que la renovación integral del ramal Tigre de la línea Mitre superó el 83% de ejecución. Para concluir intervenciones de vía en los accesos de Victoria y en el empalme Maldonado, el ramal estará interrumpido del 4 de enero al 9 de febrero de 2027; la fuente cita 37 km de vías renovadas, además de estaciones, tercer riel, pasos y puentes.",
+      "impact_pt": "A interrupção é programada para obra e segurança operacional, não uma paralisação laboral ou falha imprevista. O próximo ponto de atenção é a execução da etapa final sem prolongamento do impacto aos usuários.",
+      "impact_es": "La interrupción está programada por obra y seguridad operacional, no es una huelga ni una falla imprevista. El próximo punto de seguimiento es ejecutar la etapa final sin prolongar el impacto a los usuarios.",
+      "members_cited": []
+    },
+    {
+      "id": "BOL-01",
+      "country": "Bolivia",
+      "signal": "op",
+      "source": "ABI — Agencia Boliviana de Información",
+      "source_publication_date": "2026-12-25",
+      "source_class": "Fonte institucional",
+      "source_url": "https://abi.bo/mi-teleferico-amplia-su-presencia-internacional-con-la-operacion-del-transmicable-de-bogota-desde-el-29-de-diciembre/",
+      "theme_pt": "Operação internacional / transporte por cabo",
+      "theme_es": "Operación internacional / transporte por cable",
+      "title_pt": "Mi Teleférico passa a integrar a operação comercial do TransMiCable de San Cristóbal, em Bogotá",
+      "title_es": "Mi Teleférico pasa a integrar la operación comercial del TransMiCable de San Cristóbal, en Bogotá",
+      "summary_pt": "A ABI informa que a sociedade Gran Américas Mi Teleférico San Cristóbal S.A.S., com participação da empresa boliviana, iniciará a operação comercial do TransMiCable em San Cristóbal em 29 de dezembro. A agência atribui a autorização à Resolução nº 1905293, de 18 de dezembro de 2026, com prazo de 124 meses.",
+      "summary_es": "ABI informa que la sociedad Gran Américas Mi Teleférico San Cristóbal S.A.S., con participación de la empresa boliviana, iniciará la operación comercial del TransMiCable en San Cristóbal el 29 de diciembre. La agencia atribuye la autorización a la Resolución n.º 1905293, del 18 de diciembre de 2026, con un plazo de 124 meses.",
+      "impact_pt": "É um marco de internacionalização operacional para o transporte por cabo boliviano, com efeito também sobre Bogotá. A operação ainda é futura na data da edição; não se trata de inauguração física de novo sistema.",
+      "impact_es": "Es un hito de internacionalización operacional para el transporte por cable boliviano, con efecto también en Bogotá. La operación aún es futura a la fecha de la edición; no se trata de la inauguración física de un sistema nuevo.",
+      "members_cited": []
+    },
+    {
+      "id": "BRA-01",
+      "country": "Brasil",
+      "signal": "op",
+      "source": "Alstom",
+      "source_publication_date": "2026-12-22",
+      "source_class": "Fonte institucional",
+      "source_url": "https://www.alstom.com/pt/press-releases-news/2026/12/alstom-assina-contrato-de-r6327-milhoes-para-fornecer-dez-novos-trens-para-o-metro-de-salvador",
+      "theme_pt": "Material rodante / capacidade metroviária",
+      "theme_es": "Material rodante / capacidad metroviaria",
+      "title_pt": "Contrato prevê dez novos trens para o metrô de Salvador e Lauro de Freitas",
+      "title_es": "Contrato prevé diez nuevos trenes para el metro de Salvador y Lauro de Freitas",
+      "summary_pt": "A Alstom informa contrato com a Companhia de Transportes do Estado da Bahia para fornecer dez trens Metropolis de quatro carros às Linhas 1 e 2 do Sistema Metroviário de Salvador e Lauro de Freitas. Segundo o comunicado, o contrato equivale a € 107 milhões, ou R$ 632,7 milhões, e a fabricação ocorrerá em Taubaté, São Paulo.",
+      "summary_es": "Alstom informa un contrato con la Companhia de Transportes do Estado da Bahia para suministrar diez trenes Metropolis de cuatro coches a las Líneas 1 y 2 del Sistema Metroviario de Salvador y Lauro de Freitas. Según el comunicado, el contrato equivale a € 107 millones, o R$ 632,7 millones, y la fabricación se realizará en Taubaté, São Paulo.",
+      "impact_pt": "O contrato sinaliza renovação de material rodante e reforço futuro de capacidade na rede. A fonte é a fornecedora: a edição não antecipa cronograma de entrega, entrada em operação ou aumento quantificado de oferta.",
+      "impact_es": "El contrato señala renovación de material rodante y un futuro refuerzo de capacidad de la red. La fuente es el proveedor: la edición no anticipa el calendario de entrega, entrada en operación ni un aumento cuantificado de oferta.",
+      "members_cited": []
+    },
+    {
+      "id": "COL-01",
+      "country": "Colombia",
+      "signal": "op",
+      "source": "Bogotá.gov.co",
+      "source_publication_date": "2026-12-26",
+      "source_class": "Fonte institucional",
+      "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/transmilenio-bogota-inicia-alistamiento-del-portal-el-vinculo-soacha",
+      "theme_pt": "Eletrificação / expansão metropolitana",
+      "theme_es": "Electrificación / expansión metropolitana",
+      "title_pt": "TransMilenio recebe área em Soacha para preparar infraestrutura de recarga elétrica",
+      "title_es": "TransMilenio recibe un área en Soacha para preparar infraestructura de recarga eléctrica",
+      "summary_pt": "A Prefeitura de Bogotá informa que a TransMilenio recebeu da Empresa Férrea Regional o terreno de 71 mil m² do Patio Portal El Vínculo, ligado às fases II e III da extensão da troncal NQS Sur para Soacha. O concessionário de provisão de frota deverá construir nos próximos meses a infraestrutura de recarga para frota 100% elétrica.",
+      "summary_es": "La Alcaldía de Bogotá informa que TransMilenio recibió de la Empresa Férrea Regional el predio de 71 mil m² del Patio Portal El Vínculo, vinculado a las fases II y III de la extensión de la troncal NQS Sur hacia Soacha. El concesionario de provisión de flota deberá construir en los próximos meses la infraestructura de recarga para una flota 100% eléctrica.",
+      "impact_pt": "O recebimento do terreno abre a fase de alistamento da infraestrutura para expansão metropolitana e eletrificação. Não equivale a carregadores concluídos, frota entregue ou Portal El Vínculo em operação.",
+      "impact_es": "La recepción del predio abre la fase de alistamiento de infraestructura para expansión metropolitana y electrificación. No equivale a cargadores terminados, flota entregada ni Portal El Vínculo en operación.",
+      "members_cited": [
+        "TransMilenio"
+      ]
+    },
+    {
+      "id": "ECU-01",
+      "country": "Equador",
+      "signal": "watch",
+      "source": "Vistazo",
+      "source_publication_date": "2026-12-24",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.vistazo.com/actualidad/2026-12-24-quito-buses-conectarse-plataforma-monitoreo-enero-2027-HL11382630",
+      "theme_pt": "ITS / informação ao passageiro / integração operacional",
+      "theme_es": "ITS / información al pasajero / integración operacional",
+      "title_pt": "Quito exigirá conexão dos ônibus convencionais à plataforma de monitoramento em 1º de janeiro",
+      "title_es": "Quito exigirá conexión de los buses convencionales a la plataforma de monitoreo el 1 de enero",
+      "summary_pt": "A Vistazo reporta que o Município de Quito ratificou a exigência de que todos os operadores de ônibus convencionais estejam conectados, a partir de 1º de janeiro de 2027, a uma plataforma de localização, velocidade e acompanhamento da operação em tempo real. A matéria também descreve informação ao usuário e arrecadação integrada como componentes previstos do sistema.",
+      "summary_es": "Vistazo reporta que el Municipio de Quito ratificó la exigencia de que todos los operadores de buses convencionales estén conectados, desde el 1 de enero de 2027, a una plataforma de localización, velocidad y seguimiento de la operación en tiempo real. El artículo también describe información al usuario y recaudo integrado como componentes previstos del sistema.",
+      "impact_pt": "A medida pode criar base comum de dados para fiscalização e gestão do serviço. A conexão é futura, e os demais módulos devem ser tratados como previstos, não como interoperabilidade já ativa.",
+      "impact_es": "La medida puede crear una base común de datos para fiscalización y gestión del servicio. La conexión es futura, y los demás módulos deben tratarse como previstos, no como interoperabilidad ya activa.",
+      "members_cited": []
+    },
+    {
+      "id": "PRY-01",
+      "country": "Paraguay",
+      "signal": "risk",
+      "source": "ABC Color",
+      "source_publication_date": "2026-12-23",
+      "source_class": "Imprensa jornalística",
+      "source_url": "https://www.abc.com.py/politica/2026/12/23/llegadas-de-paraguayos-se-redujo-en-un-30-lamenta-gremio-del-transporte-y-urge-ley-de-auxilio/",
+      "theme_pt": "Risco operacional / transporte internacional",
+      "theme_es": "Riesgo operacional / transporte internacional",
+      "title_pt": "Enchentes e fechamento de Puerto Falcón pressionam ônibus internacionais",
+      "title_es": "Inundaciones y el cierre de Puerto Falcón presionan a los buses internacionales",
+      "summary_pt": "A ABC Color relata que representantes do transporte de longa distância atribuem ao fechamento do cruzamento de Puerto Falcón e às enchentes o cancelamento de cerca de 30% das viagens previstas no período, com desvio pela rota de Encarnación. O setor pede uma lei de auxílio financeiro para reprogramar obrigações.",
+      "summary_es": "ABC Color informa que representantes del transporte de larga distancia atribuyen al cierre del cruce de Puerto Falcón y a las inundaciones la cancelación de cerca del 30% de los viajes previstos en el período, con desvío por la ruta de Encarnación. El sector pide una ley de auxilio financiero para reprogramar obligaciones.",
+      "impact_pt": "O fato material é o risco operacional transfronteiriço e a redução reportada de viagens. O pedido de auxílio é uma reivindicação empresarial, não uma decisão estatal aprovada; o percentual é atribuído ao setor.",
+      "impact_es": "El hecho material es el riesgo operacional transfronterizo y la reducción reportada de viajes. El pedido de auxilio es una reivindicación empresarial, no una decisión estatal aprobada; el porcentaje se atribuye al sector.",
+      "members_cited": []
+    }
+  ],
+  "coverage_gaps": [
+    "Chile",
+    "Costa Rica",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Peru",
+    "Uruguay"
+  ],
+  "country_shortfalls": {
+    "Argentina": 1,
+    "Bolivia": 1,
+    "Brasil": 1,
+    "Chile": 2,
+    "Colombia": 1,
+    "Costa Rica": 2,
+    "Equador": 1,
+    "Guatemala": 2,
+    "Mexico": 2,
+    "Panama": 2,
+    "Paraguay": 1,
+    "Peru": 2,
+    "Uruguay": 2
+  },
+  "intake_records": [
+    "2026-12-26-0830-fontes-proprias.md",
+    "2026-12-26-0930-imprensa-instituicoes.md",
+    "2026-12-26-1015-google-news-lacunas.md"
+  ],
+  "recovery_window": [
+    "2026-12-19",
+    "2026-12-26"
+  ],
+  "scope": [
+    "Argentina",
+    "Bolivia",
+    "Brasil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Equador",
+    "Guatemala",
+    "Mexico",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay"
+  ],
+  "members": [
+    {
+      "country": "Brasil",
+      "name": "Addax Assessoria Econômica E Financeira Ltda Epp"
+    },
+    {
+      "country": "Brasil",
+      "name": "Bus2 (Aequante)"
+    },
+    {
+      "country": "Brasil",
+      "name": "ABASP"
+    },
+    {
+      "country": "Brasil",
+      "name": "NTU"
+    },
+    {
+      "country": "Brasil",
+      "name": "ANPTrilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Autopass"
+    },
+    {
+      "country": "Brasil",
+      "name": "BRT Sorocaba"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cittati"
+    },
+    {
+      "country": "Brasil",
+      "name": "Metrô de São Paulo"
+    },
+    {
+      "country": "Brasil",
+      "name": "MetrôRio"
+    },
+    {
+      "country": "Brasil",
+      "name": "Cordeiro, Lima e Advogados"
+    },
+    {
+      "country": "Brasil",
+      "name": "CWBUS"
+    },
+    {
+      "country": "Brasil",
+      "name": "EMDEC"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOVE"
+    },
+    {
+      "country": "Brasil",
+      "name": "Motiva Trilhos"
+    },
+    {
+      "country": "Brasil",
+      "name": "Idea Partners"
+    },
+    {
+      "country": "Brasil",
+      "name": "Kim + Tecnologia em Mobilidade Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "RMTC Goiânia / Redemob"
+    },
+    {
+      "country": "Brasil",
+      "name": "Scipopulis"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEMOBI-ES"
+    },
+    {
+      "country": "Brasil",
+      "name": "Transdata"
+    },
+    {
+      "country": "Brasil",
+      "name": "SEINFRA-MG"
+    },
+    {
+      "country": "Brasil",
+      "name": "Urucuia"
+    },
+    {
+      "country": "Brasil",
+      "name": "RP Mobi"
+    },
+    {
+      "country": "Brasil",
+      "name": "Prefeitura de Hortolândia"
+    },
+    {
+      "country": "Brasil",
+      "name": "TEVX  Motors Group Ltda"
+    },
+    {
+      "country": "Brasil",
+      "name": "SMTR Rio"
+    },
+    {
+      "country": "Brasil",
+      "name": "INCITE - Instituto Nacional de Estudo do Transporte"
+    },
+    {
+      "country": "Brasil",
+      "name": "AKLER SOLUTION LTDA"
+    },
+    {
+      "country": "Argentina",
+      "name": "Metropol"
+    },
+    {
+      "country": "Argentina",
+      "name": "METROVIAS S.A. (EMOVA)"
+    },
+    {
+      "country": "Argentina",
+      "name": "SUBTERRANEOS DE BUENOS AIRES S.E. (SBASE)"
+    },
+    {
+      "country": "Argentina",
+      "name": "UALABEE"
+    },
+    {
+      "country": "Argentina",
+      "name": "AMT Salta"
+    },
+    {
+      "country": "Bolivia",
+      "name": "Síntesis"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE"
+    },
+    {
+      "country": "Chile",
+      "name": "Metbus"
+    },
+    {
+      "country": "Chile",
+      "name": "Metro de Santiago"
+    },
+    {
+      "country": "Chile",
+      "name": "DTPM/Red Movilidad"
+    },
+    {
+      "country": "Chile",
+      "name": "SONDA"
+    },
+    {
+      "country": "Chile",
+      "name": "PUC Chile"
+    },
+    {
+      "country": "Chile",
+      "name": "EFE Trenes"
+    },
+    {
+      "country": "Colombia",
+      "name": "CONNEXION MOVIL S.A."
+    },
+    {
+      "country": "Colombia",
+      "name": "VG Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "TransMilenio"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Medellín"
+    },
+    {
+      "country": "Colombia",
+      "name": "SENER Mobility"
+    },
+    {
+      "country": "Colombia",
+      "name": "Green Móvil"
+    },
+    {
+      "country": "Colombia",
+      "name": "Metro de Bogotá"
+    },
+    {
+      "country": "Costa Rica",
+      "name": "ARESEP"
+    },
+    {
+      "country": "Equador",
+      "name": "Transporte de Pasajeros Quito"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito Operadora"
+    },
+    {
+      "country": "Equador",
+      "name": "Metro de Quito"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Grupo Innovate"
+    },
+    {
+      "country": "Guatemala",
+      "name": "Municipalidad de Guatemala"
+    },
+    {
+      "country": "Mexico",
+      "name": "Metro CDMX"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMTM México"
+    },
+    {
+      "country": "Mexico",
+      "name": "Mobility ADO"
+    },
+    {
+      "country": "Mexico",
+      "name": "LIPU"
+    },
+    {
+      "country": "Mexico",
+      "name": "SEMOV Edomex"
+    },
+    {
+      "country": "Mexico",
+      "name": "ATY Yucatán"
+    },
+    {
+      "country": "Mexico",
+      "name": "AMEQ Querétaro"
+    },
+    {
+      "country": "Mexico",
+      "name": "CANAPAT"
+    },
+    {
+      "country": "Mexico",
+      "name": "SOP Guanajuato"
+    },
+    {
+      "country": "Mexico",
+      "name": "ACTIA México"
+    },
+    {
+      "country": "Mexico",
+      "name": "EMBSOFT"
+    },
+    {
+      "country": "Mexico",
+      "name": "IMOVEQROO"
+    },
+    {
+      "country": "Panama",
+      "name": "MiBus Panamá"
+    },
+    {
+      "country": "Paraguay",
+      "name": "MAGNO S.A."
+    },
+    {
+      "country": "Peru",
+      "name": "UNNA TRANSPORTE"
+    },
+    {
+      "country": "Peru",
+      "name": "TATSA PERU SAC"
+    },
+    {
+      "country": "Peru",
+      "name": "ATU Lima-Callao"
+    },
+    {
+      "country": "Uruguay",
+      "name": "CUTCSA"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Montevideo"
+    },
+    {
+      "country": "Uruguay",
+      "name": "Intendencia de Canelones"
+    }
+  ]
+}
